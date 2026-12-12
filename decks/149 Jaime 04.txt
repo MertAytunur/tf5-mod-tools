@@ -31,7 +31,7 @@
 7868 Charge of the Light Brigade
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4844 Pot of Greed
+5860 Chaos Emperor Dragon - Envoy of the End
 4354 Swords of Revealing Light
 7400 Dimensional Prison
 8675 Fiendish Chain

@@ -1,64 +1,64 @@
 # RCP188 - Yumi 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Frog Monarch, place 1 at IMNCS06 by Ez2Slayu (https://formatlibrary.com/decks/89756, Format Library)
+# Edison list: Frog Monarch, place 1 at EWCQ08 by Icarus89 (https://formatlibrary.com/decks/42880, Format Library)
 
 [main]  # 40 cards
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6190 Thestalos the Firestorm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
 7788 Dupe Frog
 7788 Dupe Frog
 7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7602 Unifrog
+6603 Treeborn Frog
+6603 Treeborn Frog
+8316 Armed Sea Hunter
+8316 Armed Sea Hunter
 6558 Gorz the Emissary of Darkness
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-7601 Substitoad
-7601 Substitoad
-7601 Substitoad
-8469 Swap Frog
-8469 Swap Frog
-8469 Swap Frog
-6190 Thestalos the Firestorm Monarch
-6190 Thestalos the Firestorm Monarch
-6190 Thestalos the Firestorm Monarch
-6603 Treeborn Frog
-6603 Treeborn Frog
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
 4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+5505 Enemy Controller
+5505 Enemy Controller
+4812 Graceful Charity
+5675 My Body as a Shield
 4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
-5099 Soul Exchange
-4895 Upstart Goblin
-4895 Upstart Goblin
-4842 Monster Reborn
-7473 Drastic Drop Off
-7473 Drastic Drop Off
-7473 Drastic Drop Off
-5404 Drop Off
-5404 Drop Off
-5404 Drop Off
-6147 Mind Crush
 6440 Spiritual Water Art - Aoi
 6440 Spiritual Water Art - Aoi
 6440 Spiritual Water Art - Aoi
-5446 Trap Dustshoot
 
 [extra]  # 15 cards
-7552 Ally of Justice Catastor
-8090 Ancient Fairy Dragon
-7987 Armory Arm
-7898 Black Rose Dragon
-7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
-7371 Dark End Dragon
-7550 Flamvell Uruquizas
-7736 Goyo Guardian
-7737 Magical Android
-7549 Mist Wurm
-7735 Red Dragon Archfiend
-7734 Stardust Dragon
 7738 Thought Ruler Archfiend
-7551 X-Saber Urbellum
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8129 Elemental Hero Absolute Zero
+6614 D.3.S. Frog
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

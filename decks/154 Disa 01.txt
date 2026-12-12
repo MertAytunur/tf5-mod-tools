@@ -1,59 +1,64 @@
 # RCP154 - Disa 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 3 at BCSEWCQ01 by Roghnach (https://formatlibrary.com/decks/65778, Format Library)
 
 [main]  # 40 cards
-8089 Tragoedia
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7602 Unifrog
 6558 Gorz the Emissary of Darkness
-9114 Delg the Dark Monarch
-6190 Thestalos the Firestorm Monarch
-7659 Kuraz the Light Monarch
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-6239 Granmarg the Rock Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7117 Raiza the Storm Monarch
-5965 Zaborg the Thunder Monarch
-4054 Sangan
-5526 Spirit Reaper
-6654 Dandylion
-6654 Dandylion
-6000 Marshmallon
-8267 Shiba-Warrior Taro
-7849 Plaguespreader Zombie
-6603 Treeborn Frog
-6603 Treeborn Frog
+7516 Caius the Shadow Monarch
+5414 Dark Dust Spirit
+5414 Dark Dust Spirit
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8188 Mermaid Archer
+7484 Dragon Ice
 5505 Enemy Controller
 5505 Enemy Controller
-5236 Foolish Burial
-5162 Creature Swap
-5162 Creature Swap
+4842 Monster Reborn
 5099 Soul Exchange
 5099 Soul Exchange
-4909 Mystical Space Typhoon
-6213 Monster Reincarnation
-6213 Monster Reincarnation
 4803 Brain Control
-5127 Cold Wave
-5217 Lightning Vortex
-5217 Lightning Vortex
-4861 Solemn Judgment
-4988 Dust Tornado
-4907 The Forceful Sentry
+8197 One for One
+4891 Heavy Storm
+5908 Salvage
+5908 Salvage
+5908 Salvage
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
 5544 Raigeki Break
 5544 Raigeki Break
+6619 Karma Cut
+4887 Mirror Force
 
-[extra]  # 11 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7371 Dark End Dragon
-7372 Light End Dragon
-7551 X-Saber Urbellum
-8578 Naturia Landoise
-8260 Naturia Barkion
-7548 Brionac, Dragon of the Ice Barrier
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
 7550 Flamvell Uruquizas
-7969 Naturia Beast
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7549 Mist Wurm
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

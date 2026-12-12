@@ -1,63 +1,64 @@
 # RCP337 - Nadine 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 1 at PBR38 by Icarus89 (https://formatlibrary.com/decks/50255, Format Library)
 
 [main]  # 40 cards
-8236 Fabled Soulkius
-7574 Honest
-7574 Honest
-6879 Snipe Hunter
-8094 Fabled Gallabas
-8093 Fabled Grimro
-8093 Fabled Grimro
-8095 Fabled Kushano
-8095 Fabled Kushano
-8557 The Fabled Ganashia
-8557 The Fabled Ganashia
-8234 Fabled Krus
-8234 Fabled Krus
-8556 The Fabled Cerburrel
-8556 The Fabled Cerburrel
-8556 The Fabled Cerburrel
-8558 The Fabled Nozoochee
-8558 The Fabled Nozoochee
-8558 The Fabled Nozoochee
-7894 Fabled Raven
-7894 Fabled Raven
-4597 Morphing Jar
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7602 Unifrog
+6603 Treeborn Frog
+6603 Treeborn Frog
+6558 Gorz the Emissary of Darkness
+8617 Battle Fader
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4803 Brain Control
+4812 Graceful Charity
+5908 Salvage
+5675 My Body as a Shield
 4891 Heavy Storm
-4909 Mystical Space Typhoon
-4821 Card Destruction
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5217 Lightning Vortex
-5217 Lightning Vortex
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
 5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
-5993 Beckoning Light
-5993 Beckoning Light
-6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
+7010 The Transmigration Prophecy
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8415 Fabled Ragin
-8415 Fabled Ragin
-8415 Fabled Ragin
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7737 Magical Android
+7552 Ally of Justice Catastor
+7987 Armory Arm
+6614 D.3.S. Frog
+8129 Elemental Hero Absolute Zero
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

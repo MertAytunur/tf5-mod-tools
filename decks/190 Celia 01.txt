@@ -1,48 +1,64 @@
 # RCP190 - Celia 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at PBR22 by Xico (https://formatlibrary.com/decks/39441, Format Library)
 
 [main]  # 40 cards
-6613 Demise, King of Armageddon
-5782 Dark Master - Zorc
-7770 Dark Simorgh
-7770 Dark Simorgh
-5833 Chaos Sorcerer
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7788 Dupe Frog
+7788 Dupe Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 7117 Raiza the Storm Monarch
 7117 Raiza the Storm Monarch
-5644 Luster Dragon
-5644 Luster Dragon
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-4930 Mystic Tomato
-4930 Mystic Tomato
-6400 Summoner Monk
-6879 Snipe Hunter
-4916 Senju of the Thousand Hands
-4916 Senju of the Thousand Hands
-4929 Sonic Bird
-4929 Sonic Bird
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-4054 Sangan
-6996 Advanced Ritual Art
+6784 Elemental Hero Stratos
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+7602 Unifrog
+7687 Junk Synchron
+5328 Reinforcement of the Army
+6672 E - Emergency Call
+8197 One for One
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4821 Card Destruction
-5784 Contract with the Abyss
-4910 Giant Trunade
-4354 Swords of Revealing Light
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-4861 Solemn Judgment
-4988 Dust Tornado
-4901 Delinquent Duo
+4803 Brain Control
+5099 Soul Exchange
+4895 Upstart Goblin
+4895 Upstart Goblin
+4860 Change of Heart
 5544 Raigeki Break
 5544 Raigeki Break
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
+5114 Torrential Tribute
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7696 Junk Warrior
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
 
 [side]  # 0 cards

@@ -1,59 +1,64 @@
 # RCP047 - Mina Simington 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn, place 2 at YRS43 by LimitedLuck (https://formatlibrary.com/decks/2683, Format Library)
 
 [main]  # 40 cards
-6534 Queen of Fate - Eternia
-6534 Queen of Fate - Eternia
-7571 Athena
-7571 Athena
-7560 Tethys, Goddess of Light
-7560 Tethys, Goddess of Light
-7052 Gellenduo
-7052 Gellenduo
-7052 Gellenduo
-6000 Marshmallon
-4204 Happy Lover
-4204 Happy Lover
-4204 Happy Lover
-4198 Key Mace
-4198 Key Mace
-4198 Key Mace
-6018 Mokey Mokey
-6018 Mokey Mokey
-6018 Mokey Mokey
-7049 Freya, Spirit of Victory
-7049 Freya, Spirit of Victory
-7661 Hanewata
-7661 Hanewata
-4891 Heavy Storm
-7573 Valhalla, Hall of the Fallen
-7573 Valhalla, Hall of the Fallen
-7573 Valhalla, Hall of the Fallen
-4909 Mystical Space Typhoon
-4818 Scapegoat
-4803 Brain Control
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8089 Tragoedia
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7868 Charge of the Light Brigade
+5127 Cold Wave
+5236 Foolish Burial
 4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+6213 Monster Reincarnation
+6511 Pot of Avarice
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+5993 Beckoning Light
+6278 Threatening Roar
 4342 Dark Hole
-5114 Torrential Tribute
-6066 Human-Wave Tactics
-6066 Human-Wave Tactics
-6066 Human-Wave Tactics
-4887 Mirror Force
-6520 The League of Uniform Nomenclature
-6520 The League of Uniform Nomenclature
-4989 Call of the Haunted
 
-[extra]  # 11 cards
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-7736 Goyo Guardian
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
 7737 Magical Android
-7737 Magical Android
-7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+8085 Tempest Magician
 
 [side]  # 0 cards

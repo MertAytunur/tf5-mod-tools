@@ -1,48 +1,64 @@
 # RCP291 - Taku 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Zombie, place 5 at DDEV06 by jakexo (https://formatlibrary.com/decks/35660, Format Library)
 
 [main]  # 40 cards
-6170 Silent Magician LV8
-5770 Goblin of Greed
-5770 Goblin of Greed
-6167 Silent Magician LV4
-6167 Silent Magician LV4
-6167 Silent Magician LV4
-6599 Chainsaw Insect
-6599 Chainsaw Insect
-6599 Chainsaw Insect
-6755 Destiny Hero - Defender
-6755 Destiny Hero - Defender
-6755 Destiny Hero - Defender
-4529 The Bistro Butcher
-4529 The Bistro Butcher
-5821 Sasuke Samurai #3
-5821 Sasuke Samurai #3
-5661 Des Koala
-5661 Des Koala
-5661 Des Koala
-5391 Second Coin Toss
-4821 Card Destruction
-4895 Upstart Goblin
-4895 Upstart Goblin
-4842 Monster Reborn
-5985 Goblin Thief
-5546 Disturbance Strategy
-5546 Disturbance Strategy
-4950 Gamble
-6146 Greed
-6146 Greed
-6146 Greed
-7235 The Gift of Greed
-5210 Jar of Greed
-6625 Goblin Out of the Frying Pan
-6280 Good Goblin Housekeeping
-6145 Heavy Slump
-5398 Bubble Crash
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+7561 Dark Grepher
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
+7359 Mezuki
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
+4803 Brain Control
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+4817 Mind Control
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+4911 Painful Choice
+4989 Call of the Haunted
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

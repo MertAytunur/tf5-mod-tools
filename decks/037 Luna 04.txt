@@ -1,65 +1,66 @@
 # RCP037 - Luna 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gravekeeper Burn, place 9 at SJCED10 by Rex Mendoza (https://formatlibrary.com/decks/2991, Format Library)
+# Edison list: Lightsworn Fairy, place 1 at IMNCS05 by Dom (https://formatlibrary.com/decks/85583, Format Library)
 
-[main]  # 41 cards
-8617 Battle Fader
-8011 Blackwing - Gale the Whirlwind
-7413 Cyber Valley
-7413 Cyber Valley
-7106 Gravekeeper's Commandant
-7106 Gravekeeper's Commandant
-8639 Gravekeeper's Descendant
-5511 Gravekeeper's Guard
-5509 Gravekeeper's Spy
-5509 Gravekeeper's Spy
-5509 Gravekeeper's Spy
-4597 Morphing Jar
-4054 Sangan
-5432 Book of Moon
-5432 Book of Moon
-5432 Book of Moon
+[main]  # 42 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8595 Shire, Lightsworn Spirit
+5251 Soul of Purity and Light
+7596 Wulf, Lightsworn Beast
+4803 Brain Control
+7868 Charge of the Light Brigade
 6161 Gold Sarcophagus
-6054 Level Limit - Area B
-4938 Messenger of Peace
-5533 Necrovalley
-5533 Necrovalley
-5540 Royal Tribute
-5540 Royal Tribute
-5905 Smashing Ground
-5614 Wave-Motion Cannon
-5614 Wave-Motion Cannon
-5614 Wave-Motion Cannon
-5400 Bottomless Trap Hole
-4911 Painful Choice
-4956 Ceasefire
-7349 Dark Bribe
-7349 Dark Bribe
-5134 Gravity Bind
-5124 Magic Cylinder
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+4989 Call of the Haunted
 4887 Mirror Force
-5740 Skill Drain
-5740 Skill Drain
-4861 Solemn Judgment
-8609 Starlight Road
-8609 Starlight Road
+4898 Snatch Steal
 5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-8090 Ancient Fairy Dragon
-8038 Arcanite Magician
-8038 Arcanite Magician
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
 7898 Black Rose Dragon
-8036 Blackwing Armor Master
 7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7371 Dark End Dragon
 7736 Goyo Guardian
+7372 Light End Dragon
+7737 Magical Android
 7549 Mist Wurm
 7734 Stardust Dragon
-7734 Stardust Dragon
+8085 Tempest Magician
 7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

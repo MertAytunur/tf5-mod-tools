@@ -1,17 +1,20 @@
 # RCP102 - Lioside 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Ancient Gear Machina, place 1 at BCS01 by Ryanide (https://formatlibrary.com/decks/20654, Format Library)
+# Edison list: Ancient Gear Machina, place 9 at BEAK08 by Pana2525 (https://formatlibrary.com/decks/46655, Format Library)
 
 [main]  # 40 cards
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
 6932 Ancient Gear Gadjiltron Dragon
 6932 Ancient Gear Gadjiltron Dragon
-8617 Battle Fader
-8617 Battle Fader
-7413 Cyber Valley
-7413 Cyber Valley
-7413 Cyber Valley
-6558 Gorz the Emissary of Darkness
-6308 Machina Force
+6932 Ancient Gear Gadjiltron Dragon
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6390 Cyber Dragon
+6390 Cyber Dragon
+5031 Injection Fairy Lily
 8692 Machina Fortress
 8692 Machina Fortress
 8692 Machina Fortress
@@ -19,46 +22,43 @@
 8693 Machina Gearframe
 8693 Machina Gearframe
 8694 Machina Peacekeeper
-8694 Machina Peacekeeper
-8694 Machina Peacekeeper
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
 4803 Brain Control
 7683 Geartown
 7683 Geartown
 7683 Geartown
 4891 Heavy Storm
 5129 Limiter Removal
-5498 Machine Duplication
-5498 Machine Duplication
-4817 Mind Control
+6759 Mausoleum of the Emperor
 4909 Mystical Space Typhoon
 5537 Terraforming
 5537 Terraforming
 5537 Terraforming
-7857 Zombie World
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-4342 Dark Hole
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
+4343 Raigeki
+4887 Mirror Force
+4861 Solemn Judgment
 5114 Torrential Tribute
 5446 Trap Dustshoot
+8223 Trap Stun
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7616 Ultimate Ancient Gear Golem
 7552 Ally of Justice Catastor
 8090 Ancient Fairy Dragon
 7987 Armory Arm
 7898 Black Rose Dragon
+8036 Blackwing Armor Master
 7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
-7848 Doomkaiser Dragon
 7736 Goyo Guardian
 8137 Power Tool Dragon
-7735 Red Dragon Archfiend
 7734 Stardust Dragon
-7738 Thought Ruler Archfiend
 8334 XX-Saber Gottoms
 
 [side]  # 0 cards

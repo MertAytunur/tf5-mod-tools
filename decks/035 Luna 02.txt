@@ -1,51 +1,65 @@
 # RCP035 - Luna 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 7 at EWCQ07 by rykoko7 (https://formatlibrary.com/decks/41581, Format Library)
 
-[main]  # 40 cards
-5024 Fairy King Truesdale
-4609 Fairy Dragon
-4369 Fairy's Gift
-8294 Sunlight Unicorn
-8294 Sunlight Unicorn
-5201 Dancing Fairy
-5201 Dancing Fairy
-5201 Dancing Fairy
-5197 Fire Princess
-8442 Regulus
-8442 Regulus
-6413 Jerry Beans Man
-4214 Petit Angel
-5654 Pixie Knight
-4198 Key Mace
-8292 Kuribon
-8292 Kuribon
-8292 Kuribon
-8293 Sunny Pixie
-6092 Watapon
-4320 Horn of the Unicorn
-8338 Ancient Forest
-8338 Ancient Forest
-8338 Ancient Forest
-8351 Ancient Leaf
-8339 Emergency Assistance
-8339 Emergency Assistance
-5537 Terraforming
-4842 Monster Reborn
-4319 Horn of Light
-4938 Messenger of Peace
-5151 Rain of Mercy
-5125 Solemn Wishes
-8355 Pixie Ring
-5114 Torrential Tribute
-4864 Horn of Heaven
+[main]  # 41 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7796 Aurkus, Lightsworn Druid
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+8595 Shire, Lightsworn Spirit
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7849 Plaguespreader Zombie
+7178 Necro Gardna
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+5127 Cold Wave
+5993 Beckoning Light
+5993 Beckoning Light
+5993 Beckoning Light
+4911 Painful Choice
 4887 Mirror Force
-6217 Divine Wrath
-5990 Wall of Revealing Light
-4989 Call of the Haunted
+5446 Trap Dustshoot
 
-[extra]  # 3 cards
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7550 Flamvell Uruquizas
+8085 Tempest Magician
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8333 Ancient Sacred Wyvern
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7734 Stardust Dragon
+7698 Colossal Fighter
+7549 Mist Wurm
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP134 - Enzo 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Cat Control, place 9 at SJCED10 by Miguel Garcia (https://formatlibrary.com/decks/2990, Format Library)
 
 [main]  # 40 cards
-4054 Sangan
-6330 Guardian Statue
-6330 Guardian Statue
-5422 Guardian Sphinx
-5422 Guardian Sphinx
-6322 Criosphinx
-6326 Grave Ohja
-6326 Grave Ohja
-6640 Exxod, Master of The Guard
-6770 Neo-Spacian Grand Mole
-6254 Golem Sentry
-6254 Golem Sentry
-6321 Hieracosphinx
-6321 Hieracosphinx
-6324 Megarock Dragon
-4597 Morphing Jar
-6331 Medusa Worm
-6331 Medusa Worm
-4915 Giant Rat
-4915 Giant Rat
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-6908 Degenerate Circuit
-4803 Brain Control
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+8639 Gravekeeper's Descendant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+7849 Plaguespreader Zombie
+6262 Rescue Cat
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
 5432 Book of Moon
-4844 Pot of Greed
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5232 Judgment of Anubis
-5232 Judgment of Anubis
-6278 Threatening Roar
-5441 Curse of Royal
-7317 Release from Stone
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5439 Ordeal of a Traveler
-5439 Ordeal of a Traveler
-5990 Wall of Revealing Light
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+5127 Cold Wave
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+4667 Crush Card Virus
+7400 Dimensional Prison
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+8038 Arcanite Magician
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

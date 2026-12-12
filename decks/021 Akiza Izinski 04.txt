@@ -1,47 +1,49 @@
 # RCP021 - Akiza Izinski 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Cat Plant, place 3 at BCS12 by Stevie (https://formatlibrary.com/decks/28053, Format Library)
+# Edison list: Cat Plant, place 2 at BCS08 by Snack (https://formatlibrary.com/decks/23344, Format Library)
 
-[main]  # 40 cards
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
+[main]  # 42 cards
+8005 Debris Dragon
+8005 Debris Dragon
 6654 Dandylion
 6654 Dandylion
-8005 Debris Dragon
-8005 Debris Dragon
-8005 Debris Dragon
-6558 Gorz the Emissary of Darkness
-7568 Lonefire Blossom
-7568 Lonefire Blossom
-7849 Plaguespreader Zombie
-6262 Rescue Cat
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
+4930 Mystic Tomato
 4054 Sangan
 6400 Summoner Monk
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-8089 Tragoedia
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7568 Lonefire Blossom
+7568 Lonefire Blossom
 7893 Tytannial, Princess of Camellias
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-4803 Brain Control
-7868 Charge of the Light Brigade
+5833 Chaos Sorcerer
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+5432 Book of Moon
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
 5236 Foolish Burial
-4891 Heavy Storm
+4803 Brain Control
 4817 Mind Control
+7903 Mark of the Rose
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-6511 Pot of Avarice
-6511 Pot of Avarice
-6511 Pot of Avarice
+4988 Dust Tornado
+4343 Raigeki
 5400 Bottomless Trap Hole
-4842 Monster Reborn
-4989 Call of the Haunted
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
 4887 Mirror Force
-4861 Solemn Judgment
 5114 Torrential Tribute
+4861 Solemn Judgment
 5446 Trap Dustshoot
 
 [extra]  # 15 cards
@@ -58,7 +60,7 @@
 7899 Iron Chain Dragon
 7737 Magical Android
 7549 Mist Wurm
+7735 Red Dragon Archfiend
 7734 Stardust Dragon
-7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -8,7 +8,17 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 PORT = 8737   # TF3 editor uses 8733, TF6 8736; different ports so they can run side by side
 C = cards.load()
 BYNAME = {v.lower(): k for k, v in C.items()}
-BAN = {int(k): v for k, v in json.load(open(os.path.join(HERE, 'banlist_ids.json'))).items()}
+def edison_list():
+    """Limits from custom_banlist.txt (the Edison list the owner plays with, installed in the game as YGTF001.YGL)."""
+    out, lim = {}, None
+    for raw in open(os.path.join(ROOT, 'custom_banlist.txt'), encoding='utf-8'):
+        s = raw.strip()
+        if not s or s.startswith('//') or s.lower().startswith('name'): continue
+        if s.startswith('['): lim = {'[forbidden]': 0, '[limited]': 1, '[semi-limited]': 2}.get(s.lower()); continue
+        if lim is not None and s.lower() in BYNAME: out[BYNAME[s.lower()]] = lim
+    return out
+BAN = edison_list()
+FORBIDDEN_ALLOWED = 1   # owner, 2026-12-12: "1 forbidden card is not a illegal deck" (one copy of one forbidden card, as the game allows)
 EXTRA_KINDS = build.EXTRA_KINDS
 
 def card_texts():
@@ -45,9 +55,12 @@ def problems(d):
     if not 40 <= len(d['main']) <= 60: out.append(f'main deck has {len(d["main"])} cards (needs 40-60)')
     if len(d['extra']) > 15: out.append(f'extra deck has {len(d["extra"])} cards (max 15)')
     if len(d['side']) > 15: out.append(f'side deck has {len(d["side"])} cards (max 15)')
-    for cid, k in collections.Counter(d['main'] + d['extra'] + d['side']).items():
+    cnt = collections.Counter(d['main'] + d['extra'] + d['side'])
+    forb = sum(k for cid, k in cnt.items() if BAN.get(cid, 3) == 0)
+    if forb > FORBIDDEN_ALLOWED: out.append(f'{forb} forbidden cards (only {FORBIDDEN_ALLOWED} allowed)')
+    for cid, k in cnt.items():
         lim = BAN.get(cid, 3)
-        if k > lim: out.append(f'{C[cid]}: {k} copies ({"forbidden" if lim == 0 else "limit " + str(lim)})')
+        if lim > 0 and k > lim: out.append(f'{C[cid]}: {k} copies (limit {lim})')
     for cid in set(d['main'] + d['side']):
         if KIND.get(cid) in EXTRA_KINDS and cid in d['main']: out.append(f'{C[cid]} is an extra-deck monster in the main deck')
     for cid in set(d['extra']):

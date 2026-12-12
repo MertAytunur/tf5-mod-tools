@@ -1,63 +1,64 @@
 # RCP239 - Rayna 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 3 at BCS09 by Tegalik (https://formatlibrary.com/decks/25394, Format Library)
 
 [main]  # 40 cards
-8132 Endymion, the Master Magician
-8132 Endymion, the Master Magician
-5833 Chaos Sorcerer
-5658 Royal Magical Library
-5658 Royal Magical Library
-5476 Toon Gemini Elf
-7799 Magical Exemplar
-7799 Magical Exemplar
-8134 Defender, the Magical Knight
-8134 Defender, the Magical Knight
-8134 Defender, the Magical Knight
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7690 Frequency Magician
-7690 Frequency Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-6901 Instant Fusion
-5660 Tribe-Infecting Virus
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-4899 Chorus of Sanctuary
-5752 Magical Dimension
-5537 Terraforming
-5537 Terraforming
-5474 Toon Table of Contents
-5474 Toon Table of Contents
-5474 Toon Table of Contents
-8135 Magical Citadel of Endymion
-8135 Magical Citadel of Endymion
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-5684 Anti-Spell
-5684 Anti-Spell
-6168 Magician's Circle
-6168 Magician's Circle
+6558 Gorz the Emissary of Darkness
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+5824 Freed the Brave Wanderer
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7413 Cyber Valley
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4817 Mind Control
+4803 Brain Control
+5432 Book of Moon
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7400 Dimensional Prison
+4678 Harpie's Feather Duster
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4988 Dust Tornado
+4989 Call of the Haunted
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-4501 Musician King
-4501 Musician King
-4501 Musician King
-4121 Kamionwizard
-4121 Kamionwizard
-4121 Kamionwizard
-8038 Arcanite Magician
-8038 Arcanite Magician
-8038 Arcanite Magician
-8479 Explosive Magician
-8479 Explosive Magician
-8479 Explosive Magician
-8085 Tempest Magician
-8085 Tempest Magician
-8085 Tempest Magician
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

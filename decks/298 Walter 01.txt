@@ -1,16 +1,11 @@
 # RCP298 - Walter 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: X-Saber, place 9 at BEAK02 by Kapachi (https://formatlibrary.com/decks/18283, Format Library)
+# Edison list: X-Saber, place 4 at EWCQ09 by Karthi_Tekkz (https://formatlibrary.com/decks/50713, Format Library)
 
-[main]  # 41 cards
-4915 Giant Rat
-4915 Giant Rat
-6558 Gorz the Emissary of Darkness
+[main]  # 40 cards
 6262 Rescue Cat
 7595 Ryko, Lightsworn Hunter
 7595 Ryko, Lightsworn Hunter
-4054 Sangan
-6400 Summoner Monk
 8755 Super-Nimble Mega Hamster
 8755 Super-Nimble Mega Hamster
 7537 X-Saber Airbellum
@@ -19,47 +14,51 @@
 8753 XX-Saber Emmersblade
 8753 XX-Saber Emmersblade
 8753 XX-Saber Emmersblade
+8326 XX-Saber Faultroll
 8326 XX-Saber Faultroll
 8326 XX-Saber Faultroll
 8522 XX-Saber Fulhelmknight
 8522 XX-Saber Fulhelmknight
 8522 XX-Saber Fulhelmknight
 8327 XX-Saber Ragigura
-5432 Book of Moon
+8327 XX-Saber Ragigura
+8637 XX-Saber Garsem
 5432 Book of Moon
 5432 Book of Moon
 4803 Brain Control
-5127 Cold Wave
 4891 Heavy Storm
 4817 Mind Control
-5400 Bottomless Trap Hole
-4844 Pot of Greed
-7400 Dimensional Prison
-8282 Gottoms' Emergency Call
+4909 Mystical Space Typhoon
+8197 One for One
+6511 Pot of Avarice
 8282 Gottoms' Emergency Call
 8282 Gottoms' Emergency Call
 4887 Mirror Force
+7400 Dimensional Prison
+7400 Dimensional Prison
+4678 Harpie's Feather Duster
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+8609 Starlight Road
 4861 Solemn Judgment
-5114 Torrential Tribute
-5446 Trap Dustshoot
-8223 Trap Stun
-8223 Trap Stun
 
 [extra]  # 15 cards
-7403 Chimeratech Fortress Dragon
-7552 Ally of Justice Catastor
-8038 Arcanite Magician
-7987 Armory Arm
-7898 Black Rose Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
-7736 Goyo Guardian
-7549 Mist Wurm
-7734 Stardust Dragon
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8655 XX-Saber Hyunlei
 7551 X-Saber Urbellum
-8334 XX-Saber Gottoms
-8334 XX-Saber Gottoms
-8655 XX-Saber Hyunlei
-8655 XX-Saber Hyunlei
+7734 Stardust Dragon
+7734 Stardust Dragon
+7549 Mist Wurm
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7698 Colossal Fighter
+7898 Black Rose Dragon
+7987 Armory Arm
+7738 Thought Ruler Archfiend
+7552 Ally of Justice Catastor
 
 [side]  # 0 cards

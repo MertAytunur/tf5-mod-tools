@@ -1,48 +1,65 @@
 # RCP277 - Moses 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Zombie, place 1 at IMNCS03 by eggera (https://formatlibrary.com/decks/73950, Format Library)
 
-[main]  # 40 cards
-7184 Vennominaga the Deity of Poisonous Snakes
-7184 Vennominaga the Deity of Poisonous Snakes
-7522 Evil Dragon Ananta
-7183 Vennominon the King of Poisonous Snakes
-7183 Vennominon the King of Poisonous Snakes
-7183 Vennominon the King of Poisonous Snakes
-7181 Venom Boa
-7181 Venom Boa
-7181 Venom Boa
-7194 Venom Cobra
-7194 Venom Cobra
-7194 Venom Cobra
-7182 Venom Serpent
-7182 Venom Serpent
-7182 Venom Serpent
-7180 Venom Snake
-7180 Venom Snake
-7180 Venom Snake
-4911 Painful Choice
-4911 Painful Choice
+[main]  # 41 cards
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7215 Zombie Master
+7359 Mezuki
+5561 Goblin Zombie
+5561 Goblin Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7849 Plaguespreader Zombie
+5526 Spirit Reaper
+6784 Elemental Hero Stratos
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+7561 Dark Grepher
+4054 Sangan
+5328 Reinforcement of the Army
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4842 Monster Reborn
-7166 Snake Rain
-5537 Terraforming
-8660 Viper's Rebirth
-8660 Viper's Rebirth
-7189 Venom Shot
-7164 Venom Swamp
-7164 Venom Swamp
-5114 Torrential Tribute
-7169 Rise of the Snake Deity
-7169 Rise of the Snake Deity
-7168 Snake Deity's Command
-7168 Snake Deity's Command
+5236 Foolish Burial
+7570 Allure of Darkness
+4803 Brain Control
+4817 Mind Control
+6782 Future Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4887 Mirror Force
-7167 Damage = Reptile
-6582 Damage Condenser
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
+5114 Torrential Tribute
 4989 Call of the Haunted
+4861 Solemn Judgment
+5446 Trap Dustshoot
+6078 Return from the Different Dimension
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4667 Crush Card Virus
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
 
 [side]  # 0 cards

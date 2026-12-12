@@ -1,54 +1,64 @@
 # RCP062 - Sherry LeBlanc 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Tethys Turbo, place 5 at IMNCS03 by Mr. Z (https://formatlibrary.com/decks/73834, Format Library)
 
 [main]  # 40 cards
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-5209 Marie the Fallen One
+5023 Airknight Parshath
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+7413 Cyber Valley
 5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+7572 Hecatrice
+7572 Hecatrice
+7572 Hecatrice
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
 7574 Honest
 7574 Honest
-5207 The Forgiving Maiden
-5207 The Forgiving Maiden
-9201 Sacred Knight Joan
-9201 Sacred Knight Joan
-3711 Sacred Knight's Shield Bearer
-5824 Freed the Brave Wanderer
-5824 Freed the Brave Wanderer
-3710 Horse of the Floral Knights
-3710 Horse of the Floral Knights
-3709 Sacred Knight's Spearholder
-3709 Sacred Knight's Spearholder
-9198 Fleur Synchron
-9198 Fleur Synchron
-6941 Burial from a Different Dimension
-4891 Heavy Storm
-4898 Snatch Steal
-5328 Reinforcement of the Army
-5212 United We Stand
+4924 Shining Angel
+4924 Shining Angel
+5251 Soul of Purity and Light
+7347 Splendid Venus
+7560 Tethys, Goddess of Light
+7560 Tethys, Goddess of Light
+4803 Brain Control
 7519 D.D.R. - Different Dimension Reincarnation
-4910 Giant Trunade
-6782 Future Fusion
-4837 Polymerization
-4837 Polymerization
-6078 Return from the Different Dimension
-5114 Torrential Tribute
-9200 Liberty at Last!
-9200 Liberty at Last!
-4887 Mirror Force
-3719 Chain Close
-5993 Beckoning Light
-3718 Floral Shield
-3716 For Our Dreams
+7493 Hidden Armory
+7493 Hidden Armory
+4817 Mind Control
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
 4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5660 Tribe-Infecting Virus
+4866 Royal Decree
+4866 Royal Decree
 
-[extra]  # 6 cards
-5208 St. Joan
-5208 St. Joan
-3714 Centaur Mina
-3714 Centaur Mina
-9199 Chevalier de Fleur
-9199 Chevalier de Fleur
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -203,7 +203,9 @@ function problems() {
   if (deck.main.length < 40 || deck.main.length > 80) out.push(`Main deck has ${deck.main.length} cards (needs 40–80)`);
   if (deck.side.length > 15) out.push(`Side deck has ${deck.side.length} cards (max 15)`);
   const cnt = {}; for (const s of ['main','extra','side']) for (const id of deck[s]) cnt[id] = (cnt[id]||0) + 1;
-  for (const id in cnt) { const c = BY[id]; if (cnt[id] > c.lim) out.push(`${c.name}: ${cnt[id]} copies (${c.lim===0?'forbidden':'limit '+c.lim})`); }
+  let forb = 0; for (const id in cnt) if (BY[id].lim === 0) forb += cnt[id];
+  if (forb > 1) out.push(`${forb} forbidden cards (only 1 allowed)`);   // one forbidden card is legal (owner, 2026-12-12)
+  for (const id in cnt) { const c = BY[id]; if (c.lim > 0 && cnt[id] > c.lim) out.push(`${c.name}: ${cnt[id]} copies (limit ${c.lim})`); }
   for (const id of new Set(deck.main)) if (EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is an extra-deck monster in the main deck`);
   for (const id of new Set(deck.extra)) if (!EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is not an extra-deck monster but is in the extra deck`);
   return out;
@@ -244,7 +246,9 @@ function add(id, sec) {
   if (!sec) sec = EXTRA.has(c.kind) ? 'extra' : 'main';
   if (total(id) >= 3) return toast(`Already 3 copies of ${c.name}`);
   deck[sec].push(id);
-  if (total(id) > c.lim) toast(`${c.name} is ${c.lim===0?'FORBIDDEN':'limited to '+c.lim} in-game`);
+  if (c.lim === 0) { let f = 0; for (const s of ['main','extra','side']) for (const x of deck[s]) if (BY[x].lim === 0) f++;
+    if (f > 1) toast(`${f} forbidden cards: only 1 is allowed`); }
+  else if (total(id) > c.lim) toast(`${c.name} is limited to ${c.lim} in-game`);
   renderDeck(); renderCards(true);
 }
 function removeOne(id, sec) { const i = deck[sec].lastIndexOf(id); if (i >= 0) deck[sec].splice(i, 1); }

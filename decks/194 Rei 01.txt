@@ -1,48 +1,64 @@
 # RCP194 - Rei 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell Zombie, place 17 at DDEV01 by Fitz (https://formatlibrary.com/decks/4607, Format Library)
 
 [main]  # 40 cards
-5647 Amazoness Tiger
-5647 Amazoness Tiger
-5195 Amazoness Archer
-5195 Amazoness Archer
-8963 Amazoness Queen
-8963 Amazoness Queen
-8962 Amazoness Trainee
-8962 Amazoness Trainee
-5295 Amazoness Fighter
-5291 Amazoness Chain Master
-5291 Amazoness Chain Master
-5284 Amazoness Swords Woman
-5284 Amazoness Swords Woman
-8961 Amazoness Sage
-8961 Amazoness Sage
-5645 Amazoness Paladin
-5645 Amazoness Paladin
-5646 Amazoness Blowpiper
-5646 Amazoness Blowpiper
-8984 Amazoness Village
-8984 Amazoness Village
-5182 Amazoness Arena
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+7849 Plaguespreader Zombie
+7215 Zombie Master
+5526 Spirit Reaper
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6939 Card Trooper
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+7421 Dark Armed Dragon
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-5355 Shrink
-4844 Pot of Greed
-5328 Reinforcement of the Army
-5212 United We Stand
-5212 United We Stand
-5537 Terraforming
-5537 Terraforming
-4905 Rush Recklessly
-4905 Rush Recklessly
-4910 Giant Trunade
-9003 Amazoness Willpower
-9003 Amazoness Willpower
-5286 Amazoness Archers
-5286 Amazoness Archers
+4803 Brain Control
+4817 Mind Control
+7868 Charge of the Light Brigade
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+4907 The Forceful Sentry
+5446 Trap Dustshoot
 5114 Torrential Tribute
+4861 Solemn Judgment
 4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+8223 Trap Stun
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7851 Revived King Ha Des
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7371 Dark End Dragon
 
 [side]  # 0 cards

@@ -1,54 +1,65 @@
 # RCP326 - Lara 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Zombie, place 2 at DDEV04 by Pizza (https://formatlibrary.com/decks/27777, Format Library)
 
-[main]  # 40 cards
+[main]  # 41 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
 5561 Goblin Zombie
 5561 Goblin Zombie
-7215 Zombie Master
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
+6558 Gorz the Emissary of Darkness
 7359 Mezuki
-5956 Soul-Absorbing Bone Tower
-5956 Soul-Absorbing Bone Tower
-5526 Spirit Reaper
-7611 The Lady in Wight
-7611 The Lady in Wight
+4930 Mystic Tomato
+4930 Mystic Tomato
 7849 Plaguespreader Zombie
-4597 Morphing Jar
-4030 Skull Servant
-4030 Skull Servant
-6341 King of the Skull Servants
-6341 King of the Skull Servants
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-6941 Burial from a Different Dimension
-5236 Foolish Burial
-5162 Creature Swap
-4911 Painful Choice
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
+5526 Spirit Reaper
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4891 Heavy Storm
+4817 Mind Control
 4909 Mystical Space Typhoon
-5430 Book of Life
-5430 Book of Life
-7223 Symbols of Duty
-7223 Symbols of Duty
-7389 Hand Destruction
-7389 Hand Destruction
-4821 Card Destruction
-4354 Swords of Revealing Light
-4964 Nobleman of Extermination
-4964 Nobleman of Extermination
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+4898 Snatch Steal
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+8609 Starlight Road
 5114 Torrential Tribute
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7636 Limit Reverse
-7636 Limit Reverse
+5446 Trap Dustshoot
 
-[extra]  # 6 cards
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
 7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
+7550 Flamvell Uruquizas
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7549 Mist Wurm
 7851 Revived King Ha Des
-7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

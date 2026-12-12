@@ -1,48 +1,64 @@
 # RCP303 - Hayden 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Blackwing, place 1 at EGWCQ25 by 1V9decimo (https://formatlibrary.com/decks/67547, Format Library)
 
 [main]  # 40 cards
-9179 Evigishki Soul Ogre
-9179 Evigishki Soul Ogre
-9178 Evigishki Mind Augus
-8648 Djinn Cursenchanter of Rituals
-8473 Djinn Presider of Rituals
-7423 Armageddon Knight
-7423 Armageddon Knight
-7423 Armageddon Knight
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-9162 Gishki Ariel
-9162 Gishki Ariel
-9161 Gishki Chain
-9161 Gishki Chain
-9160 Gishki Marker
-9160 Gishki Marker
-9158 Gishki Abyss
-9158 Gishki Abyss
-9158 Gishki Abyss
-9159 Gishki Vanity
-9159 Gishki Vanity
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-5908 Salvage
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8011 Blackwing - Gale the Whirlwind
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7421 Dark Armed Dragon
+7570 Allure of Darkness
+8203 Black Whirlwind
+8203 Black Whirlwind
 4803 Brain Control
-4910 Giant Trunade
-9182 Gishki Ceremonial Mirror
-9182 Gishki Ceremonial Mirror
-9182 Gishki Ceremonial Mirror
-9185 Ceremonial Mirror Meditation
-9185 Ceremonial Mirror Meditation
-5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
+4891 Heavy Storm
+4909 Mystical Space Typhoon
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
 4966 Premature Burial
-4989 Call of the Haunted
+4887 Mirror Force
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+5446 Trap Dustshoot
+4988 Dust Tornado
+4861 Solemn Judgment
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8476 Blackwing - Silverwind the Ascendant
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

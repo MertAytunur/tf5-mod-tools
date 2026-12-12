@@ -1,50 +1,68 @@
 # RCP026 - Leo 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 9 at SJCED10 by Enye Gilmore (https://formatlibrary.com/decks/2996, Format Library)
 
-[main]  # 40 cards
-8016 Morphtronic Slingen
-8016 Morphtronic Slingen
-8167 Morphtronic Videon
-8167 Morphtronic Videon
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-7882 Gadget Driver
-7882 Gadget Driver
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
+[main]  # 44 cards
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+5129 Limiter Removal
 4909 Mystical Space Typhoon
-8204 Junk Box
-8204 Junk Box
-3639 Central Shield
-8205 Double Tool C&D
-8205 Double Tool C&D
-7906 Morphtronic Accelerator
-7906 Morphtronic Accelerator
-8045 Morphtronic Map
-8045 Morphtronic Map
-4910 Giant Trunade
-3638 Power Converter
-8664 Power Pickaxe
-4966 Premature Burial
-8663 Break! Draw!
-3640 Pain to Power
-8662 Rocket Pilder
-8224 Morphtronic Bind
-8224 Morphtronic Bind
-8851 Power Break
-8851 Power Break
-4989 Call of the Haunted
+4963 Nobleman of Crossout
+4963 Nobleman of Crossout
+4342 Dark Hole
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
 
-[extra]  # 2 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
 8137 Power Tool Dragon
-8137 Power Tool Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

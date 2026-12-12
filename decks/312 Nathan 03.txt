@@ -1,63 +1,64 @@
 # RCP312 - Nathan 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Beat, place 1 at BCS11 by moxies (https://formatlibrary.com/decks/27234, Format Library)
 
 [main]  # 40 cards
-9169 Windaar, Sage of Gusto
-9169 Windaar, Sage of Gusto
-9166 Gusto Thunbolt
-9166 Gusto Thunbolt
-9166 Gusto Thunbolt
-9168 Caam, Serenity of Gusto
-9168 Caam, Serenity of Gusto
-9168 Caam, Serenity of Gusto
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-7038 Hunter Owl
-7038 Hunter Owl
-7038 Hunter Owl
-9164 Gusto Gulldo
-9164 Gusto Gulldo
-9164 Gusto Gulldo
-9167 Winda, Priestess of Gusto
-9167 Winda, Priestess of Gusto
-9165 Gusto Egul
-9165 Gusto Egul
-9165 Gusto Egul
-4891 Heavy Storm
-9183 Contact with Gusto
-9183 Contact with Gusto
-5162 Creature Swap
-5162 Creature Swap
-5660 Tribe-Infecting Virus
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7574 Honest
+7574 Honest
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+8186 Spined Gillman
+8186 Spined Gillman
+6672 E - Emergency Call
+6672 E - Emergency Call
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-4803 Brain Control
-6511 Pot of Avarice
-4910 Giant Trunade
-4354 Swords of Revealing Light
-9186 Blessings for Gusto
-9186 Blessings for Gusto
-5114 Torrential Tribute
-4887 Mirror Force
+5328 Reinforcement of the Army
+4891 Heavy Storm
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4678 Harpie's Feather Duster
+7637 Hero Blast
+7637 Hero Blast
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-7900 Psychic Lifetrancer
-9181 Daigusto Eguls
-9181 Daigusto Eguls
-9181 Daigusto Eguls
-7697 Gaia Knight, the Force of Earth
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
 7552 Ally of Justice Catastor
-9180 Daigusto Gulldos
-9180 Daigusto Gulldos
-9180 Daigusto Gulldos
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
 7737 Magical Android
+7737 Magical Android
+7549 Mist Wurm
+8196 Sea Dragon Lord Gishilnodon
+7734 Stardust Dragon
+7898 Black Rose Dragon
 
 [side]  # 0 cards

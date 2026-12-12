@@ -40,7 +40,7 @@
 4989 Call of the Haunted
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-5660 Tribe-Infecting Virus
+4901 Delinquent Duo
 4866 Royal Decree
 4866 Royal Decree
 

@@ -1,65 +1,64 @@
 # RCP273 - Naomi 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Lightsworn, place 2 at EWCQ10 by JojoSicari (https://formatlibrary.com/decks/55242, Format Library)
+# Edison list: Lightsworn Fairy, place 4 at GLAD01 by Ichigo Kurosaki (https://formatlibrary.com/decks/21320, Format Library)
 
-[main]  # 41 cards
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7849 Plaguespreader Zombie
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+4900 Confiscation
 7599 Judgment Dragon
 7599 Judgment Dragon
-7421 Dark Armed Dragon
-5833 Chaos Sorcerer
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7796 Aurkus, Lightsworn Druid
-7594 Lumina, Lightsworn Summoner
-7593 Garoth, Lightsworn Warrior
+7574 Honest
+7574 Honest
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
 7591 Jain, Lightsworn Paladin
 7797 Ehren, Lightsworn Monk
-7597 Celestia, Lightsworn Angel
-7596 Wulf, Lightsworn Beast
-7596 Wulf, Lightsworn Beast
-7516 Caius the Shadow Monarch
-7849 Plaguespreader Zombie
-7178 Necro Gardna
-6558 Gorz the Emissary of Darkness
-6980 D.D. Crow
-6980 D.D. Crow
-8089 Tragoedia
-7574 Honest
-7574 Honest
-6939 Card Trooper
-6879 Snipe Hunter
+7796 Aurkus, Lightsworn Druid
+7594 Lumina, Lightsworn Summoner
+8595 Shire, Lightsworn Spirit
 7868 Charge of the Light Brigade
 7625 Solar Recharge
 7625 Solar Recharge
 7625 Solar Recharge
-7570 Allure of Darkness
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-4803 Brain Control
-6511 Pot of Avarice
-4891 Heavy Storm
-5446 Trap Dustshoot
-4960 Imperial Order
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5993 Beckoning Light
+5993 Beckoning Light
+4989 Call of the Haunted
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7552 Ally of Justice Catastor
 7987 Armory Arm
-7898 Black Rose Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
-7371 Dark End Dragon
-7736 Goyo Guardian
+7552 Ally of Justice Catastor
 7737 Magical Android
-7549 Mist Wurm
-7735 Red Dragon Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
 8085 Tempest Magician
-7738 Thought Ruler Archfiend
-8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7864 Avenging Knight Parshath
+7698 Colossal Fighter
 7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7549 Mist Wurm
+7372 Light End Dragon
+7735 Red Dragon Archfiend
 
 [side]  # 0 cards

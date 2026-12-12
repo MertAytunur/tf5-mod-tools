@@ -1,48 +1,68 @@
 # RCP165 - Rie 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 3 at GOPPO02 by Artemis (https://formatlibrary.com/decks/68102, Format Library)
 
-[main]  # 40 cards
-8089 Tragoedia
-9176 Steelswarm Girastag
-9176 Steelswarm Girastag
-9176 Steelswarm Girastag
-6558 Gorz the Emissary of Darkness
-9175 Steelswarm Moth
-9175 Steelswarm Moth
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-9174 Steelswarm Mantis
-9174 Steelswarm Mantis
-7423 Armageddon Knight
-7423 Armageddon Knight
-7561 Dark Grepher
-7561 Dark Grepher
+[main]  # 44 cards
+8011 Blackwing - Gale the Whirlwind
+7143 Botanical Lion
 6939 Card Trooper
-9171 Steelswarm Scout
-9171 Steelswarm Scout
-9170 Steelswarm Cell
-9170 Steelswarm Cell
-9170 Steelswarm Cell
-7151 Recurring Nightmare
-7151 Recurring Nightmare
-4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4930 Mystic Tomato
+7178 Necro Gardna
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
 4803 Brain Control
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
-4910 Giant Trunade
-7570 Allure of Darkness
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+4891 Heavy Storm
+7903 Mark of the Rose
+7903 Mark of the Rose
+4817 Mind Control
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+5860 Chaos Emperor Dragon - Envoy of the End
+8197 One for One
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+6619 Karma Cut
+6619 Karma Cut
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
 5114 Torrential Tribute
-9187 Infestation Wave
-9187 Infestation Wave
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7737 Magical Android
+7552 Ally of Justice Catastor
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8036 Blackwing Armor Master
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

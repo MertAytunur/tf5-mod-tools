@@ -6,7 +6,7 @@ robots.txt of formatlibrary.com only disallows /ads. One request every 1.5 s."""
 import json, os, time, urllib.request, collections, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.join(HERE, '..', 'formatlibrary')
-PER = 5
+PER = 12
 SKIP_TYPES = {None, 'None', 'Other'}
 
 def wanted(index):

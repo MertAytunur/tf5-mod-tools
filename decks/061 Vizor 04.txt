@@ -1,63 +1,64 @@
 # RCP061 - Vizor 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gadget, place 2 at SJCED10 by Renaldo Lainez (https://formatlibrary.com/decks/2982, Format Library)
 
 [main]  # 40 cards
-8089 Tragoedia
-9084 Power Giant
-9084 Power Giant
-7591 Jain, Lightsworn Paladin
-7591 Jain, Lightsworn Paladin
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-6939 Card Trooper
-7687 Junk Synchron
-7687 Junk Synchron
-7687 Junk Synchron
-6654 Dandylion
-6654 Dandylion
+8011 Blackwing - Gale the Whirlwind
+6390 Cyber Dragon
+6390 Cyber Dragon
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6558 Gorz the Emissary of Darkness
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
 7849 Plaguespreader Zombie
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-8933 Effect Veiler
-9095 Glow-Up Bulb
-3686 Tech Genus Cyber Magician SC-01
-3686 Tech Genus Cyber Magician SC-01
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+8089 Tragoedia
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+4835 Fissure
+4835 Fissure
+4835 Fissure
+6130 Hammer Shot
+6130 Hammer Shot
 4891 Heavy Storm
-5835 Black Luster Soldier - Envoy of the Beginning
-5330 The Warrior Returning Alive
-5328 Reinforcement of the Army
-7625 Solar Recharge
-7625 Solar Recharge
-7625 Solar Recharge
-9122 Tuning
-9122 Tuning
-6511 Pot of Avarice
-4910 Giant Trunade
-7868 Charge of the Light Brigade
-8197 One for One
-3650 Cursed Prison
-7010 The Transmigration Prophecy
-4989 Call of the Haunted
+5217 Lightning Vortex
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+5660 Tribe-Infecting Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5399 Royal Oppression
+5399 Royal Oppression
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-9119 Red Nova Dragon
-9117 Shooting Star Dragon
-3692 Tech Genus Blade Gunner MAXX-10000
-8860 Junk Destroyer
-7734 Stardust Dragon
-7735 Red Dragon Archfiend
-8581 Junk Archer
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8090 Ancient Fairy Dragon
+7864 Avenging Knight Parshath
 7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7697 Gaia Knight, the Force of Earth
 7736 Goyo Guardian
-7696 Junk Warrior
-3690 Tech Genus Power Gladiator WAX-1000
-3691 Tech Genus Wonder Magician SCX-1000
-3691 Tech Genus Wonder Magician SCX-1000
-7987 Armory Arm
-9118 Formula Synchron
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

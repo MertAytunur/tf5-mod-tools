@@ -30,7 +30,7 @@
 4938 Messenger of Peace
 4968 Prohibition
 4968 Prohibition
-4842 Monster Reborn
+4844 Pot of Greed
 4989 Call of the Haunted
 8675 Fiendish Chain
 8675 Fiendish Chain

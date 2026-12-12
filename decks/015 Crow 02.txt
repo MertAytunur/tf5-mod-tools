@@ -1,60 +1,64 @@
 # RCP015 - Crow 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Blackwing, place 1 at ELCQ25D by Sonny Liston (https://formatlibrary.com/decks/68065, Format Library)
 
 [main]  # 40 cards
-9093 Blackwing - Aurora the Northern Lights
-9094 Blackwing - Abrolhos the Megaquake
-8165 Blackwing - Elphin the Raven
-8013 Blackwing - Sirocco the Dawn
-8013 Blackwing - Sirocco the Dawn
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
 8012 Blackwing - Bora the Spear
 8012 Blackwing - Bora the Spear
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8164 Blackwing - Kalut the Moon Shadow
+8012 Blackwing - Bora the Spear
 8011 Blackwing - Gale the Whirlwind
-8779 Blackwing - Breeze the Zephyr
-9092 Blackwing - Etesian of Two Swords
-8777 Blackwing - Ghibli the Searing Wind
-8778 Blackwing - Gust the Backblast
-8162 Blackwing - Blizzard the Far North
-8162 Blackwing - Blizzard the Far North
-8295 Blackwing - Mistral the Silver Shield
-8297 Blackwing - Fane the Steel Chain
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
 8296 Blackwing - Vayu the Emblem of Honor
-8202 Against the Wind
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7570 Allure of Darkness
+8203 Black Whirlwind
+8203 Black Whirlwind
+4803 Brain Control
 4891 Heavy Storm
-8821 Cards for Black Feathers
-8821 Cards for Black Feathers
-8821 Cards for Black Feathers
-4667 Crush Card Virus
-4910 Giant Trunade
-8043 Raptor Wing Strike
-8820 Black-Winged Strafe
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+7400 Dimensional Prison
+4342 Dark Hole
 6709 Icarus Attack
-8220 Delta Crow - Anti Reverse
-8223 Trap Stun
-8223 Trap Stun
-8222 Fake Feather
-8064 Ebon Arrow
-8841 Black Thunder
-9142 Blackback
-8839 Blackwing - Backlash
-9145 Blackwing - Boobytrap
-4989 Call of the Haunted
+6709 Icarus Attack
+6709 Icarus Attack
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 12 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
 8476 Blackwing - Silverwind the Ascendant
-8476 Blackwing - Silverwind the Ascendant
-8476 Blackwing - Silverwind the Ascendant
-8815 Black-Winged Dragon
-8815 Black-Winged Dragon
-8815 Black-Winged Dragon
-8036 Blackwing Armor Master
-8036 Blackwing Armor Master
-8036 Blackwing Armor Master
 8193 Blackwing Armed Wing
 8193 Blackwing Armed Wing
-8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

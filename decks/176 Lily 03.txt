@@ -1,48 +1,64 @@
 # RCP176 - Lily 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 1 at EWCQMEX24 by Aarontknow1308 (https://formatlibrary.com/decks/47914, Format Library)
 
 [main]  # 40 cards
-4028 Summoned Skull
-4028 Summoned Skull
-4028 Summoned Skull
-7192 Renge, Gatekeeper of Dark World
-7192 Renge, Gatekeeper of Dark World
-7192 Renge, Gatekeeper of Dark World
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5004 Vorse Raider
-5004 Vorse Raider
-5004 Vorse Raider
-4027 Exodia the Forbidden One
-5760 D.D. Trainer
-5760 D.D. Trainer
-5760 D.D. Trainer
-4024 Left Leg of the Forbidden One
-4898 Snatch Steal
-4023 Right Leg of the Forbidden One
-4025 Right Arm of the Forbidden One
-7488 Veil of Darkness
-7488 Veil of Darkness
-7453 Dark Eruption
-7453 Dark Eruption
-7389 Hand Destruction
-7389 Hand Destruction
-7389 Hand Destruction
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-7570 Allure of Darkness
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
-5849 Reload
-5849 Reload
-5849 Reload
-6541 Magical Mallet
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6654 Dandylion
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7788 Dupe Frog
+7788 Dupe Frog
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+6821 Light and Darkness Dragon
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+4803 Brain Control
+6672 E - Emergency Call
+4966 Premature Burial
+6782 Future Fusion
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
+8197 One for One
+5328 Reinforcement of the Army
+4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7696 Junk Warrior
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

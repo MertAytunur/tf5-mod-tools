@@ -1,52 +1,64 @@
 # RCP318 - Edith 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 2 at RBET03 by mwnhydropump (https://formatlibrary.com/decks/1819, Format Library)
 
 [main]  # 40 cards
-6244 Behemoth the King of All Animals
-6244 Behemoth the King of All Animals
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-8964 Lock Cat
-8964 Lock Cat
-5667 Dark Cat with White Tail
-5667 Dark Cat with White Tail
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-6243 Catnipped Kitty
-8812 Key Mouse
-8812 Key Mouse
-5665 Cat's Ear Tribe
-5665 Cat's Ear Tribe
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-4932 Gaia Power
-4932 Gaia Power
-4909 Mystical Space Typhoon
-4818 Scapegoat
-8494 Spiritual Forest
-8494 Spiritual Forest
-5537 Terraforming
-5537 Terraforming
-4354 Swords of Revealing Light
-6274 The Big March of Animals
-6274 The Big March of Animals
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+8538 Clear Vice Dragon
+7567 Prime Material Dragon
+8176 Koa'ki Meiru Drago
+7535 Flamvell Guard
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+6782 Future Fusion
+4821 Card Destruction
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4895 Upstart Goblin
+4895 Upstart Goblin
+4960 Imperial Order
+6511 Pot of Avarice
+6511 Pot of Avarice
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+4891 Heavy Storm
+4910 Giant Trunade
 5217 Lightning Vortex
-4678 Harpie's Feather Duster
-6281 Beast Soul Swap
-6281 Beast Soul Swap
-5544 Raigeki Break
-5544 Raigeki Break
-6439 Spiritual Earth Art - Kurogane
-8380 Berserking
-8380 Berserking
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+6901 Instant Fusion
 
-[extra]  # 4 cards
-8119 Naturia Leodrake
-8119 Naturia Leodrake
-7969 Naturia Beast
-7969 Naturia Beast
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+7403 Chimeratech Fortress Dragon
+4174 Darkfire Dragon
+4501 Musician King
+6657 Elemental Hero Mariner
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+8085 Tempest Magician
+8192 Exploder Dragonwing
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7371 Dark End Dragon
+8195 Trident Dragion
 
 [side]  # 0 cards

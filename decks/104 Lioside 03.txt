@@ -35,7 +35,7 @@
 5537 Terraforming
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-4481 Sinister Serpent
+5660 Tribe-Infecting Virus
 6006 Legacy of Yata-Garasu
 4887 Mirror Force
 4861 Solemn Judgment

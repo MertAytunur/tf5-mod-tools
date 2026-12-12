@@ -1,48 +1,64 @@
 # RCP350 - Alice 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Twilight, place 2 at PKOG01 by Conor Z (https://formatlibrary.com/decks/939, Format Library)
 
 [main]  # 40 cards
-6563 Uria, Lord of Searing Flames
-6563 Uria, Lord of Searing Flames
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-6879 Snipe Hunter
-4054 Sangan
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-4597 Morphing Jar
-4108 Mask of Darkness
-4108 Mask of Darkness
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7591 Jain, Lightsworn Paladin
+7593 Garoth, Lightsworn Warrior
+7594 Lumina, Lightsworn Summoner
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7574 Honest
+7574 Honest
+7599 Judgment Dragon
+7599 Judgment Dragon
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+6980 D.D. Crow
+7421 Dark Armed Dragon
+5833 Chaos Sorcerer
+8755 Super-Nimble Mega Hamster
+7868 Charge of the Light Brigade
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5236 Foolish Burial
+4891 Heavy Storm
+5127 Cold Wave
 4909 Mystical Space Typhoon
-3720 Fallen Paradise
-3720 Fallen Paradise
-4910 Giant Trunade
-4844 Pot of Greed
-5234 Embodiment of Apophis
-5234 Embodiment of Apophis
-5125 Solemn Wishes
-5125 Solemn Wishes
-8357 Imperial Custom
-8357 Imperial Custom
-4993 Mirror Wall
-4993 Mirror Wall
-5114 Torrential Tribute
-5298 Nightmare Wheel
-5298 Nightmare Wheel
-5935 Zoma the Spirit
-5935 Zoma the Spirit
-4887 Mirror Force
-5990 Wall of Revealing Light
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-5113 Fairy Box
-5113 Fairy Box
-4989 Call of the Haunted
+4812 Graceful Charity
+4803 Brain Control
+7570 Allure of Darkness
+5993 Beckoning Light
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7550 Flamvell Uruquizas
+8085 Tempest Magician
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8038 Arcanite Magician
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

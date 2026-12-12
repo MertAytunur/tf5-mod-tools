@@ -1,62 +1,64 @@
 # RCP222 - Cherry 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ancient Gear Machina, place 9 at DDEV03 by dlw20 (https://formatlibrary.com/decks/19392, Format Library)
 
 [main]  # 40 cards
-6087 Andro Sphinx
-6087 Andro Sphinx
-6089 Theinen the Great Sphinx
-6088 Sphinx Teleia
-6088 Sphinx Teleia
-6380 Green Baboon, Defender of the Forest
-6380 Green Baboon, Defender of the Forest
-4915 Giant Rat
-4915 Giant Rat
-5884 Enraged Battle Ox
-5884 Enraged Battle Ox
-5810 Chiron the Mage
-5810 Chiron the Mage
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-6340 Des Wombat
-6340 Des Wombat
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-4108 Mask of Darkness
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+6308 Machina Force
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6316 Ancient Gear Beast
+6770 Neo-Spacian Grand Mole
+8755 Super-Nimble Mega Hamster
+5537 Terraforming
+7683 Geartown
+7683 Geartown
+7683 Geartown
+7857 Zombie World
+4803 Brain Control
 4909 Mystical Space Typhoon
-5905 Smashing Ground
-5005 Ring of Destruction
-6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-4835 Fissure
-4835 Fissure
-4354 Swords of Revealing Light
-5350 Emergency Provisions
-5350 Emergency Provisions
-5838 Wild Nature's Release
-5838 Wild Nature's Release
-6281 Beast Soul Swap
-6281 Beast Soul Swap
-4887 Mirror Force
-6079 Pyramid of Light
-6079 Pyramid of Light
+4891 Heavy Storm
+5129 Limiter Removal
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4678 Harpie's Feather Duster
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5114 Torrential Tribute
+4989 Call of the Haunted
+5446 Trap Dustshoot
+4861 Solemn Judgment
 
-[extra]  # 14 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7549 Mist Wurm
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 7698 Colossal Fighter
-7698 Colossal Fighter
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-8578 Naturia Landoise
-8578 Naturia Landoise
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
-7969 Naturia Beast
-7969 Naturia Beast
+8334 XX-Saber Gottoms
+7549 Mist Wurm
 
 [side]  # 0 cards

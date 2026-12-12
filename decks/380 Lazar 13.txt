@@ -1,56 +1,64 @@
 # RCP380 - Lazar 13
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Beat, place 2 at ELCQ24A by SmokeJ96 (https://formatlibrary.com/decks/47505, Format Library)
 
 [main]  # 40 cards
-4930 Mystic Tomato
-4930 Mystic Tomato
-7839 Genex Neutron
-7839 Genex Neutron
-4742 Blast Sphere
-4742 Blast Sphere
-5596 Helping Robo For Combat
-5596 Helping Robo For Combat
-4762 Reflect Bounder
-4762 Reflect Bounder
-5599 Roulette Barrel
-5599 Roulette Barrel
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-8551 Genex Ally Changer
-8551 Genex Ally Changer
-8001 Black Salvo
-8001 Black Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-5162 Creature Swap
-5835 Black Luster Soldier - Envoy of the Beginning
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8186 Spined Gillman
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6770 Neo-Spacian Grand Mole
+6558 Gorz the Emissary of Darkness
+7574 Honest
+7574 Honest
+6390 Cyber Dragon
+6782 Future Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-6437 Shien's Spy
-6437 Shien's Spy
-5168 Mystic Box
-5168 Mystic Box
-4803 Brain Control
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
-5114 Torrential Tribute
+5328 Reinforcement of the Army
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+6672 E - Emergency Call
+6672 E - Emergency Call
 4887 Mirror Force
-7349 Dark Bribe
-7349 Dark Bribe
-7636 Limit Reverse
-7636 Limit Reverse
+4861 Solemn Judgment
+8609 Starlight Road
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4901 Delinquent Duo
+4989 Call of the Haunted
+5114 Torrential Tribute
+5446 Trap Dustshoot
+7637 Hero Blast
+7637 Hero Blast
 
-[extra]  # 8 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+7737 Magical Android
+7737 Magical Android
+7734 Stardust Dragon
+7734 Stardust Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7403 Chimeratech Fortress Dragon
+7738 Thought Ruler Archfiend
+7987 Armory Arm
+7898 Black Rose Dragon
 
 [side]  # 0 cards

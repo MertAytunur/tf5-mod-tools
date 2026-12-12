@@ -31,7 +31,7 @@
 7868 Charge of the Light Brigade
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4342 Dark Hole
+4481 Sinister Serpent
 4354 Swords of Revealing Light
 7400 Dimensional Prison
 8675 Fiendish Chain

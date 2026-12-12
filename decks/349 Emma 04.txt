@@ -1,63 +1,64 @@
 # RCP349 - Emma 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 1 at MILEF02 by ilmilanista07 (https://formatlibrary.com/decks/47893, Format Library)
 
 [main]  # 40 cards
-9042 Malefic Truth Dragon
-8865 Malefic Stardust Dragon
-8865 Malefic Stardust Dragon
-8865 Malefic Stardust Dragon
-6831 Cyberdark Edge
-6831 Cyberdark Edge
-6832 Cyberdark Keel
-6832 Cyberdark Keel
-6830 Cyberdark Horn
-6830 Cyberdark Horn
-6830 Cyberdark Horn
-7193 Hunter Dragon
-8947 Delta Flyer
-8001 Black Salvo
-8001 Black Salvo
-6118 Masked Dragon
-6118 Masked Dragon
-6118 Masked Dragon
-9048 Dragunity Aklys
-8392 Dragunity Phalanx
-8784 Dread Dragon
-8784 Dread Dragon
-4891 Heavy Storm
-6783 Overload Fusion
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+8639 Gravekeeper's Descendant
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6558 Gorz the Emissary of Darkness
+6308 Machina Force
+6308 Machina Force
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
 4909 Mystical Space Typhoon
-6433 Dragon's Mirror
-4910 Giant Trunade
-7904 Black Garden
-7904 Black Garden
-7904 Black Garden
-6782 Future Fusion
-6782 Future Fusion
-6782 Future Fusion
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+4803 Brain Control
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4887 Mirror Force
 5114 Torrential Tribute
-4667 Crush Card Virus
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-6284 Deck Devastation Virus
-7153 Eradicator Epidemic Virus
-4989 Call of the Haunted
+8609 Starlight Road
+5446 Trap Dustshoot
+7400 Dimensional Prison
+5005 Ring of Destruction
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
 
 [extra]  # 15 cards
-5502 Five-Headed Dragon
-6833 Cyberdark Dragon
-6833 Cyberdark Dragon
-8732 Trishula, Dragon of the Ice barrier
-7698 Colossal Fighter
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7736 Goyo Guardian
+7552 Ally of Justice Catastor
+8476 Blackwing - Silverwind the Ascendant
+7737 Magical Android
 7734 Stardust Dragon
 7734 Stardust Dragon
-7734 Stardust Dragon
-9120 Karakuri Shogun mdl 00 "Burei"
-9120 Karakuri Shogun mdl 00 "Burei"
-7899 Iron Chain Dragon
-7899 Iron Chain Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+8334 XX-Saber Gottoms
+8036 Blackwing Armor Master
+7738 Thought Ruler Archfiend
+7898 Black Rose Dragon
+7371 Dark End Dragon
 
 [side]  # 0 cards

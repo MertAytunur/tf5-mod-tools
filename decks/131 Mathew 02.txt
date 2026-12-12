@@ -1,48 +1,64 @@
 # RCP131 - Mathew 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 3 at DDEV08 by Spore XD (https://formatlibrary.com/decks/60936, Format Library)
 
 [main]  # 40 cards
-5768 Great Maju Garzett
-5768 Great Maju Garzett
-7514 Gaap the Divine Soldier
-7514 Gaap the Divine Soldier
-6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
-5145 Goblin Attack Force
-5145 Goblin Attack Force
-5145 Goblin Attack Force
-5586 Giant Orc
-5586 Giant Orc
-5586 Giant Orc
-5478 Toon Goblin Attack Force
-5478 Toon Goblin Attack Force
-6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-4932 Gaia Power
-4932 Gaia Power
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-4663 Megamorph
-4909 Mystical Space Typhoon
-6130 Hammer Shot
-4343 Raigeki
-4354 Swords of Revealing Light
-5675 My Body as a Shield
-5675 My Body as a Shield
-4861 Solemn Judgment
-5627 Final Attack Orders
-5627 Final Attack Orders
-5627 Final Attack Orders
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+7427 Gigaplant
+7427 Gigaplant
+7893 Tytannial, Princess of Camellias
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+4054 Sangan
+7667 Nettles
+6654 Dandylion
+6654 Dandylion
+7873 Copy Plant
+7903 Mark of the Rose
+7903 Mark of the Rose
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+8435 Supervise
+8435 Supervise
+8435 Supervise
+4891 Heavy Storm
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+5236 Foolish Burial
+4910 Giant Trunade
+4895 Upstart Goblin
+4895 Upstart Goblin
+4842 Monster Reborn
+5446 Trap Dustshoot
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8478 Black Brutdrago
+7549 Mist Wurm
+7987 Armory Arm
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

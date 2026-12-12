@@ -1,54 +1,64 @@
 # RCP170 - Andrea 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 2 at BCS12 by mwnhydropump (https://formatlibrary.com/decks/28052, Format Library)
 
 [main]  # 40 cards
-8396 Jurrac Titano
-8396 Jurrac Titano
-8099 Jurrac Tyrannus
-8566 Jurrac Herra
-7108 Destroyersaurus
-7108 Destroyersaurus
-8397 Jurrac Guaiba
-8397 Jurrac Guaiba
-8097 Jurrac Velo
-8097 Jurrac Velo
-8563 Jurrac Dino
-8563 Jurrac Dino
-8240 Jurrac Brachis
-8240 Jurrac Brachis
-8098 Jurrac Monoloph
-8098 Jurrac Monoloph
-8398 Jurrac Stauriko
-8398 Jurrac Stauriko
-8565 Jurrac Aeolo
-8565 Jurrac Aeolo
+8538 Clear Vice Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+6558 Gorz the Emissary of Darkness
+8176 Koa'ki Meiru Drago
+7567 Prime Material Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+8089 Tragoedia
+7401 Vortex Trooper
+7401 Vortex Trooper
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+7535 Flamvell Guard
+4821 Card Destruction
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+6782 Future Fusion
+4910 Giant Trunade
 4891 Heavy Storm
-8352 Fossil Dig
-8352 Fossil Dig
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5355 Shrink
-4812 Graceful Charity
-6823 Jurassic World
-6823 Jurassic World
-6819 Big Evolution Pill
-6819 Big Evolution Pill
-6822 Tail Swipe
-6822 Tail Swipe
-4905 Rush Recklessly
-4905 Rush Recklessly
-6817 Hunting Instinct
-6817 Hunting Instinct
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+6901 Instant Fusion
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6511 Pot of Avarice
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4895 Upstart Goblin
+4895 Upstart Goblin
+4343 Raigeki
 
-[extra]  # 6 cards
-8577 Jurrac Meteor
-8577 Jurrac Meteor
-8118 Jurrac Giganoto
-8118 Jurrac Giganoto
-8259 Jurrac Velphito
-8259 Jurrac Velphito
+[extra]  # 15 cards
+4174 Darkfire Dragon
+4300 Dragoness the Wicked Knight
+6657 Elemental Hero Mariner
+5502 Five-Headed Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7371 Dark End Dragon
+8192 Exploder Dragonwing
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7734 Stardust Dragon
+8195 Trident Dragion
 
 [side]  # 0 cards

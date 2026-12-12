@@ -1,48 +1,65 @@
 # RCP306 - Zanny 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Cat Control, place 1 at EWCQLEX25 by VIB3S (https://formatlibrary.com/decks/68315, Format Library)
 
-[main]  # 40 cards
-7590 Arcana Force EX - The Dark Ruler
-7344 Arcana Force EX - The Light Ruler
-7589 Arcana Force XXI - The World
-7588 Arcana Force XVIII - The Moon
-3724 Arcana Force XII - The Hanged Man
-7587 Arcana Force XIV - Temperance
-3727 Arcana Force VIII - The Strength
-7585 Arcana Force VI - The Lovers
-7585 Arcana Force VI - The Lovers
-7583 Arcana Force III - The Empress
-7583 Arcana Force III - The Empress
-7586 Arcana Force VII - The Chariot
-7586 Arcana Force VII - The Chariot
-7584 Arcana Force IV - The Emperor
-7584 Arcana Force IV - The Emperor
-7582 Arcana Force I - The Magician
-7582 Arcana Force I - The Magician
-7581 Arcana Force 0 - The Fool
-7581 Arcana Force 0 - The Fool
-7623 Cup of Ace
-7623 Cup of Ace
-4909 Mystical Space Typhoon
-3734 Suit of Sword X
-3734 Suit of Sword X
-5391 Second Coin Toss
-5391 Second Coin Toss
+[main]  # 41 cards
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+8639 Gravekeeper's Descendant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6262 Rescue Cat
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+6400 Summoner Monk
+7849 Plaguespreader Zombie
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6161 Gold Sarcophagus
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-5537 Terraforming
-5537 Terraforming
-7624 Light Barrier
-7624 Light Barrier
-4354 Swords of Revealing Light
-5232 Judgment of Anubis
-5232 Judgment of Anubis
-7642 Arcana Call
-7640 Reversal of Fate
-4988 Dust Tornado
-4343 Raigeki
-7651 Lucky Chance
-7651 Lucky Chance
+4891 Heavy Storm
+4817 Mind Control
+5127 Cold Wave
+5675 My Body as a Shield
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4900 Confiscation
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8038 Arcanite Magician
+8038 Arcanite Magician
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7551 X-Saber Urbellum
+7371 Dark End Dragon
 
 [side]  # 0 cards

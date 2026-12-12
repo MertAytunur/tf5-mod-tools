@@ -1,61 +1,64 @@
 # RCP240 - Rayna 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 3 at BCS11 by Dmitri (https://formatlibrary.com/decks/27217, Format Library)
 
 [main]  # 40 cards
-8132 Endymion, the Master Magician
-8132 Endymion, the Master Magician
-8465 Crusader of Endymion
-8465 Crusader of Endymion
-8465 Crusader of Endymion
-7799 Magical Exemplar
-7799 Magical Exemplar
-8134 Defender, the Magical Knight
-8134 Defender, the Magical Knight
-8134 Defender, the Magical Knight
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7690 Frequency Magician
-7690 Frequency Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-4891 Heavy Storm
-4909 Mystical Space Typhoon
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+8646 Cyber Dragon Zwei
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5824 Freed the Brave Wanderer
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-5752 Magical Dimension
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
-5835 Black Luster Soldier - Envoy of the Beginning
-8135 Magical Citadel of Endymion
-8135 Magical Citadel of Endymion
-8135 Magical Citadel of Endymion
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-4861 Solemn Judgment
-5114 Torrential Tribute
+4891 Heavy Storm
+5675 My Body as a Shield
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5905 Smashing Ground
+4842 Monster Reborn
 4887 Mirror Force
-7010 The Transmigration Prophecy
-7349 Dark Bribe
-7349 Dark Bribe
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
 
-[extra]  # 13 cards
-7549 Mist Wurm
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
-8038 Arcanite Magician
-8038 Arcanite Magician
-8038 Arcanite Magician
-8479 Explosive Magician
-8479 Explosive Magician
-8479 Explosive Magician
-8085 Tempest Magician
-8085 Tempest Magician
-8085 Tempest Magician
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP075 - Lester 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Monster Mash, place 5 at PBR59 by TimPontes (https://formatlibrary.com/decks/87771, Format Library)
 
 [main]  # 40 cards
-3680 Skiel Attack 5
-3681 Skiel Carrier 5
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-3678 Skiel Attack 3
-3679 Skiel Carrier 3
-3700 Absurd Stealer
-3665 Machine Emperor Skiel ∞
-3665 Machine Emperor Skiel ∞
-3658 Sky Core
-3658 Sky Core
-3658 Sky Core
-3667 Skiel Attack
-3667 Skiel Attack
-3668 Skiel Guard
-3668 Skiel Guard
-3669 Skiel Carrier
-3669 Skiel Carrier
-3666 Skiel Top
-3666 Skiel Top
-4891 Heavy Storm
-5236 Foolish Burial
-5162 Creature Swap
-4481 Sinister Serpent
-4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8197 One for One
-3702 Infinity Force
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
-3695 Twin Vortex
-3695 Twin Vortex
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+4901 Delinquent Duo
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+7392 Exodius the Ultimate Forbidden Lord
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+6558 Gorz the Emissary of Darkness
+5031 Injection Fairy Lily
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+6308 Machina Force
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+8089 Tragoedia
+8623 Witch of the Black Rose
+8623 Witch of the Black Rose
+6782 Future Fusion
+5129 Limiter Removal
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

@@ -1,57 +1,64 @@
 # RCP332 - Olivia 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 1 at RBCT by Roghnach (https://formatlibrary.com/decks/2523, Format Library)
 
 [main]  # 40 cards
-7955 Medium of the Ice Barrier
-8726 General Gantala of the Ice Barrier
-8573 General Raiho of the Ice Barrier
-7954 Dai-sojo of the Ice Barrier
-8107 Pilgrim of the Ice Barrier
-8107 Pilgrim of the Ice Barrier
-8572 Sacred Spirit of the Ice Barrier
-8405 Spellbreaker of the Ice Barrier
-9110 Dance Princess of the Ice Barrier
-9110 Dance Princess of the Ice Barrier
-8250 Shock Troops of the Ice Barrier
-8250 Shock Troops of the Ice Barrier
-8570 Defender of the Ice Barrier
-8570 Defender of the Ice Barrier
-8570 Defender of the Ice Barrier
-8571 Warlock of the Ice Barrier
-8108 Geomancer of the Ice Barrier
-8108 Geomancer of the Ice Barrier
-8725 Secret Guards of the Ice Barrier
-7812 Reese the Ice Mistress
-7812 Reese the Ice Mistress
-8346 Water Hazard
-8346 Water Hazard
-8346 Water Hazard
-4933 Umiiruka
-4933 Umiiruka
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7943 Flip Flop Frog
+7602 Unifrog
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8188 Mermaid Archer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+6558 Gorz the Emissary of Darkness
+4803 Brain Control
+5505 Enemy Controller
+8197 One for One
 4891 Heavy Storm
-6137 Big Wave Small Wave
+8493 Moray of Greed
+8493 Moray of Greed
+8493 Moray of Greed
 4909 Mystical Space Typhoon
 5908 Salvage
-4910 Giant Trunade
-4901 Delinquent Duo
-8832 Magic Triangle of the Ice Barrier
-8832 Magic Triangle of the Ice Barrier
-9131 Medallion of the Ice Barrier
-9131 Medallion of the Ice Barrier
-9131 Medallion of the Ice Barrier
-5114 Torrential Tribute
-6440 Spiritual Water Art - Aoi
+5908 Salvage
+5099 Soul Exchange
+5099 Soul Exchange
 4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+6278 Threatening Roar
+4860 Change of Heart
 
-[extra]  # 9 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP212 - Nataly 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Turbo, place 1 at PBR51 by Jonouchi (https://formatlibrary.com/decks/72283, Format Library)
 
 [main]  # 40 cards
-4054 Sangan
-5964 Blowback Dragon
-5964 Blowback Dragon
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-6185 Sasuke Samurai #4
-6185 Sasuke Samurai #4
-6185 Sasuke Samurai #4
-5412 Sasuke Samurai
-5412 Sasuke Samurai
-5412 Sasuke Samurai
-5764 Sasuke Samurai #2
-5764 Sasuke Samurai #2
-6031 Sand Gambler
-6031 Sand Gambler
-4022 Time Wizard
-4022 Time Wizard
-7296 Gambler of Legend
-7296 Gambler of Legend
-5505 Enemy Controller
-5660 Tribe-Infecting Virus
+7423 Armageddon Knight
+7423 Armageddon Knight
+8011 Blackwing - Gale the Whirlwind
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+7421 Dark Armed Dragon
+7561 Dark Grepher
+7561 Dark Grepher
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7570 Allure of Darkness
+4803 Brain Control
+6941 Burial from a Different Dimension
 4891 Heavy Storm
-7623 Cup of Ace
 4909 Mystical Space Typhoon
-5391 Second Coin Toss
-5391 Second Coin Toss
-5391 Second Coin Toss
 5328 Reinforcement of the Army
-4910 Giant Trunade
-6809 The Paths of Destiny
-8357 Imperial Custom
-8357 Imperial Custom
-5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4342 Dark Hole
+6709 Icarus Attack
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 4887 Mirror Force
-5113 Fairy Box
-5113 Fairy Box
-5113 Fairy Box
-7651 Lucky Chance
-7651 Lucky Chance
+5399 Royal Oppression
+5399 Royal Oppression
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
 
 [side]  # 0 cards

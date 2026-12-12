@@ -1,48 +1,65 @@
 # RCP121 - KENYoU 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Control, place 5 at DDEV09 by PapiChurro (https://formatlibrary.com/decks/67932, Format Library)
 
-[main]  # 40 cards
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-7149 Mist Archfiend
-7149 Mist Archfiend
-5381 Asura Priest
-5381 Asura Priest
-7725 Kunoichi
-7725 Kunoichi
-6420 Giant Kozaky
-6420 Giant Kozaky
-5376 Susa Soldier
-5376 Susa Soldier
-4054 Sangan
-4490 Ameba
-4490 Ameba
-4490 Ameba
-7728 Kinka-byo
-7728 Kinka-byo
-7728 Kinka-byo
-5505 Enemy Controller
-5505 Enemy Controller
+[main]  # 41 cards
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+7423 Armageddon Knight
+7423 Armageddon Knight
+8755 Super-Nimble Mega Hamster
+8011 Blackwing - Gale the Whirlwind
+7178 Necro Gardna
+6939 Card Trooper
+5526 Spirit Reaper
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7570 Allure of Darkness
 4891 Heavy Storm
-5162 Creature Swap
-5162 Creature Swap
-5162 Creature Swap
-4909 Mystical Space Typhoon
-5168 Mystic Box
-5168 Mystic Box
-5168 Mystic Box
-4818 Scapegoat
-4818 Scapegoat
+5328 Reinforcement of the Army
 4803 Brain Control
-4910 Giant Trunade
-7988 Give and Take
-7988 Give and Take
-7988 Give and Take
-5114 Torrential Tribute
+7868 Charge of the Light Brigade
+4909 Mystical Space Typhoon
+6941 Burial from a Different Dimension
+6078 Return from the Different Dimension
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6006 Legacy of Yata-Garasu
+6284 Deck Devastation Virus
 4887 Mirror Force
-5005 Ring of Destruction
-5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+7400 Dimensional Prison
+4812 Graceful Charity
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8476 Blackwing - Silverwind the Ascendant
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+7552 Ally of Justice Catastor
+7987 Armory Arm
 
 [side]  # 0 cards

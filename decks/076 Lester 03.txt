@@ -1,48 +1,64 @@
 # RCP076 - Lester 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Monster Mash, place 3 at IMNCS06 by Avery (https://formatlibrary.com/decks/89742, Format Library)
 
 [main]  # 40 cards
-3680 Skiel Attack 5
-3681 Skiel Carrier 5
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
-6939 Card Trooper
-3678 Skiel Attack 3
-3679 Skiel Carrier 3
-3665 Machine Emperor Skiel ∞
-7413 Cyber Valley
-7413 Cyber Valley
-7413 Cyber Valley
-3658 Sky Core
-3658 Sky Core
-3658 Sky Core
-3667 Skiel Attack
-3668 Skiel Guard
-3669 Skiel Carrier
-3666 Skiel Top
-8344 Solidarity
-8344 Solidarity
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5129 Limiter Removal
-8197 One for One
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
-3695 Twin Vortex
-3695 Twin Vortex
-3695 Twin Vortex
-5400 Bottomless Trap Hole
-5433 Mirage of Nightmare
-3699 Divergence
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+4812 Graceful Charity
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+8430 Cyber Eltanin
+8430 Cyber Eltanin
+7421 Dark Armed Dragon
+7392 Exodius the Ultimate Forbidden Lord
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+6558 Gorz the Emissary of Darkness
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+6308 Machina Force
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+8089 Tragoedia
+8623 Witch of the Black Rose
+8623 Witch of the Black Rose
+6782 Future Fusion
+6511 Pot of Avarice
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

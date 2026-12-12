@@ -1,56 +1,64 @@
 # RCP022 - Akiza Izinski 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Cat Plant, place 9 at RBET04 by Falco (https://formatlibrary.com/decks/3547, Format Library)
 
 [main]  # 40 cards
-8182 Master Gig
-8320 Armored Axon Kicker
-8080 Overdrive Teleporter
-8080 Overdrive Teleporter
-7866 Grapple Blocker
-7866 Grapple Blocker
-7719 Psychic Snail
-7719 Psychic Snail
-7721 Destructotron
-7721 Destructotron
-7718 Psychic Commander
-7718 Psychic Commander
-7717 Mind Protector
-7717 Mind Protector
-7716 Krebons
-7716 Krebons
-7891 Psychic Jumper
-8024 Lifeforce Harmonizer
-7714 Mind Master
-7911 Teleport
-7911 Teleport
-4891 Heavy Storm
-7747 Emergency Teleport
-4812 Graceful Charity
-7912 Psychokinesis
-7912 Psychokinesis
-8049 Psychic Sword
-8049 Psychic Sword
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6390 Cyber Dragon
+6654 Dandylion
+6654 Dandylion
+7421 Dark Armed Dragon
+8005 Debris Dragon
+6558 Gorz the Emissary of Darkness
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+4930 Mystic Tomato
+4930 Mystic Tomato
+6772 Neo-Spacian Dark Panther
+7849 Plaguespreader Zombie
+6262 Rescue Cat
+8077 Rose, Warrior of Revenge
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
 4803 Brain Control
-5537 Terraforming
-8050 Telekinetic Power Well
-8050 Telekinetic Power Well
-8347 Brain Research Lab
-8347 Brain Research Lab
-4910 Giant Trunade
-4350 Hinotama
-8689 Psi-Curse
-5114 Torrential Tribute
-4887 Mirror Force
+4842 Monster Reborn
+5236 Foolish Burial
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
 4989 Call of the Haunted
+7349 Dark Bribe
+7400 Dimensional Prison
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 8 cards
-8037 Hyper Psychic Blaster
-8037 Hyper Psychic Blaster
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7899 Iron Chain Dragon
 7737 Magical Android
-7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -31,7 +31,7 @@
 4895 Upstart Goblin
 4989 Call of the Haunted
 4988 Dust Tornado
-4901 Delinquent Duo
+5660 Tribe-Infecting Virus
 6006 Legacy of Yata-Garasu
 6006 Legacy of Yata-Garasu
 6006 Legacy of Yata-Garasu

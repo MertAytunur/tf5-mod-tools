@@ -1,48 +1,64 @@
 # RCP054 - Lazar 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Beat, place 3 at BEAK04 by SparkyFlary (https://formatlibrary.com/decks/28319, Format Library)
 
 [main]  # 40 cards
-6563 Uria, Lord of Searing Flames
-6563 Uria, Lord of Searing Flames
-4930 Mystic Tomato
-4930 Mystic Tomato
-4101 Crass Clown
-4101 Crass Clown
-4126 Dream Clown
-4126 Dream Clown
-5307 Ryu-Kishin Clown
-5307 Ryu-Kishin Clown
-3703 Jester Queen
-3703 Jester Queen
-8300 Jester Confit
-8300 Jester Confit
-8299 Jester Lord
-8299 Jester Lord
+5719 D.D. Warrior Lady
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7574 Honest
+7574 Honest
+8186 Spined Gillman
+8186 Spined Gillman
+5432 Book of Moon
+6672 E - Emergency Call
+6672 E - Emergency Call
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-5840 Stumbling
-5840 Stumbling
-4910 Giant Trunade
-4842 Monster Reborn
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-4861 Solemn Judgment
-8357 Imperial Custom
-8357 Imperial Custom
-5134 Gravity Bind
-5114 Torrential Tribute
-6218 Xing Zhen Hu
-6218 Xing Zhen Hu
+5328 Reinforcement of the Army
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5400 Bottomless Trap Hole
+4481 Sinister Serpent
+7349 Dark Bribe
+7400 Dimensional Prison
+7637 Hero Blast
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 4887 Mirror Force
-3708 Tuning Barrier
-3708 Tuning Barrier
-5990 Wall of Revealing Light
-8358 Discord
-8358 Discord
-4989 Call of the Haunted
-3707 Late Penalty
-3707 Late Penalty
+6279 Phoenix Wing Wind Blast
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
 
 [side]  # 0 cards

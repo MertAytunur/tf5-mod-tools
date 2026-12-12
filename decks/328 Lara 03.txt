@@ -1,65 +1,64 @@
 # RCP328 - Lara 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Diva Zombie, place 1 at IMNCS03 by eggera (https://formatlibrary.com/decks/73950, Format Library)
+# Edison list: Diva Zombie, place 1 at RBET06 by Soul (https://formatlibrary.com/decks/25223, Format Library)
 
-[main]  # 41 cards
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6980 D.D. Crow
+6980 D.D. Crow
 7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+5561 Goblin Zombie
+5561 Goblin Zombie
 6558 Gorz the Emissary of Darkness
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7215 Zombie Master
 7359 Mezuki
-5561 Goblin Zombie
-5561 Goblin Zombie
-5423 Pyramid Turtle
-5423 Pyramid Turtle
+4930 Mystic Tomato
+4930 Mystic Tomato
 7849 Plaguespreader Zombie
-5526 Spirit Reaper
-6784 Elemental Hero Stratos
-6949 Destiny Hero - Malicious
-6949 Destiny Hero - Malicious
-7376 Evil Hero Infernal Prodigy
-8187 Deep Sea Diva
-8187 Deep Sea Diva
-8187 Deep Sea Diva
-7561 Dark Grepher
+5423 Pyramid Turtle
+5423 Pyramid Turtle
 4054 Sangan
-5328 Reinforcement of the Army
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-5236 Foolish Burial
+5526 Spirit Reaper
+8089 Tragoedia
+7215 Zombie Master
 7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
 4803 Brain Control
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4891 Heavy Storm
 4817 Mind Control
-6782 Future Fusion
-6432 Miracle Fusion
-6432 Miracle Fusion
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4988 Dust Tornado
+4911 Painful Choice
 4887 Mirror Force
-5114 Torrential Tribute
-4989 Call of the Haunted
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 4861 Solemn Judgment
-5446 Trap Dustshoot
-6078 Return from the Different Dimension
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7400 Dimensional Prison
-4343 Raigeki
+8609 Starlight Road
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-8129 Elemental Hero Absolute Zero
-8129 Elemental Hero Absolute Zero
-8122 Elemental Hero Gaia
-7987 Armory Arm
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-7548 Brionac, Dragon of the Ice Barrier
-7848 Doomkaiser Dragon
-7851 Revived King Ha Des
-7697 Gaia Knight, the Force of Earth
-7736 Goyo Guardian
+7987 Armory Arm
 7898 Black Rose Dragon
-7734 Stardust Dragon
-7371 Dark End Dragon
-7738 Thought Ruler Archfiend
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

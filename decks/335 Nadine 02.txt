@@ -1,63 +1,66 @@
 # RCP335 - Nadine 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 2 at PBR51 by Icarus89 (https://formatlibrary.com/decks/72275, Format Library)
 
-[main]  # 40 cards
-8714 The Fabled Kokkator
-8714 The Fabled Kokkator
-8547 The Fabled Rubyruda
-6262 Rescue Cat
-8557 The Fabled Ganashia
-8557 The Fabled Ganashia
-8557 The Fabled Ganashia
-8234 Fabled Krus
-8234 Fabled Krus
-8234 Fabled Krus
-8556 The Fabled Cerburrel
-8556 The Fabled Cerburrel
-8558 The Fabled Nozoochee
-8558 The Fabled Nozoochee
-4597 Morphing Jar
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-8554 The Fabled Chawa
-8713 The Fabled Peggulsus
-8713 The Fabled Peggulsus
-6512 Dark World Lightning
-6512 Dark World Lightning
-6512 Dark World Lightning
-7002 Dark World Dealings
-7002 Dark World Dealings
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-8494 Spiritual Forest
-8494 Spiritual Forest
-4821 Card Destruction
-4354 Swords of Revealing Light
-6905 Miraculous Rebirth
-5217 Lightning Vortex
-4812 Graceful Charity
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-5993 Beckoning Light
-5993 Beckoning Light
+[main]  # 42 cards
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6424 Des Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+4926 Mother Grizzly
+4926 Mother Grizzly
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8188 Mermaid Archer
+5908 Salvage
+5908 Salvage
+6511 Pot of Avarice
+8197 One for One
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+4966 Premature Burial
+4891 Heavy Storm
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
+4887 Mirror Force
 
 [extra]  # 15 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8415 Fabled Ragin
-8415 Fabled Ragin
-8415 Fabled Ragin
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+7549 Mist Wurm
+7698 Colossal Fighter
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7734 Stardust Dragon
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+8196 Sea Dragon Lord Gishilnodon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

@@ -1,58 +1,64 @@
 # RCP107 - Dean 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 1 at DSENQ01 by Tziru (https://formatlibrary.com/decks/51731, Format Library)
 
 [main]  # 40 cards
-7480 Gladiator Beast Octavius
-7282 Gladiator Beast Alexander
-7283 Gladiator Beast Spartacus
-7365 Gladiator Beast Andal
-7722 Gladiator Beast Equeste
-7289 Gladiator Beast Secutor
-7432 Gladiator Beast Darius
-7288 Gladiator Beast Dimacari
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
 7285 Gladiator Beast Bestiari
-7287 Gladiator Beast Hoplomus
+7432 Gladiator Beast Darius
 7286 Gladiator Beast Laquari
-8025 Gladiator Beast Samnite
-7481 Gladiator Beast Torax
+7286 Gladiator Beast Laquari
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
 7284 Gladiator Beast Murmillo
 8083 Gladiator Beast Retiari
+6262 Rescue Cat
+7537 X-Saber Airbellum
 7482 Test Tiger
 7482 Test Tiger
-7482 Test Tiger
-7290 Test Ape
-7311 Gladiator Beast's Respite
-7460 Gladiator Proving Ground
-7307 Colosseum - Cage of the Gladiator Beasts
-8051 Indomitable Gladiator Beast
-7309 Gladiator Beast's Battle Gladius
-7459 Gladiator Beast's Battle Archfiend Shield
-7308 Gladiator Beast's Battle Halberd
-7310 Gladiator Beast's Battle Manica
-7312 Gladiator's Return
-4911 Painful Choice
+8025 Gladiator Beast Samnite
+7287 Gladiator Beast Hoplomus
+7289 Gladiator Beast Secutor
+6770 Neo-Spacian Grand Mole
+8160 Hedge Guard
+5127 Cold Wave
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5400 Bottomless Trap Hole
+4900 Confiscation
+8223 Trap Stun
+8223 Trap Stun
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
-7320 Disarm
-7320 Disarm
-7320 Disarm
-7483 Defensive Tactics
-8073 Trojan Gladiator Beast
-7321 Parry
-7321 Parry
-7321 Parry
-7475 Double Tag Team
+4887 Mirror Force
+4861 Solemn Judgment
+4989 Call of the Haunted
+8609 Starlight Road
+8609 Starlight Road
+4886 Waboku
+4886 Waboku
+5446 Trap Dustshoot
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
 
-[extra]  # 10 cards
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
-7302 Gladiator Beast Gaiodiaz
-7302 Gladiator Beast Gaiodiaz
-7302 Gladiator Beast Gaiodiaz
+[extra]  # 15 cards
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7549 Mist Wurm
+8090 Ancient Fairy Dragon
 
 [side]  # 0 cards

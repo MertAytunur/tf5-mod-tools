@@ -1,20 +1,21 @@
 # RCP333 - Olivia 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Frog Control, place 1 at IMNCS04 by sayf1010 (https://formatlibrary.com/decks/79564, Format Library)
+# Edison list: Diva Frog, place 1 at ELCQ24B by Lonnen (https://formatlibrary.com/decks/47840, Format Library)
 
 [main]  # 40 cards
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
 6654 Dandylion
+6654 Dandylion
+6424 Des Frog
+6424 Des Frog
 6424 Des Frog
 7788 Dupe Frog
 7788 Dupe Frog
 7788 Dupe Frog
 8318 Fishborg Blaster
+8318 Fishborg Blaster
+8318 Fishborg Blaster
 7943 Flip Flop Frog
 6558 Gorz the Emissary of Darkness
-7687 Junk Synchron
 7601 Substitoad
 7601 Substitoad
 7601 Substitoad
@@ -24,41 +25,40 @@
 6603 Treeborn Frog
 6603 Treeborn Frog
 7602 Unifrog
-4803 Brain Control
 5236 Foolish Burial
 4891 Heavy Storm
+8493 Moray of Greed
+8493 Moray of Greed
+8493 Moray of Greed
 8197 One for One
 6511 Pot of Avarice
 6511 Pot of Avarice
+6511 Pot of Avarice
 5908 Salvage
 5908 Salvage
-4895 Upstart Goblin
-4895 Upstart Goblin
-4342 Dark Hole
-4887 Mirror Force
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-6440 Spiritual Water Art - Aoi
-6440 Spiritual Water Art - Aoi
-6440 Spiritual Water Art - Aoi
-5446 Trap Dustshoot
+5908 Salvage
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+4803 Brain Control
+4812 Graceful Charity
+4909 Mystical Space Typhoon
 
 [extra]  # 15 cards
-7552 Ally of Justice Catastor
 7987 Armory Arm
 7987 Armory Arm
-7548 Brionac, Dragon of the Ice Barrier
-7898 Black Rose Dragon
-7403 Chimeratech Fortress Dragon
 7698 Colossal Fighter
-7550 Flamvell Uruquizas
-7738 Thought Ruler Archfiend
-7549 Mist Wurm
-7696 Junk Warrior
-7736 Goyo Guardian
-7737 Magical Android
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
 7734 Stardust Dragon
-7551 X-Saber Urbellum
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

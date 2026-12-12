@@ -1,48 +1,64 @@
 # RCP072 - Primo 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 1 at GLAD01 by Sheeptoken (https://formatlibrary.com/decks/21288, Format Library)
 
 [main]  # 40 cards
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 6939 Card Trooper
-3676 Wisel Attack 3
-3677 Wisel Guard 3
-3675 Wisel Top 3
-3660 Machine Emperor Wisel ∞
-7413 Cyber Valley
-7413 Cyber Valley
-7413 Cyber Valley
-3657 Wise Core
-3657 Wise Core
-3657 Wise Core
-3662 Wisel Attack
-3663 Wisel Guard
-3664 Wisel Carrier
-3661 Wisel Top
-8344 Solidarity
-8344 Solidarity
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6558 Gorz the Emissary of Darkness
+6308 Machina Force
+6308 Machina Force
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8695 Scrap Recycler
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+7868 Charge of the Light Brigade
 4891 Heavy Storm
-5236 Foolish Burial
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5129 Limiter Removal
-8197 One for One
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
-3695 Twin Vortex
-3695 Twin Vortex
-3695 Twin Vortex
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
 5400 Bottomless Trap Hole
-4860 Change of Heart
-3699 Divergence
-3699 Divergence
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
+4812 Graceful Charity
+4988 Dust Tornado
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

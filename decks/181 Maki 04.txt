@@ -1,60 +1,64 @@
 # RCP181 - Maki 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 1 at PBR57 by morph (https://formatlibrary.com/decks/83443, Format Library)
 
 [main]  # 40 cards
-8317 Divine Dragon Aquabizarre
-8317 Divine Dragon Aquabizarre
-8316 Armed Sea Hunter
-8316 Armed Sea Hunter
-5660 Tribe-Infecting Virus
-5660 Tribe-Infecting Virus
-5253 Aqua Spirit
-5253 Aqua Spirit
-5253 Aqua Spirit
-8188 Mermaid Archer
-8188 Mermaid Archer
-8188 Mermaid Archer
-8186 Spined Gillman
-8186 Spined Gillman
-8186 Spined Gillman
-8187 Deep Sea Diva
-8187 Deep Sea Diva
-8187 Deep Sea Diva
-7812 Reese the Ice Mistress
-7812 Reese the Ice Mistress
-7812 Reese the Ice Mistress
-4481 Sinister Serpent
-8346 Water Hazard
-8346 Water Hazard
-4933 Umiiruka
-4933 Umiiruka
-4891 Heavy Storm
-8493 Moray of Greed
-4909 Mystical Space Typhoon
-5908 Salvage
-5908 Salvage
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6980 D.D. Crow
+5414 Dark Dust Spirit
+6424 Des Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8318 Fishborg Blaster
+7943 Flip Flop Frog
+6558 Gorz the Emissary of Darkness
+7728 Kinka-byo
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
 4803 Brain Control
-5537 Terraforming
-5537 Terraforming
-8345 Hydro Pressure Cannon
-8345 Hydro Pressure Cannon
-4910 Giant Trunade
-4861 Solemn Judgment
-5114 Torrential Tribute
+5162 Creature Swap
+4844 Pot of Greed
+4891 Heavy Storm
+8197 One for One
+6511 Pot of Avarice
+6511 Pot of Avarice
+5908 Salvage
+5908 Salvage
+6006 Legacy of Yata-Garasu
 4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
 
-[extra]  # 12 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7617 Gladiator Beast Gyzarus
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-8196 Sea Dragon Lord Gishilnodon
-8196 Sea Dragon Lord Gishilnodon
-8196 Sea Dragon Lord Gishilnodon
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

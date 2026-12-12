@@ -1,55 +1,64 @@
 # RCP366 - Jack Atlas 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 4 at EWCQ08 by scrub4life (https://formatlibrary.com/decks/42887, Format Library)
 
 [main]  # 40 cards
-8007 Red Dragon Archfiend/Assault Mode
-7991 Vice Dragon
-7991 Vice Dragon
-7706 Big Piece Golem
-7706 Big Piece Golem
-8008 Trap Eater
-8022 Assault Beast
-8022 Assault Beast
-7871 Mad Archfiend
-7871 Mad Archfiend
-7705 Medium Piece Golem
-7705 Medium Piece Golem
-9086 Lancer Archfiend
-9086 Lancer Archfiend
-7704 Small Piece Golem
-7708 Dark Resonator
-7708 Dark Resonator
-6044 King of the Swamp
-6044 King of the Swamp
-8786 Flare Resonator
-7707 Sinister Sprocket
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+6558 Gorz the Emissary of Darkness
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+7849 Plaguespreader Zombie
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8263 Snowman Eater
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+4803 Brain Control
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4803 Brain Control
-4910 Giant Trunade
-4837 Polymerization
-4837 Polymerization
-8048 Assault Revival
-8848 Assault Spirits
-3656 Powerful Rebirth
-3656 Powerful Rebirth
-5114 Torrential Tribute
-4887 Mirror Force
 5400 Bottomless Trap Hole
-4966 Premature Burial
-8058 Assault Mode Activate
-8058 Assault Mode Activate
-7922 Prideful Roar
-7922 Prideful Roar
+5400 Bottomless Trap Hole
 4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+4911 Painful Choice
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 7 cards
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+5502 Five-Headed Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
 7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-9040 Dark Highlander
-9040 Dark Highlander
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

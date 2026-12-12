@@ -1,54 +1,64 @@
 # RCP067 - Kalin Kessler 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Jinzo Machina, place 5 at DDEV08 by arnopiano (https://formatlibrary.com/decks/60934, Format Library)
 
 [main]  # 40 cards
-8275 Infernity Destroyer
-8274 Infernity Guardian
-8274 Infernity Guardian
-8272 Infernity Archfiend
-8272 Infernity Archfiend
-8443 Infernity Necromancer
-8443 Infernity Necromancer
-8303 Infernity Beast
-8273 Infernity Dwarf
-8790 Infernity Beetle
-8790 Infernity Beetle
-8790 Infernity Beetle
-3683 Infernity Zero
-3684 Infernity Des Gunman
-8788 Infernity Mirage
-8788 Infernity Mirage
-8791 Infernity Avenger
-8791 Infernity Avenger
-8789 Infernity Randomizer
-8789 Infernity Randomizer
-8823 Infernity Launcher
-8823 Infernity Launcher
-4891 Heavy Storm
-4678 Harpie's Feather Duster
-8822 ZERO-MAX
-8822 ZERO-MAX
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+6001 Doomcaliber Knight
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7570 Allure of Darkness
+5432 Book of Moon
+4913 Cyber Jar
+4803 Brain Control
+6782 Future Fusion
 4910 Giant Trunade
-8824 Into the Void
-8824 Into the Void
-8846 Infernity Inferno
-8846 Infernity Inferno
-8508 Infernity Force
-8508 Infernity Force
-8844 Infernity Break
-8844 Infernity Break
-8843 Infernity Reflector
-8845 Damage Gate
-8360 Depth Amulet
-8847 Phantom Hand
-4989 Call of the Haunted
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+5129 Limiter Removal
+6783 Overload Fusion
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+8086 Treacherous Trap Hole
 
-[extra]  # 6 cards
-8817 Infernity Doom Dragon
-8817 Infernity Doom Dragon
-8817 Infernity Doom Dragon
-8604 Hundred Eyes Dragon
-8604 Hundred Eyes Dragon
-8604 Hundred Eyes Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6396 Cyber Twin Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
 
 [side]  # 0 cards

@@ -1,60 +1,65 @@
 # RCP006 - Yusei Fudo 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Quickdraw Plant, place 3 at PBR38 by Churronation (https://formatlibrary.com/decks/50259, Format Library)
 
-[main]  # 40 cards
-6236 Sacred Phoenix of Nephthys
-6380 Green Baboon, Defender of the Forest
-6390 Cyber Dragon
-6390 Cyber Dragon
-8954 Scrap Golem
-9101 Scrap Soldier
-6400 Summoner Monk
-8950 Scrap Chimera
-8950 Scrap Chimera
-8952 Scrap Beast
-8952 Scrap Beast
+[main]  # 41 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 6939 Card Trooper
-8951 Scrap Goblin
-8951 Scrap Goblin
-5651 Old Vindictive Magician
-6237 Hand of Nephthys
-6237 Hand of Nephthys
-5650 Apprentice Magician
-5650 Apprentice Magician
-9102 Scrap Searcher
-9102 Scrap Searcher
-8440 Level Eater
-4891 Heavy Storm
-4844 Pot of Greed
-8978 Scrapyard
-8978 Scrapyard
-9126 Scrap Lube
-9126 Scrap Lube
-8979 Scrapstorm
-8979 Scrapstorm
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7096 Destiny Hero - Plasma
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+6558 Gorz the Emissary of Darkness
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7849 Plaguespreader Zombie
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7893 Tytannial, Princess of Camellias
 4803 Brain Control
-8977 Double Cyclone
-4910 Giant Trunade
-5669 Big Bang Shot
-7988 Give and Take
-5396 Blast with Chain
+5236 Foolish Burial
+6782 Future Fusion
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+5328 Reinforcement of the Army
+4818 Scapegoat
+5400 Bottomless Trap Hole
+4966 Premature Burial
+7400 Dimensional Prison
+4887 Mirror Force
 5114 Torrential Tribute
-8859 Wild Tornado
-9150 Scrap Crash
-4989 Call of the Haunted
+5446 Trap Dustshoot
 
-[extra]  # 12 cards
-9121 Scrap Twin Dragon
-9121 Scrap Twin Dragon
-8974 Scrap Dragon
-8974 Scrap Dragon
+[extra]  # 15 cards
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7371 Dark End Dragon
+8652 Drill Warrior
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+8581 Junk Archer
+7735 Red Dragon Archfiend
 7734 Stardust Dragon
 7734 Stardust Dragon
-9194 Seven Swords Warrior
-9194 Seven Swords Warrior
-8736 Lightning Warrior
-8736 Lightning Warrior
-7987 Armory Arm
-7987 Armory Arm
+7897 Turbo Warrior
 
 [side]  # 0 cards

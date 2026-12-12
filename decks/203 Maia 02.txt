@@ -1,48 +1,64 @@
 # RCP203 - Maia 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Zombie, place 4 at RBCT by Indicud (https://formatlibrary.com/decks/2502, Format Library)
 
 [main]  # 40 cards
-5496 Lava Golem
-6254 Golem Sentry
-6254 Golem Sentry
-6254 Golem Sentry
-4054 Sangan
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
+7359 Mezuki
+4930 Mystic Tomato
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
 5526 Spirit Reaper
-6000 Marshmallon
-4922 Nimble Momonga
-4922 Nimble Momonga
-4922 Nimble Momonga
-4923 Spear Cretin
-4923 Spear Cretin
-4923 Spear Cretin
-7581 Arcana Force 0 - The Fool
-7581 Arcana Force 0 - The Fool
-7581 Arcana Force 0 - The Fool
-5767 Outstanding Dog Marron
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-4965 The Shallow Grave
-4965 The Shallow Grave
-5225 The Dark Door
-5225 The Dark Door
+8089 Tragoedia
+7215 Zombie Master
+7570 Allure of Darkness
+4803 Brain Control
+6782 Future Fusion
+4891 Heavy Storm
+4817 Mind Control
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-5788 Final Countdown
-5788 Final Countdown
-5788 Final Countdown
-4910 Giant Trunade
-4812 Graceful Charity
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-4938 Messenger of Peace
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-5232 Judgment of Anubis
-5441 Curse of Royal
-5125 Solemn Wishes
-5134 Gravity Bind
+5328 Reinforcement of the Army
+4667 Crush Card Virus
+4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

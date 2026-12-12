@@ -1,63 +1,64 @@
 # RCP085 - Jack Atlas 14
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 2 at DDEV03 by Xico (https://formatlibrary.com/decks/19381, Format Library)
 
 [main]  # 40 cards
-7258 Evil Hero Malicious Edge
-7258 Evil Hero Malicious Edge
-8183 Emissary from Pandemonium
-8183 Emissary from Pandemonium
-9084 Power Giant
-9084 Power Giant
-9084 Power Giant
-7259 Evil Hero Infernal Gainer
-6784 Elemental Hero Stratos
-5831 Gigantes
-5831 Gigantes
-6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
-8244 Naturia Cliff
-8244 Naturia Cliff
-8244 Naturia Cliff
-7708 Dark Resonator
-7708 Dark Resonator
-7708 Dark Resonator
-6770 Neo-Spacian Grand Mole
-4597 Morphing Jar
-8617 Battle Fader
-8617 Battle Fader
-8617 Battle Fader
-7742 Battle Tuned
-7742 Battle Tuned
-4891 Heavy Storm
-4909 Mystical Space Typhoon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7343 White Night Dragon
+7567 Prime Material Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7094 Exploder Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5905 Smashing Ground
 4803 Brain Control
-7381 Dark Calling
-7381 Dark Calling
-7381 Dark Calling
-7262 Dark Fusion
-7262 Dark Fusion
-7262 Dark Fusion
-4821 Card Destruction
-4910 Giant Trunade
+4891 Heavy Storm
+5432 Book of Moon
+5432 Book of Moon
+4909 Mystical Space Typhoon
+5675 My Body as a Shield
+7400 Dimensional Prison
+5005 Ring of Destruction
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8609 Starlight Road
 4988 Dust Tornado
-4913 Cyber Jar
 4989 Call of the Haunted
+4861 Solemn Judgment
+5446 Trap Dustshoot
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-7261 Evil Hero Dark Gaia
-7261 Evil Hero Dark Gaia
-7261 Evil Hero Dark Gaia
-7380 Evil Hero Malicious Fiend
-7380 Evil Hero Malicious Fiend
-7380 Evil Hero Malicious Fiend
-8732 Trishula, Dragon of the Ice barrier
-7735 Red Dragon Archfiend
-8816 Chaos King Archfiend
-9040 Dark Highlander
-7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
 7550 Flamvell Uruquizas
-8739 Stygian Sergeants
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
 
 [side]  # 0 cards

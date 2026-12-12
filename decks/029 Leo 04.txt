@@ -1,63 +1,65 @@
 # RCP029 - Leo 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 1 at EWCQSTL24 by Camburakobama (https://formatlibrary.com/decks/47916, Format Library)
 
-[main]  # 40 cards
-7574 Honest
-7574 Honest
-8016 Morphtronic Slingen
-8016 Morphtronic Slingen
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-8946 Trident Warrior
-8946 Trident Warrior
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
+[main]  # 41 cards
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+6390 Cyber Dragon
+7405 Fossil Dyna Pachycephalo
+7516 Caius the Shadow Monarch
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
 4891 Heavy Storm
-4663 Megamorph
-4900 Confiscation
-8204 Junk Box
-8204 Junk Box
-7750 Unstable Evolution
-8205 Double Tool C&D
-8205 Double Tool C&D
-8205 Double Tool C&D
-5212 United We Stand
-5212 United We Stand
-4910 Giant Trunade
-5129 Limiter Removal
-8197 One for One
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+6003 Shield Crush
+4803 Brain Control
+5446 Trap Dustshoot
 4861 Solemn Judgment
 5114 Torrential Tribute
 4887 Mirror Force
-4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5544 Raigeki Break
+7400 Dimensional Prison
+7400 Dimensional Prison
+4481 Sinister Serpent
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5399 Royal Oppression
+5399 Royal Oppression
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-8974 Scrap Dragon
-7734 Stardust Dragon
-7735 Red Dragon Archfiend
-8333 Ancient Sacred Wyvern
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-7898 Black Rose Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
+7738 Thought Ruler Archfiend
 7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
+7371 Dark End Dragon
+7698 Colossal Fighter
 7552 Ally of Justice Catastor
-7987 Armory Arm
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7734 Stardust Dragon
+8334 XX-Saber Gottoms
+7550 Flamvell Uruquizas
+7551 X-Saber Urbellum
+7549 Mist Wurm
 
 [side]  # 0 cards

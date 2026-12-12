@@ -1,48 +1,64 @@
 # RCP187 - Yumi 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 1 at PBR04 by Roghnach (https://formatlibrary.com/decks/27990, Format Library)
 
 [main]  # 40 cards
-8520 Shield Worm
-8520 Shield Worm
-8520 Shield Worm
-8517 Warm Worm
-8517 Warm Worm
-8517 Warm Worm
-4969 Morphing Jar #2
-4969 Morphing Jar #2
-4969 Morphing Jar #2
-4054 Sangan
-6000 Marshmallon
-6597 Gokipon
-6597 Gokipon
-6597 Gokipon
-4568 Needle Worm
-4568 Needle Worm
-4568 Needle Worm
-4597 Morphing Jar
-4965 The Shallow Grave
-4965 The Shallow Grave
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+6603 Treeborn Frog
+6603 Treeborn Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7413 Cyber Valley
+5414 Dark Dust Spirit
+5414 Dark Dust Spirit
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+8617 Battle Fader
+8617 Battle Fader
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+8197 One for One
+5505 Enemy Controller
+5505 Enemy Controller
+5835 Black Luster Soldier - Envoy of the Beginning
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4803 Brain Control
 4891 Heavy Storm
-7752 Book of Eclipse
-7752 Book of Eclipse
-7752 Book of Eclipse
-5162 Creature Swap
-4907 The Forceful Sentry
 4909 Mystical Space Typhoon
-5431 Book of Taiyou
-5431 Book of Taiyou
-5431 Book of Taiyou
-5432 Book of Moon
-5432 Book of Moon
-5432 Book of Moon
-7389 Hand Destruction
-7389 Hand Destruction
-4821 Card Destruction
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-5114 Torrential Tribute
-4887 Mirror Force
+8086 Treacherous Trap Hole
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7549 Mist Wurm
+7301 Superalloy Beast Raptinus
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
 
 [side]  # 0 cards

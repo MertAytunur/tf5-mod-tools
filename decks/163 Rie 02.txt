@@ -1,57 +1,64 @@
 # RCP163 - Rie 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 5 at EWCQ03 by mceaglesfan (https://formatlibrary.com/decks/31231, Format Library)
 
 [main]  # 40 cards
-7574 Honest
-7574 Honest
-4924 Shining Angel
-4924 Shining Angel
-4924 Shining Angel
-9213 Vylon Ohm
-9213 Vylon Ohm
-8910 Vylon Soldier
-8910 Vylon Soldier
-8910 Vylon Soldier
-8909 Vylon Charger
-8909 Vylon Charger
-8908 Vylon Vanguard
-8908 Vylon Vanguard
-4499 Maha Vailo
-4499 Maha Vailo
-8907 Vylon Cube
-8907 Vylon Cube
-8907 Vylon Cube
+7143 Botanical Lion
+6939 Card Trooper
+6654 Dandylion
+6654 Dandylion
+6558 Gorz the Emissary of Darkness
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+5485 Lord Poison
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4597 Morphing Jar
+7178 Necro Gardna
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7868 Charge of the Light Brigade
+7519 D.D.R. - Different Dimension Reincarnation
 4891 Heavy Storm
-4663 Megamorph
-4909 Mystical Space Typhoon
-7750 Unstable Evolution
-7691 Synchro Boost
-5729 Twin Swords of Flashing Light - Tryce
-4803 Brain Control
-5212 United We Stand
-5212 United We Stand
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8920 Vylon Material
-8920 Vylon Material
-8920 Vylon Material
-5213 Mage Power
-5213 Mage Power
-5114 Torrential Tribute
-4887 Mirror Force
-5400 Bottomless Trap Hole
-4907 The Forceful Sentry
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7903 Mark of the Rose
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4901 Delinquent Duo
 4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 9 cards
-8917 Vylon Epsilon
-8917 Vylon Epsilon
-8917 Vylon Epsilon
-8916 Vylon Sigma
-8916 Vylon Sigma
-8916 Vylon Sigma
-9188 Vylon Delta
-9188 Vylon Delta
-9188 Vylon Delta
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

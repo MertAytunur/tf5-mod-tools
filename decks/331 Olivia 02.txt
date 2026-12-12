@@ -1,51 +1,64 @@
 # RCP331 - Olivia 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 3 at SESB14 by TimPontes (https://formatlibrary.com/decks/71497, Format Library)
 
 [main]  # 40 cards
-6424 Des Frog
-6424 Des Frog
-6604 Beelze Frog
-8809 Ronintoadin
-8809 Ronintoadin
-7943 Flip Flop Frog
-7943 Flip Flop Frog
-7602 Unifrog
-7602 Unifrog
-6426 Poison Draw Frog
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 7788 Dupe Frog
 7788 Dupe Frog
-7788 Dupe Frog
-8145 Submarine Frog
-8145 Submarine Frog
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+4054 Sangan
+7838 Sphere of Chaos
+7838 Sphere of Chaos
 7601 Substitoad
 7601 Substitoad
 7601 Substitoad
-6425 T.A.D.P.O.L.E.
-6425 T.A.D.P.O.L.E.
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6190 Thestalos the Firestorm Monarch
 6603 Treeborn Frog
 6603 Treeborn Frog
-4933 Umiiruka
-8493 Moray of Greed
-8493 Moray of Greed
-5908 Salvage
-7627 Wetlands
-7627 Wetlands
-4818 Scapegoat
-5127 Cold Wave
-6435 Des Croaking
-6435 Des Croaking
-5537 Terraforming
-5537 Terraforming
-5005 Ring of Destruction
-5276 Fusion Gate
-7646 Froggy Forcefield
-7646 Froggy Forcefield
-7646 Froggy Forcefield
-8691 Inverse Universe
+7602 Unifrog
+4803 Brain Control
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8197 One for One
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4988 Dust Tornado
+4966 Premature Burial
+4887 Mirror Force
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+6440 Spiritual Water Art - Aoi
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
 
-[extra]  # 3 cards
-6614 D.3.S. Frog
-6614 D.3.S. Frog
-6614 D.3.S. Frog
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7696 Junk Warrior
+7696 Junk Warrior
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,48 +1,65 @@
 # RCP221 - Wisteria 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie TeleDAD, place 1 at ELCQ23B by cooldeadpunk (https://formatlibrary.com/decks/32715, Format Library)
 
-[main]  # 40 cards
-6602 Doom Dozer
-6602 Doom Dozer
-6602 Doom Dozer
-6613 Demise, King of Armageddon
-6613 Demise, King of Armageddon
+[main]  # 41 cards
+7421 Dark Armed Dragon
+8089 Tragoedia
 6558 Gorz the Emissary of Darkness
-5768 Great Maju Garzett
-5768 Great Maju Garzett
-6235 Insect Knight
-6235 Insect Knight
-6235 Insect Knight
-5873 Neo Bug
-5873 Neo Bug
-5873 Neo Bug
-4916 Senju of the Thousand Hands
-4916 Senju of the Thousand Hands
-4916 Senju of the Thousand Hands
-4929 Sonic Bird
-4929 Sonic Bird
-4929 Sonic Bird
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-4597 Morphing Jar
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7718 Psychic Commander
+7716 Krebons
+7716 Krebons
+8011 Blackwing - Gale the Whirlwind
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+5526 Spirit Reaper
+7849 Plaguespreader Zombie
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4817 Mind Control
 4891 Heavy Storm
-4663 Megamorph
-4663 Megamorph
-6996 Advanced Ritual Art
-6996 Advanced Ritual Art
-6996 Advanced Ritual Art
 4909 Mystical Space Typhoon
-5127 Cold Wave
-4821 Card Destruction
-4910 Giant Trunade
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5114 Torrential Tribute
-5400 Bottomless Trap Hole
-4900 Confiscation
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+7747 Emergency Teleport
+5914 Compulsory Evacuation Device
+5660 Tribe-Infecting Virus
 4989 Call of the Haunted
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+6078 Return from the Different Dimension
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+4174 Darkfire Dragon
+4501 Musician King
+5528 Reaper on the Nightmare
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+8038 Arcanite Magician
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7900 Psychic Lifetrancer
+7371 Dark End Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

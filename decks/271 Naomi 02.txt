@@ -1,48 +1,48 @@
 # RCP271 - Naomi 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Lightsworn Fairy, place 2 at GLAD01 by Karujin (https://formatlibrary.com/decks/21359, Format Library)
+# Edison list: Lightsworn, place 3 at PBR60 by Ryanide (https://formatlibrary.com/decks/89193, Format Library)
 
 [main]  # 40 cards
-8283 Archlord Kristya
-8283 Archlord Kristya
-8283 Archlord Kristya
 7796 Aurkus, Lightsworn Druid
-4966 Premature Burial
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
 7597 Celestia, Lightsworn Angel
 7597 Celestia, Lightsworn Angel
+5833 Chaos Sorcerer
+6980 D.D. Crow
+6980 D.D. Crow
 7797 Ehren, Lightsworn Monk
-7673 Herald of Orange Light
-7673 Herald of Orange Light
-7673 Herald of Orange Light
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
 7574 Honest
 7574 Honest
+7591 Jain, Lightsworn Paladin
 7591 Jain, Lightsworn Paladin
 7599 Judgment Dragon
 7599 Judgment Dragon
 7594 Lumina, Lightsworn Summoner
 7592 Lyla, Lightsworn Sorceress
 7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
 7849 Plaguespreader Zombie
 7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-8595 Shire, Lightsworn Spirit
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
 7868 Charge of the Light Brigade
+5127 Cold Wave
+5236 Foolish Burial
 6161 Gold Sarcophagus
-6161 Gold Sarcophagus
+4891 Heavy Storm
+6213 Monster Reincarnation
+6213 Monster Reincarnation
 7625 Solar Recharge
 7625 Solar Recharge
 7625 Solar Recharge
-5993 Beckoning Light
-5993 Beckoning Light
-4989 Call of the Haunted
+4887 Mirror Force
+6278 Threatening Roar
+6278 Threatening Roar
+4842 Monster Reborn
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
@@ -52,11 +52,11 @@
 7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
 7736 Goyo Guardian
-7372 Light End Dragon
 7737 Magical Android
 7549 Mist Wurm
-7735 Red Dragon Archfiend
 7734 Stardust Dragon
 8085 Tempest Magician
 7738 Thought Ruler Archfiend

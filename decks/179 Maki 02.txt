@@ -1,48 +1,64 @@
 # RCP179 - Maki 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 3 at IMNCS04 by Roghnach (https://formatlibrary.com/decks/79552, Format Library)
 
 [main]  # 40 cards
-6376 Ocean Dragon Lord - Neo-Daedalus
-5895 Levia-Dragon - Daedalus
-5895 Levia-Dragon - Daedalus
-8474 Divine Grace - Northwemko
-7107 Warrior of Atlantis
-7107 Warrior of Atlantis
-7107 Warrior of Atlantis
-5927 Abyss Soldier
-5927 Abyss Soldier
-5927 Abyss Soldier
-8643 Codarus
-8643 Codarus
-5803 Nightmare Penguin
-5803 Nightmare Penguin
-5803 Nightmare Penguin
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-4608 Penguin Soldier
-4608 Penguin Soldier
-4608 Penguin Soldier
-4891 Heavy Storm
-8491 Ritual of Grace
-4909 Mystical Space Typhoon
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7943 Flip Flop Frog
+7602 Unifrog
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8188 Mermaid Archer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
 5908 Salvage
-6908 Degenerate Circuit
-6908 Degenerate Circuit
+5908 Salvage
+5908 Salvage
+5505 Enemy Controller
+5505 Enemy Controller
+4900 Confiscation
 4803 Brain Control
-5387 A Legendary Ocean
-5387 A Legendary Ocean
-4910 Giant Trunade
-4842 Monster Reborn
-4938 Messenger of Peace
-6054 Level Limit - Area B
-5232 Judgment of Anubis
-8366 Aegis of the Ocean Dragon Lord
-8366 Aegis of the Ocean Dragon Lord
-5134 Gravity Bind
-5114 Torrential Tribute
+8197 One for One
+4891 Heavy Storm
+4818 Scapegoat
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5544 Raigeki Break
+5544 Raigeki Break
+6279 Phoenix Wing Wind Blast
+7400 Dimensional Prison
 4887 Mirror Force
-8687 Forgotten Temple of the Deep
+4861 Solemn Judgment
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7549 Mist Wurm
+8334 XX-Saber Gottoms
+7617 Gladiator Beast Gyzarus
+7303 Gladiator Beast Heraklinos
 
 [side]  # 0 cards

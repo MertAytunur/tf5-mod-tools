@@ -1,48 +1,65 @@
 # RCP119 - KENYoU 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Control, place 9 at DDEV09 by MacroomF (https://formatlibrary.com/decks/67936, Format Library)
 
-[main]  # 40 cards
-4054 Sangan
-6600 Anteatereatingant
-4915 Giant Rat
-4915 Giant Rat
-4926 Mother Grizzly
-4926 Mother Grizzly
-4014 Mushroom Man
-4014 Mushroom Man
-4014 Mushroom Man
-4553 Griggle
-4553 Griggle
-4553 Griggle
-4490 Ameba
-4490 Ameba
-4490 Ameba
-4919 Karate Man
-4919 Karate Man
-4559 Mushroom Man #2
-4559 Mushroom Man #2
-4559 Mushroom Man #2
-5162 Creature Swap
-5162 Creature Swap
-5433 Mirage of Nightmare
+[main]  # 41 cards
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8011 Blackwing - Gale the Whirlwind
+7561 Dark Grepher
+7561 Dark Grepher
+7423 Armageddon Knight
+7423 Armageddon Knight
+7849 Plaguespreader Zombie
+7178 Necro Gardna
+6939 Card Trooper
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6941 Burial from a Different Dimension
+7570 Allure of Darkness
+7868 Charge of the Light Brigade
+5328 Reinforcement of the Army
+4803 Brain Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-6437 Shien's Spy
-6437 Shien's Spy
-6437 Shien's Spy
-4351 Final Flame
-4344 Mooyan Curry
-5365 Blast Held by a Tribute
+6078 Return from the Different Dimension
+5446 Trap Dustshoot
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+5114 Torrential Tribute
 4887 Mirror Force
-4839 Two-Pronged Attack
-5269 The Emperor's Holiday
-6277 Penalty Game!
-4939 Michizure
-4939 Michizure
-4939 Michizure
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4844 Pot of Greed
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8476 Blackwing - Silverwind the Ascendant
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

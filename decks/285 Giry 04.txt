@@ -1,63 +1,64 @@
 # RCP285 - Giry 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 1 at GOPPO04 by vuleeeeee (https://formatlibrary.com/decks/63845, Format Library)
 
 [main]  # 40 cards
-8430 Cyber Eltanin
-5251 Soul of Purity and Light
-5504 X-Head Cannon
-5504 X-Head Cannon
-5504 X-Head Cannon
-6471 V-Tiger Jet
-6471 V-Tiger Jet
-6471 V-Tiger Jet
-4924 Shining Angel
-4924 Shining Angel
-4924 Shining Angel
-5555 Z-Metal Tank
-5555 Z-Metal Tank
-6475 W-Wing Catapult
-6475 W-Wing Catapult
-5824 Freed the Brave Wanderer
-5552 Y-Dragon Head
-5552 Y-Dragon Head
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-4891 Heavy Storm
-5162 Creature Swap
-4909 Mystical Space Typhoon
-5906 Dimension Fusion
-4936 Luminous Spark
-4936 Luminous Spark
-5602 Frontline Base
-5602 Frontline Base
+7873 Copy Plant
+6654 Dandylion
+6654 Dandylion
+7427 Gigaplant
+7427 Gigaplant
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7667 Nettles
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+5236 Foolish Burial
 4910 Giant Trunade
-4354 Swords of Revealing Light
-5129 Limiter Removal
-5129 Limiter Removal
-6078 Return from the Different Dimension
-6078 Return from the Different Dimension
-6521 Roll Out!
-6521 Roll Out!
-4989 Call of the Haunted
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7903 Mark of the Rose
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8435 Supervise
+8435 Supervise
+8435 Supervise
+4895 Upstart Goblin
+4895 Upstart Goblin
+4907 The Forceful Sentry
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+4861 Solemn Judgment
+5114 Torrential Tribute
+8223 Trap Stun
 
 [extra]  # 15 cards
-5556 XYZ-Dragon Cannon
-5556 XYZ-Dragon Cannon
-5556 XYZ-Dragon Cannon
-6484 VWXYZ-Dragon Catapult Cannon
-6484 VWXYZ-Dragon Catapult Cannon
-5625 XZ-Tank Cannon
-5625 XZ-Tank Cannon
-5625 XZ-Tank Cannon
-5553 XY-Dragon Cannon
-5553 XY-Dragon Cannon
-6483 VW-Tiger Catapult
-6483 VW-Tiger Catapult
-6483 VW-Tiger Catapult
-5626 YZ-Tank Dragon
-5626 YZ-Tank Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8478 Black Brutdrago
+8478 Black Brutdrago
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

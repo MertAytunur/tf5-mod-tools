@@ -1,57 +1,68 @@
 # RCP354 - Dean 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 2 at EWCQBAL26 by King K. (https://formatlibrary.com/decks/89006, Format Library)
 
-[main]  # 40 cards
-7965 Ally of Justice Cosmic Gateway
-7964 Ally of Justice Thunder Armor
-8407 Ally of Justice Omni-Weapon
-8407 Ally of Justice Omni-Weapon
-7826 Ally of Justice Thousand Arms
-7826 Ally of Justice Thousand Arms
-7961 Ally of Justice Nullfier
-7961 Ally of Justice Nullfier
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-8813 Ally of Justice Core Destroyer
-8813 Ally of Justice Core Destroyer
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-8112 Ally of Justice Unlimiter
-8112 Ally of Justice Unlimiter
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
+[main]  # 44 cards
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5127 Cold Wave
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4342 Dark Hole
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+6784 Elemental Hero Stratos
+7285 Gladiator Beast Bestiari
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7289 Gladiator Beast Secutor
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
 4891 Heavy Storm
-4667 Crush Card Virus
-4803 Brain Control
-5212 United We Stand
-5212 United We Stand
-7389 Hand Destruction
-7389 Hand Destruction
-4910 Giant Trunade
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
-5114 Torrential Tribute
 4887 Mirror Force
-3784 Attribute Chameleon
-3784 Attribute Chameleon
-5919 DNA Transplant
-5919 DNA Transplant
+5328 Reinforcement of the Army
+6262 Rescue Cat
+5905 Smashing Ground
+4861 Solemn Judgment
+8609 Starlight Road
+7482 Test Tiger
+7482 Test Tiger
+7482 Test Tiger
+5114 Torrential Tribute
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
+8223 Trap Stun
+4886 Waboku
 
-[extra]  # 9 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
-7736 Goyo Guardian
+[extra]  # 15 cards
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+5628 Dark Paladin
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7734 Stardust Dragon
 
 [side]  # 0 cards

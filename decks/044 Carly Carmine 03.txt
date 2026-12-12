@@ -1,48 +1,64 @@
 # RCP044 - Carly Carmine 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 1 at RBET07 by Ghostrider15 (https://formatlibrary.com/decks/29182, Format Library)
 
 [main]  # 40 cards
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-8447 Fortune Lady Earth
-8446 Fortune Lady Dark
-8446 Fortune Lady Dark
-8449 Catoblepas and the Witch of Fate
-8449 Catoblepas and the Witch of Fate
-6400 Summoner Monk
-8445 Fortune Lady Water
-8445 Fortune Lady Water
-8444 Fortune Lady Wind
-8302 Fortune Lady Fire
-7728 Kinka-byo
-7728 Kinka-byo
-7413 Cyber Valley
-7413 Cyber Valley
-8301 Fortune Lady Light
-8301 Fortune Lady Light
-8301 Fortune Lady Light
-5736 Different Dimension Gate
-5736 Different Dimension Gate
-4909 Mystical Space Typhoon
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8486 Fortune's Future
-8486 Fortune's Future
-8341 Future Visions
-8341 Future Visions
-8341 Future Visions
-8197 One for One
-5914 Compulsory Evacuation Device
-5660 Tribe-Infecting Virus
-5114 Torrential Tribute
-4887 Mirror Force
-8359 Slip of Fortune
-8359 Slip of Fortune
-4989 Call of the Haunted
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7535 Flamvell Guard
+8176 Koa'ki Meiru Drago
+7401 Vortex Trooper
+7401 Vortex Trooper
+8089 Tragoedia
+4895 Upstart Goblin
+4895 Upstart Goblin
+5005 Ring of Destruction
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6901 Instant Fusion
+6901 Instant Fusion
+6782 Future Fusion
+4821 Card Destruction
+4891 Heavy Storm
+6511 Pot of Avarice
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+8195 Trident Dragion
+4300 Dragoness the Wicked Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+6657 Elemental Hero Mariner
+7179 Ojama Knight
+5502 Five-Headed Dragon
 
 [side]  # 0 cards

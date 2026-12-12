@@ -1,63 +1,64 @@
 # RCP028 - Leo 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 5 at PBR48 by red-gadget (https://formatlibrary.com/decks/67575, Format Library)
 
 [main]  # 40 cards
-8167 Morphtronic Videon
-8167 Morphtronic Videon
-8167 Morphtronic Videon
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-4663 Megamorph
-5433 Mirage of Nightmare
-8204 Junk Box
-8204 Junk Box
-7750 Unstable Evolution
-7750 Unstable Evolution
-8205 Double Tool C&D
-8205 Double Tool C&D
-8205 Double Tool C&D
-5212 United We Stand
-5212 United We Stand
-7906 Morphtronic Accelerator
-7906 Morphtronic Accelerator
-8045 Morphtronic Map
-8045 Morphtronic Map
-8045 Morphtronic Map
-4910 Giant Trunade
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+7716 Krebons
+7716 Krebons
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5905 Smashing Ground
+5905 Smashing Ground
+4909 Mystical Space Typhoon
 5129 Limiter Removal
+7747 Emergency Teleport
+4803 Brain Control
+4891 Heavy Storm
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4887 Mirror Force
-8851 Power Break
-4989 Call of the Haunted
+7400 Dimensional Prison
+7400 Dimensional Prison
+4860 Change of Heart
+8609 Starlight Road
+4861 Solemn Judgment
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
+4988 Dust Tornado
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7737 Magical Android
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7371 Dark End Dragon
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

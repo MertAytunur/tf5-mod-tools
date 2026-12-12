@@ -36,7 +36,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4988 Dust Tornado
-4812 Graceful Charity
+5660 Tribe-Infecting Virus
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison

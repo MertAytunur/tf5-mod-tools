@@ -1,48 +1,65 @@
 # RCP193 - Celia 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at EWCQBAL26 by Indiana Green (https://formatlibrary.com/decks/89005, Format Library)
 
-[main]  # 40 cards
-5860 Chaos Emperor Dragon - Envoy of the End
-6613 Demise, King of Armageddon
-5782 Dark Master - Zorc
-7770 Dark Simorgh
-7770 Dark Simorgh
-7770 Dark Simorgh
-5833 Chaos Sorcerer
-5644 Luster Dragon
-5644 Luster Dragon
-5644 Luster Dragon
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-4929 Sonic Bird
-4929 Sonic Bird
-4929 Sonic Bird
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-4054 Sangan
+[main]  # 41 cards
+4803 Brain Control
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+6672 E - Emergency Call
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+4343 Raigeki
+6558 Gorz the Emissary of Darkness
 4891 Heavy Storm
-6996 Advanced Ritual Art
-6996 Advanced Ritual Art
-6996 Advanced Ritual Art
-4909 Mystical Space Typhoon
-4910 Giant Trunade
-4861 Solemn Judgment
-5114 Torrential Tribute
-4988 Dust Tornado
-4988 Dust Tornado
-7400 Dimensional Prison
-7400 Dimensional Prison
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
+7687 Junk Synchron
+7687 Junk Synchron
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+8197 One for One
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5328 Reinforcement of the Army
+5908 Salvage
+5908 Salvage
+5099 Soul Exchange
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+5446 Trap Dustshoot
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7696 Junk Warrior
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

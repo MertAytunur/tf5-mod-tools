@@ -1,64 +1,64 @@
 # RCP202 - Maia 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Chain Burn, place 9 at DDEV06 by Ricape (https://formatlibrary.com/decks/35668, Format Library)
+# Edison list: Diva Hero Zombie, place 5 at BEAK01 by SilchasRuin (https://formatlibrary.com/decks/17118, Format Library)
 
 [main]  # 40 cards
-8617 Battle Fader
-8617 Battle Fader
-8617 Battle Fader
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+4930 Mystic Tomato
+4930 Mystic Tomato
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
 7516 Caius the Shadow Monarch
-7413 Cyber Valley
-7413 Cyber Valley
-7413 Cyber Valley
-5496 Lava Golem
-6000 Marshmallon
-4597 Morphing Jar
-4054 Sangan
-6904 Chain Strike
-6904 Chain Strike
-4818 Scapegoat
-6916 Accumulated Fortune
-6916 Accumulated Fortune
-6916 Accumulated Fortune
-4956 Ceasefire
-6448 Dimension Wall
-6448 Dimension Wall
-6448 Dimension Wall
-5210 Jar of Greed
-5210 Jar of Greed
-4865 Just Desserts
-4865 Just Desserts
-4865 Just Desserts
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-5124 Magic Cylinder
-5738 Ojama Trio
-5448 Reckless Greed
-5448 Reckless Greed
-5448 Reckless Greed
-5620 Secret Barrel
-5620 Secret Barrel
-5620 Secret Barrel
-6278 Threatening Roar
-5433 Mirage of Nightmare
-4886 Waboku
-4886 Waboku
+7516 Caius the Shadow Monarch
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
+6784 Elemental Hero Stratos
+7359 Mezuki
+7849 Plaguespreader Zombie
+5526 Spirit Reaper
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5430 Book of Life
+5430 Book of Life
+7570 Allure of Darkness
+4803 Brain Control
+4817 Mind Control
+5236 Foolish Burial
+6782 Future Fusion
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8089 Tragoedia
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+4887 Mirror Force
+5446 Trap Dustshoot
+4861 Solemn Judgment
+6078 Return from the Different Dimension
+4989 Call of the Haunted
+5660 Tribe-Infecting Virus
 
 [extra]  # 15 cards
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
-7734 Stardust Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
 7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
-7737 Magical Android
+7698 Colossal Fighter
 7738 Thought Ruler Archfiend
-4645 Amphibious Bugroth
-4645 Amphibious Bugroth
-4645 Amphibious Bugroth
-6744 Ambulance Rescueroid
-6744 Ambulance Rescueroid
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7987 Armory Arm
 
 [side]  # 0 cards

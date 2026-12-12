@@ -1,63 +1,64 @@
 # RCP347 - Emma 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 2 at BCS11 by Soul (https://formatlibrary.com/decks/27232, Format Library)
 
 [main]  # 40 cards
-8106 Genex Army
-8106 Genex Army
-8546 Genex Ally Duradark
-8546 Genex Ally Duradark
-8546 Genex Ally Duradark
-8710 Genex Ally Bellflame
-8710 Genex Ally Bellflame
-8552 Genex Ally Volcannon
-8552 Genex Ally Volcannon
-7839 Genex Neutron
-7839 Genex Neutron
-7839 Genex Neutron
-7951 Genex Turbine
-8402 R-Genex Accelerator
-7807 Genex Controller
-7807 Genex Controller
-7807 Genex Controller
-8551 Genex Ally Changer
-8551 Genex Ally Changer
-8549 Genex Ally Remote
-7952 Genex Doctor
-8708 Genex Ally Chemistrer
-8708 Genex Ally Chemistrer
-8708 Genex Ally Chemistrer
-4891 Heavy Storm
-7256 Swing of Memories
-7256 Swing of Memories
-5498 Machine Duplication
-5498 Machine Duplication
-5498 Machine Duplication
-4909 Mystical Space Typhoon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+7592 Lyla, Lightsworn Sorceress
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8089 Tragoedia
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-4910 Giant Trunade
-4342 Dark Hole
-5217 Lightning Vortex
-5129 Limiter Removal
-5114 Torrential Tribute
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+4481 Sinister Serpent
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4988 Dust Tornado
 4887 Mirror Force
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8763 Genex Ally Axel
-8763 Genex Ally Axel
-8763 Genex Ally Axel
-7971 Thermal Genex
-7971 Thermal Genex
-7971 Thermal Genex
-8729 Genex Ally Triforce
-8729 Genex Ally Triforce
-8729 Genex Ally Triforce
-8120 Windmill Genex
-8120 Windmill Genex
-8120 Windmill Genex
-8574 Genex Ally Triarm
-8574 Genex Ally Triarm
-8574 Genex Ally Triarm
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

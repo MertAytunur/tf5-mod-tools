@@ -1,48 +1,64 @@
 # RCP224 - Cherry 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ancient Gear Machina, place 1 at BCS01 by Ryanide (https://formatlibrary.com/decks/20654, Format Library)
 
 [main]  # 40 cards
-6821 Light and Darkness Dragon
-5380 Hino-Kagu-Tsuchi
 6932 Ancient Gear Gadjiltron Dragon
 6932 Ancient Gear Gadjiltron Dragon
-6315 Ancient Gear Golem
-6315 Ancient Gear Golem
-4758 Jinzo
-4758 Jinzo
-7790 Beast Machine King Barbaros Ür
-7790 Beast Machine King Barbaros Ür
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-6654 Dandylion
-6654 Dandylion
-7659 Kuraz the Light Monarch
-6000 Marshmallon
-6176 The Creator
-4891 Heavy Storm
-7683 Geartown
-7683 Geartown
-4663 Megamorph
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
+8617 Battle Fader
+8617 Battle Fader
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6558 Gorz the Emissary of Darkness
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
 4803 Brain Control
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+4817 Mind Control
+4909 Mystical Space Typhoon
 5537 Terraforming
 5537 Terraforming
 5537 Terraforming
-7248 Trade-In
-7248 Trade-In
-7248 Trade-In
-4910 Giant Trunade
-4842 Monster Reborn
-5350 Emergency Provisions
-4866 Royal Decree
-4866 Royal Decree
+7857 Zombie World
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4342 Dark Hole
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7848 Doomkaiser Dragon
+7736 Goyo Guardian
+8137 Power Tool Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

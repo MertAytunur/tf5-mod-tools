@@ -1,55 +1,64 @@
 # RCP082 - Jack Atlas 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 3 at BCS03 by NutterCucker (https://formatlibrary.com/decks/20313, Format Library)
 
 [main]  # 40 cards
-8007 Red Dragon Archfiend/Assault Mode
-7991 Vice Dragon
-7991 Vice Dragon
-7706 Big Piece Golem
-7706 Big Piece Golem
-8008 Trap Eater
-8022 Assault Beast
-8022 Assault Beast
-7871 Mad Archfiend
-7871 Mad Archfiend
-7705 Medium Piece Golem
-7705 Medium Piece Golem
-9086 Lancer Archfiend
-9086 Lancer Archfiend
-7704 Small Piece Golem
-7708 Dark Resonator
-7708 Dark Resonator
-6044 King of the Swamp
-6044 King of the Swamp
-8786 Flare Resonator
-7707 Sinister Sprocket
-4891 Heavy Storm
-4909 Mystical Space Typhoon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7343 White Night Dragon
+7567 Prime Material Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7094 Exploder Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6821 Light and Darkness Dragon
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
 4803 Brain Control
-4910 Giant Trunade
-4837 Polymerization
-4837 Polymerization
-8048 Assault Revival
-8848 Assault Spirits
-3656 Powerful Rebirth
-3656 Powerful Rebirth
-5114 Torrential Tribute
-4887 Mirror Force
+4891 Heavy Storm
+5432 Book of Moon
+5432 Book of Moon
+4909 Mystical Space Typhoon
+5675 My Body as a Shield
+5905 Smashing Ground
+7400 Dimensional Prison
+4966 Premature Burial
 5400 Bottomless Trap Hole
-5433 Mirage of Nightmare
-8058 Assault Mode Activate
-8058 Assault Mode Activate
-7922 Prideful Roar
-7922 Prideful Roar
+5400 Bottomless Trap Hole
+8609 Starlight Road
 4989 Call of the Haunted
+4861 Solemn Judgment
+5446 Trap Dustshoot
+5114 Torrential Tribute
 
-[extra]  # 7 cards
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-9040 Dark Highlander
-9040 Dark Highlander
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+7552 Ally of Justice Catastor
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7698 Colossal Fighter
+7734 Stardust Dragon
+8090 Ancient Fairy Dragon
+7550 Flamvell Uruquizas
+7987 Armory Arm
 
 [side]  # 0 cards

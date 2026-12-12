@@ -26,7 +26,7 @@
 4803 Brain Control
 6672 E - Emergency Call
 6782 Future Fusion
-4667 Crush Card Virus
+5433 Mirage of Nightmare
 5328 Reinforcement of the Army
 4887 Mirror Force
 6078 Return from the Different Dimension

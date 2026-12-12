@@ -27,7 +27,7 @@
 5276 Fusion Gate
 7683 Geartown
 4891 Heavy Storm
-5433 Mirage of Nightmare
+5660 Tribe-Infecting Virus
 5328 Reinforcement of the Army
 5537 Terraforming
 5537 Terraforming

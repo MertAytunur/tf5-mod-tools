@@ -1,54 +1,64 @@
 # RCP030 - Leo 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 13 at RBET01 by YungEdison (https://formatlibrary.com/decks/1243, Format Library)
 
 [main]  # 40 cards
-8957 Wattpheasant
-8957 Wattpheasant
-8801 Wattgiraffe
-8801 Wattgiraffe
-7574 Honest
-7574 Honest
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-9103 Wattkiwi
-9103 Wattkiwi
-9106 Wattsquirrel
-9106 Wattsquirrel
-8803 Wattwoodpecker
-8803 Wattwoodpecker
-8802 Wattfox
-8802 Wattfox
-8956 Wattlemur
-9105 Wattdragonfly
-9105 Wattdragonfly
-8955 Wattbetta
-9104 Watthopper
-9104 Watthopper
-9128 Wattjustment
-9127 Wattcastle
-9127 Wattcastle
-8829 Wattcube
+6390 Cyber Dragon
+6390 Cyber Dragon
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5129 Limiter Removal
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+4835 Fissure
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-9151 Wattkeeper
-9151 Wattkeeper
-5134 Gravity Bind
+5432 Book of Moon
+5432 Book of Moon
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5114 Torrential Tribute
 4887 Mirror Force
-4812 Graceful Charity
-4989 Call of the Haunted
+5399 Royal Oppression
+5399 Royal Oppression
+7400 Dimensional Prison
+7400 Dimensional Prison
+4966 Premature Burial
 
-[extra]  # 6 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
 8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8975 Wattchimera
-8975 Wattchimera
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7549 Mist Wurm
+7737 Magical Android
+8036 Blackwing Armor Master
 
 [side]  # 0 cards

@@ -1,48 +1,67 @@
 # RCP077 - Lester 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Monster Mash, place 1 at SDGEIC24 by Federico Mercuri (https://formatlibrary.com/decks/47897, Format Library)
 
-[main]  # 40 cards
-5285 Makyura the Destructor
-5285 Makyura the Destructor
-5285 Makyura the Destructor
-5231 Temple of the Kings
-5231 Temple of the Kings
-5231 Temple of the Kings
-4911 Painful Choice
-4911 Painful Choice
-4911 Painful Choice
-4844 Pot of Greed
-4844 Pot of Greed
-4844 Pot of Greed
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-5354 Spell Reproduction
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-8824 Into the Void
-8824 Into the Void
-8824 Into the Void
-5360 Exchange of the Spirit
-5360 Exchange of the Spirit
-5360 Exchange of the Spirit
-5210 Jar of Greed
-5210 Jar of Greed
-5210 Jar of Greed
-5945 Sixth Sense
-5945 Sixth Sense
-5945 Sixth Sense
-5448 Reckless Greed
-5448 Reckless Greed
-5448 Reckless Greed
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
+[main]  # 43 cards
+8617 Battle Fader
+4342 Dark Hole
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+8430 Cyber Eltanin
+8430 Cyber Eltanin
+7413 Cyber Valley
+7413 Cyber Valley
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+8005 Debris Dragon
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+7981 Gallis the Star Beast
+6558 Gorz the Emissary of Darkness
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+5663 Magical Merchant
+5663 Magical Merchant
+7849 Plaguespreader Zombie
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8089 Tragoedia
+8623 Witch of the Black Rose
+8623 Witch of the Black Rose
+8623 Witch of the Black Rose
+6511 Pot of Avarice
+6511 Pot of Avarice
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+8652 Drill Warrior
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+8581 Junk Archer
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7897 Turbo Warrior
 
 [side]  # 0 cards

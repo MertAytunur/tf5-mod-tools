@@ -1,48 +1,64 @@
 # RCP153 - Syun 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Beat, place 2 at PBR20 by AJTBLS (https://formatlibrary.com/decks/37637, Format Library)
 
 [main]  # 40 cards
-6602 Doom Dozer
-6602 Doom Dozer
-6319 Ultimate Insect LV7
-6238 Ultimate Insect LV5
-6238 Ultimate Insect LV5
-5016 King Tiger Wanghu
-5016 King Tiger Wanghu
-5016 King Tiger Wanghu
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-6178 Ultimate Insect LV3
-6178 Ultimate Insect LV3
-6117 Howling Insect
-6117 Howling Insect
-6117 Howling Insect
-5412 Sasuke Samurai
-5412 Sasuke Samurai
+5655 Breaker the Magical Warrior
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7405 Fossil Dyna Pachycephalo
+7574 Honest
+7574 Honest
+6672 E - Emergency Call
+6672 E - Emergency Call
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
 4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-5162 Creature Swap
-5162 Creature Swap
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-5355 Shrink
-5355 Shrink
-4803 Brain Control
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
 4812 Graceful Charity
-4910 Giant Trunade
-4963 Nobleman of Crossout
-4963 Nobleman of Crossout
-5675 My Body as a Shield
-5675 My Body as a Shield
-5560 Interdimensional Matter Transporter
-5560 Interdimensional Matter Transporter
+4988 Dust Tornado
+7637 Hero Blast
+7637 Hero Blast
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
 5114 Torrential Tribute
-4989 Call of the Haunted
-4989 Call of the Haunted
-4989 Call of the Haunted
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
 
 [side]  # 0 cards

@@ -1,60 +1,64 @@
 # RCP103 - Lioside 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ancient Gear Machina, place 5 at DDEV09 by Pana2525 (https://formatlibrary.com/decks/67931, Format Library)
 
 [main]  # 40 cards
-6256 The Light - Hex-Sealed Fusion
-6256 The Light - Hex-Sealed Fusion
-6256 The Light - Hex-Sealed Fusion
-7412 Armored Cybern
-7412 Armored Cybern
-8430 Cyber Eltanin
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
 6390 Cyber Dragon
 6390 Cyber Dragon
-8646 Cyber Dragon Zwei
-8646 Cyber Dragon Zwei
-8646 Cyber Dragon Zwei
-6588 Proto-Cyber Dragon
-6588 Proto-Cyber Dragon
-6588 Proto-Cyber Dragon
-7574 Honest
-7574 Honest
-4924 Shining Angel
-4924 Shining Angel
-4924 Shining Angel
-4891 Heavy Storm
-6783 Overload Fusion
-4909 Mystical Space Typhoon
-4936 Luminous Spark
-4936 Luminous Spark
+5031 Injection Fairy Lily
+5831 Gigantes
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+5932 D.D. Assailant
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
 4803 Brain Control
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
 5537 Terraforming
 5537 Terraforming
-4910 Giant Trunade
-6398 Power Bond
-4343 Raigeki
-4837 Polymerization
+5537 Terraforming
 5129 Limiter Removal
-6521 Roll Out!
-4951 DNA Surgery
-4951 DNA Surgery
-4951 DNA Surgery
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4678 Harpie's Feather Duster
 4887 Mirror Force
-6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 12 cards
-6734 Chimeratech Overdragon
-6734 Chimeratech Overdragon
-6734 Chimeratech Overdragon
+[extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
-6397 Cyber End Dragon
-6397 Cyber End Dragon
-6397 Cyber End Dragon
-6396 Cyber Twin Dragon
-6396 Cyber Twin Dragon
-6396 Cyber Twin Dragon
+7616 Ultimate Ancient Gear Golem
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8090 Ancient Fairy Dragon
+8137 Power Tool Dragon
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+8334 XX-Saber Gottoms
+7734 Stardust Dragon
 
 [side]  # 0 cards

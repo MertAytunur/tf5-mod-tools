@@ -1,55 +1,65 @@
 # RCP050 - Tetsu Trudge 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell, place 2 at BCS07 by ChaiTea (https://formatlibrary.com/decks/22361, Format Library)
 
-[main]  # 40 cards
-7712 Montage Dragon
-4780 Satellite Cannon
-7711 Handcuffs Dragon
-7711 Handcuffs Dragon
-4019 Tyhone
-7883 Search Striker
-7883 Search Striker
-8737 Samurai Sword Baron
-8737 Samurai Sword Baron
-8740 Stygian Street Patrol
-8740 Stygian Street Patrol
-6192 Tactical Espionage Expert
-4054 Sangan
-7713 Gonogo
-7884 Pursuit Chaser
-7710 Jutte Fighter
-7710 Jutte Fighter
-8170 Torapart
-8170 Torapart
-8738 Stygian Security
-8738 Stygian Security
+[main]  # 41 cards
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+6939 Card Trooper
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+8639 Gravekeeper's Descendant
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5655 Breaker the Magical Warrior
+8011 Blackwing - Gale the Whirlwind
+7868 Charge of the Light Brigade
+7570 Allure of Darkness
+4803 Brain Control
+4817 Mind Control
 4891 Heavy Storm
-4909 Mystical Space Typhoon
-6003 Shield Crush
-5328 Reinforcement of the Army
-5127 Cold Wave
-6511 Pot of Avarice
-4910 Giant Trunade
-6130 Hammer Shot
-5433 Mirage of Nightmare
-7765 Intercept
-4861 Solemn Judgment
-5114 Torrential Tribute
-6746 No Entry!!
-6746 No Entry!!
-4887 Mirror Force
-7489 Security Orb
-7489 Security Orb
-4688 Eatgaboon
+5432 Book of Moon
+5432 Book of Moon
+8350 Rekindling
+8350 Rekindling
 4989 Call of the Haunted
+5114 Torrential Tribute
+4861 Solemn Judgment
+7400 Dimensional Prison
+5660 Tribe-Infecting Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5446 Trap Dustshoot
+8609 Starlight Road
+5914 Compulsory Evacuation Device
 
-[extra]  # 7 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 7698 Colossal Fighter
 7698 Colossal Fighter
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
-8739 Stygian Sergeants
-8739 Stygian Sergeants
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7552 Ally of Justice Catastor
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

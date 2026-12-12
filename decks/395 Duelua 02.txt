@@ -1,51 +1,64 @@
 # RCP395 - Duelua 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Blackwing, place 1 at IMNCS02 by GYBU (https://formatlibrary.com/decks/66927, Format Library)
 
 [main]  # 40 cards
-8167 Morphtronic Videon
-8167 Morphtronic Videon
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-7877 Morphtronic Boomboxen
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-8015 Morphtronic Boarden
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-8169 Gadget Arms
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-8204 Junk Box
-8204 Junk Box
-7750 Unstable Evolution
-7750 Unstable Evolution
-8205 Double Tool C&D
-8205 Double Tool C&D
-8205 Double Tool C&D
-5212 United We Stand
-7906 Morphtronic Accelerator
-7906 Morphtronic Accelerator
-7906 Morphtronic Accelerator
-7908 Morphtronic Engine
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8011 Blackwing - Gale the Whirlwind
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7421 Dark Armed Dragon
+7570 Allure of Darkness
+8203 Black Whirlwind
+8203 Black Whirlwind
+4803 Brain Control
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
+7400 Dimensional Prison
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4887 Mirror Force
+5446 Trap Dustshoot
+5114 Torrential Tribute
+6284 Deck Devastation Virus
 4861 Solemn Judgment
-4861 Solemn Judgment
-8224 Morphtronic Bind
-8224 Morphtronic Bind
-8224 Morphtronic Bind
-5799 Sakuretsu Armor
-5799 Sakuretsu Armor
-4860 Change of Heart
+6006 Legacy of Yata-Garasu
+8609 Starlight Road
+6078 Return from the Different Dimension
 
-[extra]  # 3 cards
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

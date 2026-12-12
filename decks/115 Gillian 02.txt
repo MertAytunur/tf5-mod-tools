@@ -1,48 +1,66 @@
 # RCP115 - Gillian 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Twilight, place 5 at EWCQCR26 by Bryant Aguerro (https://formatlibrary.com/decks/83232, Format Library)
 
-[main]  # 40 cards
-7612 Simorgh, Bird of Ancestry
-6720 Simorgh, Bird of Divinity
-6720 Simorgh, Bird of Divinity
-6704 Swift Birdman Joe
-7782 Alector, Sovereign of Birds
-7782 Alector, Sovereign of Birds
-7782 Alector, Sovereign of Birds
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-7038 Hunter Owl
-7038 Hunter Owl
-7038 Hunter Owl
-6259 Whirlwind Prodigy
-6259 Whirlwind Prodigy
-5522 Winged Sage Falcos
-5522 Winged Sage Falcos
-5522 Winged Sage Falcos
-5972 Lady Ninja Yae
-5972 Lady Ninja Yae
-5972 Lady Ninja Yae
+[main]  # 42 cards
+7796 Aurkus, Lightsworn Druid
+7516 Caius the Shadow Monarch
+7597 Celestia, Lightsworn Angel
+5833 Chaos Sorcerer
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+5248 Kycoo the Ghost Destroyer
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6879 Snipe Hunter
+8089 Tragoedia
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7570 Allure of Darkness
+7868 Charge of the Light Brigade
+5236 Foolish Burial
 4891 Heavy Storm
-4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-4993 Mirror Wall
-4993 Mirror Wall
-4993 Mirror Wall
-4657 Kunai with Chain
-4657 Kunai with Chain
-4657 Kunai with Chain
-6709 Icarus Attack
-6709 Icarus Attack
-6709 Icarus Attack
-4988 Dust Tornado
-5005 Ring of Destruction
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
-4989 Call of the Haunted
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+5675 My Body as a Shield
+6511 Pot of Avarice
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+4887 Mirror Force
+6278 Threatening Roar
+4860 Change of Heart
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP336 - Nadine 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 1 at PBR18 by Icarus89 (https://formatlibrary.com/decks/36843, Format Library)
 
 [main]  # 40 cards
-7574 Honest
-7574 Honest
-6879 Snipe Hunter
-8094 Fabled Gallabas
-8094 Fabled Gallabas
-8094 Fabled Gallabas
-8093 Fabled Grimro
-8093 Fabled Grimro
-8093 Fabled Grimro
-8095 Fabled Kushano
-8393 Fabled Dyf
-8234 Fabled Krus
-8234 Fabled Krus
-8234 Fabled Krus
-8237 Fabled Miztoji
-7894 Fabled Raven
-7894 Fabled Raven
-7894 Fabled Raven
-4597 Morphing Jar
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-6512 Dark World Lightning
-6512 Dark World Lightning
-4891 Heavy Storm
+6821 Light and Darkness Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+8316 Armed Sea Hunter
+8316 Armed Sea Hunter
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7602 Unifrog
+6603 Treeborn Frog
+6603 Treeborn Frog
+6558 Gorz the Emissary of Darkness
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+5505 Enemy Controller
+5505 Enemy Controller
+4842 Monster Reborn
 4909 Mystical Space Typhoon
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-4821 Card Destruction
-4821 Card Destruction
-4910 Giant Trunade
-4913 Cyber Jar
-5217 Lightning Vortex
-5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
-5993 Beckoning Light
-7465 Hate Buster
+4891 Heavy Storm
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
 
 [extra]  # 15 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8415 Fabled Ragin
-8415 Fabled Ragin
-8415 Fabled Ragin
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7696 Junk Warrior
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

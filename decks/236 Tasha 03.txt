@@ -1,48 +1,64 @@
 # RCP236 - Tasha 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Six Samurai, place 9 at EWCQ07 by AlephYa2 (https://formatlibrary.com/decks/41615, Format Library)
 
 [main]  # 40 cards
-4054 Sangan
-8089 Tragoedia
-6558 Gorz the Emissary of Darkness
-4597 Morphing Jar
-5769 Iron Blacksmith Kotetsu
-5769 Iron Blacksmith Kotetsu
-5769 Iron Blacksmith Kotetsu
-6252 Armed Samurai - Ben Kei
-6252 Armed Samurai - Ben Kei
-6252 Armed Samurai - Ben Kei
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-7493 Hidden Armory
-7493 Hidden Armory
-7493 Hidden Armory
-4891 Heavy Storm
+8011 Blackwing - Gale the Whirlwind
+5833 Chaos Sorcerer
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7853 Hand of the Six Samurai
+7853 Hand of the Six Samurai
+7298 Spirit of the Six Samurai
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6967 The Six Samurai - Kamon
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+4803 Brain Control
+8602 Gateway of the Six
+8602 Gateway of the Six
 4909 Mystical Space Typhoon
-3742 White Veil
-3742 White Veil
-3742 White Veil
-7750 Unstable Evolution
-7750 Unstable Evolution
-7750 Unstable Evolution
 5328 Reinforcement of the Army
-5212 United We Stand
-4310 Axe of Despair
-4310 Axe of Despair
-4310 Axe of Despair
-4821 Card Destruction
-4910 Giant Trunade
-4343 Raigeki
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5213 Mage Power
-5213 Mage Power
-5213 Mage Power
-5725 Shooting Star Bow - Ceal
-5725 Shooting Star Bow - Ceal
-5725 Shooting Star Bow - Ceal
-5330 The Warrior Returning Alive
+7458 Six Samurai United
+7458 Six Samurai United
+7458 Six Samurai United
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4342 Dark Hole
+4887 Mirror Force
+5399 Royal Oppression
+4861 Solemn Judgment
+8609 Starlight Road
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

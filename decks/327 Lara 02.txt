@@ -1,57 +1,64 @@
 # RCP327 - Lara 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Zombie, place 1 at PKOG01 by Jeix (https://formatlibrary.com/decks/886, Format Library)
 
 [main]  # 40 cards
-5410 Vampire Lord
-5410 Vampire Lord
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
 5561 Goblin Zombie
 5561 Goblin Zombie
-7215 Zombie Master
-7215 Zombie Master
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5958 Vampire Lady
-5958 Vampire Lady
+6558 Gorz the Emissary of Darkness
+7340 Il Blud
 7359 Mezuki
-8517 Warm Worm
-8517 Warm Worm
-8517 Warm Worm
-5956 Soul-Absorbing Bone Tower
-5956 Soul-Absorbing Bone Tower
-5956 Soul-Absorbing Bone Tower
+4930 Mystic Tomato
+7178 Necro Gardna
 7849 Plaguespreader Zombie
-4568 Needle Worm
-4568 Needle Worm
-4568 Needle Worm
-4597 Morphing Jar
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
+5526 Spirit Reaper
+8089 Tragoedia
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
 6941 Burial from a Different Dimension
 5236 Foolish Burial
-8826 Pyramid of Wonders
-5162 Creature Swap
-5430 Book of Life
-5430 Book of Life
-5430 Book of Life
-7389 Hand Destruction
-7389 Hand Destruction
-4821 Card Destruction
-4913 Cyber Jar
-8835 Forbidden Graveyard
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+4966 Premature Burial
+4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
+4861 Solemn Judgment
 5114 Torrential Tribute
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+5446 Trap Dustshoot
 
-[extra]  # 9 cards
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
 7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
 7851 Revived King Ha Des
-7851 Revived King Ha Des
-7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

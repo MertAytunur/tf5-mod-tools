@@ -1,50 +1,64 @@
 # RCP138 - Terence 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gemini Beat, place None at None by handshuffling (https://formatlibrary.com/decks/31569, Format Library)
 
 [main]  # 40 cards
-4007 Blue-Eyes White Dragon
-4007 Blue-Eyes White Dragon
-4041 Dark Magician
-4041 Dark Magician
-6961 Frostosaurus
-6961 Frostosaurus
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-7190 Alien Shocktrooper
-7190 Alien Shocktrooper
-5644 Luster Dragon
-5644 Luster Dragon
-6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
-4538 Gemini Elf
-4538 Gemini Elf
-5004 Vorse Raider
-5004 Vorse Raider
-7684 Tune Warrior
-7684 Tune Warrior
-8497 Faustian Bargain
-8497 Faustian Bargain
-6995 Ancient Rules
-9138 White Elephant's Gift
-9138 White Elephant's Gift
-7224 Amulet of Ambition
-7224 Amulet of Ambition
-5660 Tribe-Infecting Virus
-7220 Summoner's Art
-7220 Summoner's Art
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-7477 Cry Havoc!
-7477 Cry Havoc!
-6912 Justi-Break
-6912 Justi-Break
-7228 Common Charity
-7228 Common Charity
+7341 Blazewing Butterfly
+7341 Blazewing Butterfly
+7600 Dark Valkyria
+7600 Dark Valkyria
+8432 Evocator Chevalier
+8434 Gemini Soldier
+8434 Gemini Soldier
+7427 Gigaplant
+7427 Gigaplant
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+6770 Neo-Spacian Grand Mole
+7667 Nettles
+8464 Tuned Magician
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4891 Heavy Storm
+5675 My Body as a Shield
+8435 Supervise
+8435 Supervise
+8435 Supervise
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4989 Call of the Haunted
+4988 Dust Tornado
+4812 Graceful Charity
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+8354 Reinforce Truth
+8354 Reinforce Truth
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+4851 Ultimate Offering
+4851 Ultimate Offering
 
-[extra]  # 2 cards
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7301 Superalloy Beast Raptinus
+7987 Armory Arm
+8478 Black Brutdrago
+8478 Black Brutdrago
+8478 Black Brutdrago
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -39,7 +39,7 @@
 7625 Solar Recharge
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4913 Cyber Jar
+4342 Dark Hole
 4887 Mirror Force
 5114 Torrential Tribute
 5446 Trap Dustshoot

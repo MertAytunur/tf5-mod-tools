@@ -1,55 +1,64 @@
 # RCP051 - Tetsu Trudge 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell, place 9 at DDEV06 by GBO (https://formatlibrary.com/decks/35664, Format Library)
 
 [main]  # 40 cards
-4754 Stone Statue of the Aztecs
-4754 Stone Statue of the Aztecs
-4754 Stone Statue of the Aztecs
-3631 Gate Defender
-3631 Gate Defender
-3631 Gate Defender
-4764 Big Shield Gardna
-4764 Big Shield Gardna
-4764 Big Shield Gardna
-6333 Mid Shield Gardna
-6333 Mid Shield Gardna
-6333 Mid Shield Gardna
-7713 Gonogo
-7713 Gonogo
-7713 Gonogo
-8170 Torapart
-8170 Torapart
-8170 Torapart
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+8639 Gravekeeper's Descendant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+7868 Charge of the Light Brigade
 4891 Heavy Storm
-5755 Unity
-5755 Unity
+4817 Mind Control
 4909 Mystical Space Typhoon
-5355 Shrink
-5355 Shrink
-4812 Graceful Charity
-5432 Book of Moon
-5432 Book of Moon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-3644 Discord Counter
-3644 Discord Counter
-3632 Defender's Mind
-3632 Defender's Mind
-3632 Defender's Mind
-7918 Battle Mania
-7918 Battle Mania
-3645 Terminal Countdown
-7759 Broken Blocker
-7759 Broken Blocker
-4989 Call of the Haunted
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4678 Harpie's Feather Duster
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 7 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
-7698 Colossal Fighter
-7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
 7736 Goyo Guardian
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

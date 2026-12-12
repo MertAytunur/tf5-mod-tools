@@ -1,63 +1,64 @@
 # RCP133 - Mathew 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 1 at BEAK12 by sassp (https://formatlibrary.com/decks/84319, Format Library)
 
 [main]  # 40 cards
-6380 Green Baboon, Defender of the Forest
-6380 Green Baboon, Defender of the Forest
-4915 Giant Rat
-4915 Giant Rat
-4915 Giant Rat
-6262 Rescue Cat
-6262 Rescue Cat
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-5713 Gyaku-Gire Panda
-5713 Gyaku-Gire Panda
-4922 Nimble Momonga
-4922 Nimble Momonga
-4922 Nimble Momonga
-6248 Blade Rabbit
-6248 Blade Rabbit
-6248 Blade Rabbit
-5505 Enemy Controller
+7873 Copy Plant
+6654 Dandylion
+6654 Dandylion
+7427 Gigaplant
+7427 Gigaplant
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7667 Nettles
+7893 Tytannial, Princess of Camellias
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7903 Mark of the Rose
+7903 Mark of the Rose
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8435 Supervise
+8435 Supervise
+8435 Supervise
+4895 Upstart Goblin
+4895 Upstart Goblin
+4343 Raigeki
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5236 Foolish Burial
+4910 Giant Trunade
 4891 Heavy Storm
-6003 Shield Crush
-4842 Monster Reborn
-5726 Gravity Axe - Grarl
-5726 Gravity Axe - Grarl
-5432 Book of Moon
-5840 Stumbling
-5840 Stumbling
-5840 Stumbling
-4963 Nobleman of Crossout
-6268 Swords of Concealing Light
-6268 Swords of Concealing Light
-4836 Trap Hole
-4836 Trap Hole
-5114 Torrential Tribute
-5857 Zero Gravity
-5857 Zero Gravity
+4861 Solemn Judgment
 4887 Mirror Force
-4823 Tragedy
-4823 Tragedy
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+6279 Phoenix Wing Wind Blast
+4597 Morphing Jar
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7738 Thought Ruler Archfiend
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-8260 Naturia Barkion
-8260 Naturia Barkion
-8260 Naturia Barkion
+7617 Gladiator Beast Gyzarus
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8478 Black Brutdrago
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7969 Naturia Beast
-7969 Naturia Beast
-7969 Naturia Beast
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

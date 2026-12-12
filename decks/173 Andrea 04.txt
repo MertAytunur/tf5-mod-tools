@@ -1,57 +1,64 @@
 # RCP173 - Andrea 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 1 at DOCEWCQ01 by Lollo (https://formatlibrary.com/decks/68086, Format Library)
 
 [main]  # 40 cards
-8396 Jurrac Titano
-8396 Jurrac Titano
-8566 Jurrac Herra
-8397 Jurrac Guaiba
-8397 Jurrac Guaiba
-8397 Jurrac Guaiba
-8097 Jurrac Velo
-8097 Jurrac Velo
-8097 Jurrac Velo
-8563 Jurrac Dino
-8240 Jurrac Brachis
-8098 Jurrac Monoloph
-8098 Jurrac Monoloph
-8398 Jurrac Stauriko
-8398 Jurrac Stauriko
-8565 Jurrac Aeolo
-8565 Jurrac Aeolo
-8565 Jurrac Aeolo
-8344 Solidarity
-8344 Solidarity
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8176 Koa'ki Meiru Drago
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+8089 Tragoedia
+7567 Prime Material Dragon
+7535 Flamvell Guard
+7401 Vortex Trooper
+7401 Vortex Trooper
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6782 Future Fusion
 4891 Heavy Storm
-8352 Fossil Dig
-8352 Fossil Dig
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-5355 Shrink
-5355 Shrink
-6819 Big Evolution Pill
-6819 Big Evolution Pill
-6822 Tail Swipe
-4812 Graceful Charity
-4905 Rush Recklessly
-4905 Rush Recklessly
-4910 Giant Trunade
+4821 Card Destruction
+6901 Instant Fusion
+6511 Pot of Avarice
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
 5114 Torrential Tribute
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
+4913 Cyber Jar
 
-[extra]  # 9 cards
-8577 Jurrac Meteor
-8577 Jurrac Meteor
-8577 Jurrac Meteor
-8118 Jurrac Giganoto
-8118 Jurrac Giganoto
-8118 Jurrac Giganoto
-8259 Jurrac Velphito
-8259 Jurrac Velphito
-8259 Jurrac Velphito
+[extra]  # 15 cards
+4300 Dragoness the Wicked Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+6657 Elemental Hero Mariner
+5502 Five-Headed Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+8192 Exploder Dragonwing
+7734 Stardust Dragon
+7371 Dark End Dragon
+8195 Trident Dragion
 
 [side]  # 0 cards

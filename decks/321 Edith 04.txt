@@ -1,63 +1,64 @@
 # RCP321 - Edith 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 1 at DSENQ02 by Lollo (https://formatlibrary.com/decks/53756, Format Library)
 
 [main]  # 40 cards
-9111 Chain Dog
-9111 Chain Dog
-6262 Rescue Cat
-6262 Rescue Cat
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-6030 Desertapir
-6340 Des Wombat
-7071 Crystal Beast Amethyst Cat
-8945 Mine Mole
-8964 Lock Cat
-8964 Lock Cat
-8965 Elephun
-8965 Elephun
-5667 Dark Cat with White Tail
-8556 The Fabled Cerburrel
-6243 Catnipped Kitty
-8812 Key Mouse
-8812 Key Mouse
-8555 The Fabled Catsith
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8176 Koa'ki Meiru Drago
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+7535 Flamvell Guard
+8089 Tragoedia
+7567 Prime Material Dragon
+7401 Vortex Trooper
+7401 Vortex Trooper
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6782 Future Fusion
 4891 Heavy Storm
-5236 Foolish Burial
-5236 Foolish Burial
-4909 Mystical Space Typhoon
+4821 Card Destruction
+6901 Instant Fusion
 6511 Pot of Avarice
-6511 Pot of Avarice
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5217 Lightning Vortex
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
 5114 Torrential Tribute
-5544 Raigeki Break
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5005 Ring of Destruction
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+4895 Upstart Goblin
+4860 Change of Heart
 
 [extra]  # 15 cards
-8119 Naturia Leodrake
-8973 Lightning Tricorn
-8973 Lightning Tricorn
-8578 Naturia Landoise
-8578 Naturia Landoise
-8972 Voltic Bicorn
-8972 Voltic Bicorn
-8260 Naturia Barkion
-8260 Naturia Barkion
-8971 Thunder Unicorn
-8971 Thunder Unicorn
-7969 Naturia Beast
-7969 Naturia Beast
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
+4300 Dragoness the Wicked Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+7179 Ojama Knight
+6657 Elemental Hero Mariner
+5502 Five-Headed Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+8195 Trident Dragion
 
 [side]  # 0 cards

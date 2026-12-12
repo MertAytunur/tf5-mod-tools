@@ -1,48 +1,64 @@
 # RCP118 - KENYoU 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Control, place 17 at RBET05 by Afwerpen (https://formatlibrary.com/decks/5767, Format Library)
 
 [main]  # 40 cards
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-7149 Mist Archfiend
-7149 Mist Archfiend
-5381 Asura Priest
-5381 Asura Priest
-7725 Kunoichi
-7725 Kunoichi
-6420 Giant Kozaky
-6420 Giant Kozaky
-5376 Susa Soldier
-5376 Susa Soldier
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8011 Blackwing - Gale the Whirlwind
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+6939 Card Trooper
+5833 Chaos Sorcerer
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
 4054 Sangan
-4559 Mushroom Man #2
-4490 Ameba
-4490 Ameba
-7728 Kinka-byo
-7728 Kinka-byo
-4553 Griggle
-4553 Griggle
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-5505 Enemy Controller
-4844 Pot of Greed
-5162 Creature Swap
-5162 Creature Swap
-4909 Mystical Space Typhoon
-5168 Mystic Box
-5168 Mystic Box
-4818 Scapegoat
-4817 Mind Control
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7570 Allure of Darkness
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-6999 Twister
-6999 Twister
-4354 Swords of Revealing Light
-4956 Ceasefire
-4939 Michizure
-4939 Michizure
-7636 Limit Reverse
-7636 Limit Reverse
+6941 Burial from a Different Dimension
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+5400 Bottomless Trap Hole
+4342 Dark Hole
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8476 Blackwing - Silverwind the Ascendant
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

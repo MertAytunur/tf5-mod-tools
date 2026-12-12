@@ -1,60 +1,66 @@
 # RCP023 - Akiza Izinski 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 5 at ETEFC03 by PaVinci (https://formatlibrary.com/decks/39652, Format Library)
 
-[main]  # 40 cards
-8018 Hyper Psychic Blaster/Assault Mode
-8320 Armored Axon Kicker
-8525 Psychic Emperor
-7890 Storm Caller
-8968 Final Psychic Ogre
-7719 Psychic Snail
-7719 Psychic Snail
-7721 Destructotron
-7720 Telekinetic Shocker
-7889 Power Injector
-7718 Psychic Commander
-7718 Psychic Commander
-7717 Mind Protector
-7717 Mind Protector
-7716 Krebons
-7716 Krebons
-7891 Psychic Jumper
-8024 Lifeforce Harmonizer
-7715 Doctor Cranium
-7714 Mind Master
-7911 Teleport
-7747 Emergency Teleport
-7745 Psi-Station
-7745 Psi-Station
-4678 Harpie's Feather Duster
-7912 Psychokinesis
-7912 Psychokinesis
-8049 Psychic Sword
-7867 Telekinetic Charging Cell
-8347 Brain Research Lab
-8347 Brain Research Lab
-8347 Brain Research Lab
-4910 Giant Trunade
+[main]  # 42 cards
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+6654 Dandylion
+6654 Dandylion
+4054 Sangan
+8005 Debris Dragon
+8005 Debris Dragon
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+6939 Card Trooper
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+6558 Gorz the Emissary of Darkness
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7493 Hidden Armory
+7519 D.D.R. - Different Dimension Reincarnation
+7903 Mark of the Rose
+4803 Brain Control
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5675 My Body as a Shield
+8609 Starlight Road
+6279 Phoenix Wing Wind Blast
+4887 Mirror Force
+7400 Dimensional Prison
+4966 Premature Burial
 5114 Torrential Tribute
-7789 Psychic Overload
-7928 Psychic Trigger
-7761 Telepathic Power
-8058 Assault Mode Activate
-8058 Assault Mode Activate
-4989 Call of the Haunted
+5400 Bottomless Trap Hole
 
-[extra]  # 12 cards
-8037 Hyper Psychic Blaster
-8037 Hyper Psychic Blaster
-8037 Hyper Psychic Blaster
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+8085 Tempest Magician
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7371 Dark End Dragon
 7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-7737 Magical Android
-7737 Magical Android
-7737 Magical Android
+7698 Colossal Fighter
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP186 - Yumi 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 2 at PBR42 by Icarus89 (https://formatlibrary.com/decks/56125, Format Library)
 
 [main]  # 40 cards
-6190 Thestalos the Firestorm Monarch
-6190 Thestalos the Firestorm Monarch
-4930 Mystic Tomato
-4930 Mystic Tomato
-6879 Snipe Hunter
-5426 Don Zaloog
-5426 Don Zaloog
-5484 Newdoria
-5484 Newdoria
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-4054 Sangan
-5526 Spirit Reaper
-6042 Night Assailant
-4108 Mask of Darkness
-4108 Mask of Darkness
-7385 Grave Squirmer
-7385 Grave Squirmer
-4891 Heavy Storm
-5162 Creature Swap
-5162 Creature Swap
-4909 Mystical Space Typhoon
-5355 Shrink
-4342 Dark Hole
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6881 Vanity's Fiend
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7602 Unifrog
+7943 Flip Flop Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+6558 Gorz the Emissary of Darkness
+5908 Salvage
+5908 Salvage
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
 4803 Brain Control
-7453 Dark Eruption
-7453 Dark Eruption
-4910 Giant Trunade
-4876 Robbin' Goblin
-4876 Robbin' Goblin
-7473 Drastic Drop Off
-7473 Drastic Drop Off
-5396 Blast with Chain
-5396 Blast with Chain
+4343 Raigeki
+5675 My Body as a Shield
+4891 Heavy Storm
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 5114 Torrential Tribute
-4887 Mirror Force
+7010 The Transmigration Prophecy
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
 5446 Trap Dustshoot
-5404 Drop Off
-5404 Drop Off
-6147 Mind Crush
 
 [extra]  # 15 cards
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
 7698 Colossal Fighter
-8974 Scrap Dragon
+7738 Thought Ruler Archfiend
 7371 Dark End Dragon
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7899 Iron Chain Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
 7548 Brionac, Dragon of the Ice Barrier
 7550 Flamvell Uruquizas
+7737 Magical Android
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7987 Armory Arm
+6614 D.3.S. Frog
+8129 Elemental Hero Absolute Zero
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

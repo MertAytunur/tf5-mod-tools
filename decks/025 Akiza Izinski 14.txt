@@ -36,7 +36,7 @@
 8050 Telekinetic Power Well
 5400 Bottomless Trap Hole
 4989 Call of the Haunted
-4907 The Forceful Sentry
+4911 Painful Choice
 4887 Mirror Force
 6279 Phoenix Wing Wind Blast
 6279 Phoenix Wing Wind Blast

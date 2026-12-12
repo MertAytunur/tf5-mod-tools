@@ -1,63 +1,65 @@
 # RCP011 - Jack Atlas 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 9 at EWCQ13 by Kris Smith (https://formatlibrary.com/decks/78940, Format Library)
 
-[main]  # 40 cards
-8620 Power Invader
-7706 Big Piece Golem
-7706 Big Piece Golem
-8783 Archfiend Interceptor
-9085 Vice Berserker
-7705 Medium Piece Golem
-7705 Medium Piece Golem
-9090 Creation Resonator
-8787 Synchro Magnet
-7704 Small Piece Golem
-7708 Dark Resonator
-6044 King of the Swamp
-6044 King of the Swamp
-8786 Flare Resonator
-8784 Dread Dragon
-8784 Dread Dragon
-8436 Majestic Dragon
-8621 Dark Bug
-8617 Battle Fader
-8617 Battle Fader
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
+[main]  # 41 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7094 Exploder Dragon
+6558 Gorz the Emissary of Darkness
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+7849 Plaguespreader Zombie
+7567 Prime Material Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
 4803 Brain Control
-4910 Giant Trunade
-4842 Monster Reborn
-7570 Allure of Darkness
-4837 Polymerization
-4837 Polymerization
-8216 Crimson Fire
-5114 Torrential Tribute
-7924 Lineage of Destruction
-7922 Prideful Roar
-7922 Prideful Roar
-7923 Revival Gift
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+7400 Dimensional Prison
+7400 Dimensional Prison
+4842 Monster Reborn
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
-8651 Majestic Red Dragon
-8651 Majestic Red Dragon
-8651 Majestic Red Dragon
+7403 Chimeratech Fortress Dragon
+5502 Five-Headed Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7899 Iron Chain Dragon
 7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-8192 Exploder Dragonwing
-8192 Exploder Dragonwing
-8192 Exploder Dragonwing
-8816 Chaos King Archfiend
-8816 Chaos King Archfiend
-8816 Chaos King Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8195 Trident Dragion
 
 [side]  # 0 cards

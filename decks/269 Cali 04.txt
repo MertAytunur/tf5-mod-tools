@@ -1,65 +1,64 @@
 # RCP269 - Cali 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Machina Gadget, place 1 at EWCQSTL24 by Camburakobama (https://formatlibrary.com/decks/47916, Format Library)
+# Edison list: Machina Gadget, place 4 at EWCQCGN26 by Fabian Mueller (https://formatlibrary.com/decks/83179, Format Library)
 
-[main]  # 41 cards
-6151 Green Gadget
-6151 Green Gadget
-6155 Red Gadget
-6155 Red Gadget
-6156 Yellow Gadget
-6156 Yellow Gadget
-8693 Machina Gearframe
-8693 Machina Gearframe
-8693 Machina Gearframe
-8692 Machina Fortress
-8692 Machina Fortress
-8692 Machina Fortress
-6308 Machina Force
-6390 Cyber Dragon
-7405 Fossil Dyna Pachycephalo
+[main]  # 40 cards
+8011 Blackwing - Gale the Whirlwind
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
 7516 Caius the Shadow Monarch
-8089 Tragoedia
-6558 Gorz the Emissary of Darkness
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-6511 Pot of Avarice
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
-6003 Shield Crush
+6390 Cyber Dragon
+6151 Green Gadget
+6151 Green Gadget
+5248 Kycoo the Ghost Destroyer
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
 4803 Brain Control
-5446 Trap Dustshoot
-4861 Solemn Judgment
-5114 Torrential Tribute
-4887 Mirror Force
+4891 Heavy Storm
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5914 Compulsory Evacuation Device
-5544 Raigeki Break
+5914 Compulsory Evacuation Device
 7400 Dimensional Prison
-7400 Dimensional Prison
-4898 Snatch Steal
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4901 Delinquent Duo
+4864 Horn of Heaven
+4864 Horn of Heaven
+4887 Mirror Force
 5399 Royal Oppression
-5399 Royal Oppression
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
-7737 Magical Android
-7738 Thought Ruler Archfiend
-7736 Goyo Guardian
-7371 Dark End Dragon
-7698 Colossal Fighter
 7552 Ally of Justice Catastor
-7548 Brionac, Dragon of the Ice Barrier
+8090 Ancient Fairy Dragon
+8038 Arcanite Magician
 7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
 7734 Stardust Dragon
-8334 XX-Saber Gottoms
-7550 Flamvell Uruquizas
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 7551 X-Saber Urbellum
-7549 Mist Wurm
+7371 Dark End Dragon
 
 [side]  # 0 cards

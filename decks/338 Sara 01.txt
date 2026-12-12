@@ -1,56 +1,64 @@
 # RCP338 - Sara 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at PBR12 by AlexDyManss (https://formatlibrary.com/decks/32502, Format Library)
 
 [main]  # 40 cards
-9109 Naturia Stag Beetle
-8960 Naturia Bamboo Shoot
-8960 Naturia Bamboo Shoot
-8244 Naturia Cliff
-8244 Naturia Cliff
-8569 Naturia Strawberry
-8569 Naturia Strawberry
-8242 Naturia Dragonfly
-8242 Naturia Dragonfly
-9108 Naturia Pumpkin
-8721 Naturia Mantis
-8721 Naturia Mantis
-8720 Naturia Stinkbug
-8720 Naturia Stinkbug
-8567 Naturia Butterfly
-8400 Naturia Fruitfly
-8400 Naturia Fruitfly
-8959 Naturia Beans
-8959 Naturia Beans
-7947 Naturia Vein
-7947 Naturia Vein
-8958 Naturia Mosquito
-4932 Gaia Power
-4932 Gaia Power
-9130 Leodrake's Mane
-9130 Leodrake's Mane
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+7258 Evil Hero Malicious Edge
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+4803 Brain Control
+6672 E - Emergency Call
+4812 Graceful Charity
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-7914 The World Tree
-7914 The World Tree
-7671 Miracle Fertilizer
-7671 Miracle Fertilizer
-8982 Naturia Forest
-8982 Naturia Forest
-9129 Barkion's Bark
-9129 Barkion's Bark
-4960 Imperial Order
-8983 Landoise's Luminous Moss
-8983 Landoise's Luminous Moss
-9152 Exterio's Fang
-9152 Exterio's Fang
+8197 One for One
+5328 Reinforcement of the Army
+5099 Soul Exchange
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5446 Trap Dustshoot
 
-[extra]  # 8 cards
-8119 Naturia Leodrake
-8119 Naturia Leodrake
-8578 Naturia Landoise
-8578 Naturia Landoise
-8260 Naturia Barkion
-8260 Naturia Barkion
-7969 Naturia Beast
-7969 Naturia Beast
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7696 Junk Warrior
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

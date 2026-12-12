@@ -1,48 +1,65 @@
 # RCP213 - Nataly 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Turbo, place 1 at PBR58 by Tango (John Wick) (https://formatlibrary.com/decks/85616, Format Library)
 
-[main]  # 40 cards
-5964 Blowback Dragon
-5964 Blowback Dragon
-6185 Sasuke Samurai #4
-6185 Sasuke Samurai #4
-6185 Sasuke Samurai #4
-5832 Silpheed
-5832 Silpheed
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-5972 Lady Ninja Yae
-5972 Lady Ninja Yae
-4054 Sangan
-5412 Sasuke Samurai
-5412 Sasuke Samurai
-4022 Time Wizard
-4022 Time Wizard
-5764 Sasuke Samurai #2
-5505 Enemy Controller
-5505 Enemy Controller
-4891 Heavy Storm
-4898 Snatch Steal
+[main]  # 41 cards
+7423 Armageddon Knight
+7423 Armageddon Knight
+8011 Blackwing - Gale the Whirlwind
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
+7421 Dark Armed Dragon
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+6558 Gorz the Emissary of Darkness
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+7570 Allure of Darkness
+4803 Brain Control
+6941 Burial from a Different Dimension
+7868 Charge of the Light Brigade
 4909 Mystical Space Typhoon
-4343 Raigeki
-4842 Monster Reborn
-5391 Second Coin Toss
-5391 Second Coin Toss
-5391 Second Coin Toss
+4891 Heavy Storm
 5328 Reinforcement of the Army
-4910 Giant Trunade
-8357 Imperial Custom
-8357 Imperial Custom
-5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+4861 Solemn Judgment
+7400 Dimensional Prison
+4842 Monster Reborn
 4887 Mirror Force
-5113 Fairy Box
-5113 Fairy Box
-5113 Fairy Box
-7651 Lucky Chance
-7651 Lucky Chance
-4989 Call of the Haunted
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7737 Magical Android
+7898 Black Rose Dragon
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,61 +1,64 @@
 # RCP116 - Gillian 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Twilight, place 5 at ELCQ26C by Mamezuku Rai (https://formatlibrary.com/decks/89855, Format Library)
 
 [main]  # 40 cards
-6704 Swift Birdman Joe
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-4927 Flying Kamakiri #1
-5021 Birdface
-5021 Birdface
-7111 Harpie Queen
-7111 Harpie Queen
-7111 Harpie Queen
-6186 Harpie Lady 1
-6186 Harpie Lady 1
-6186 Harpie Lady 1
-7038 Hunter Owl
-7038 Hunter Owl
-7038 Hunter Owl
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-4891 Heavy Storm
-5162 Creature Swap
-4678 Harpie's Feather Duster
-4909 Mystical Space Typhoon
-8378 Swallow's Nest
-8378 Swallow's Nest
+7423 Armageddon Knight
+8089 Tragoedia
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7570 Allure of Darkness
 4803 Brain Control
-6207 Harpies' Hunting Ground
-6207 Harpies' Hunting Ground
-6207 Harpies' Hunting Ground
-4861 Solemn Judgment
-5114 Torrential Tribute
-6709 Icarus Attack
-6709 Icarus Attack
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5400 Bottomless Trap Hole
+4913 Cyber Jar
 4887 Mirror Force
-6722 Hysteric Party
-6722 Hysteric Party
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 13 cards
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
 7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

@@ -37,7 +37,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 5400 Bottomless Trap Hole
-5005 Ring of Destruction
+4844 Pot of Greed
 4887 Mirror Force
 6279 Phoenix Wing Wind Blast
 4861 Solemn Judgment

@@ -1,51 +1,64 @@
 # RCP259 - Maggie 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Anti-Meta Stun, place None at None by Axel Tavernier (https://formatlibrary.com/decks/23172, Format Library)
 
 [main]  # 40 cards
-4041 Dark Magician
-4041 Dark Magician
-4983 Buster Blader
-6530 Dark Eradicator Warlock
-7491 Elemental Hero Prisma
-7491 Elemental Hero Prisma
-5649 Skilled Dark Magician
-5649 Skilled Dark Magician
-5649 Skilled Dark Magician
-5648 Skilled White Magician
+5833 Chaos Sorcerer
 5655 Breaker the Magical Warrior
 5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-6044 King of the Swamp
-6044 King of the Swamp
-6044 King of the Swamp
-5651 Old Vindictive Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-4891 Heavy Storm
-7256 Swing of Memories
-4909 Mystical Space Typhoon
-5166 Thousand Knives
-5166 Thousand Knives
-5212 United We Stand
-5212 United We Stand
-5752 Magical Dimension
-5752 Magical Dimension
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+4054 Sangan
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7574 Honest
+7574 Honest
 4910 Giant Trunade
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4803 Brain Control
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+4842 Monster Reborn
 4354 Swords of Revealing Light
-6057 Dark Magic Attack
-4837 Polymerization
-4837 Polymerization
-5673 Emblem of Dragon Destroyer
-4822 Black Magic Revival Casket
-4822 Black Magic Revival Casket
-7013 Birthright
-6168 Magician's Circle
-4342 Dark Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+8609 Starlight Road
+4866 Royal Decree
+4866 Royal Decree
 
-[extra]  # 3 cards
-5628 Dark Paladin
-5628 Dark Paladin
-5628 Dark Paladin
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7697 Gaia Knight, the Force of Earth
+7987 Armory Arm
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

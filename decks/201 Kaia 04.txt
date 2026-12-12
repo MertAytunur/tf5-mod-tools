@@ -1,51 +1,64 @@
 # RCP201 - Kaia 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: TeleDAD, place 2 at DOCEWCQ01 by asso (https://formatlibrary.com/decks/68091, Format Library)
 
 [main]  # 40 cards
-6757 Destiny Hero - Dogma
-6757 Destiny Hero - Dogma
-6757 Destiny Hero - Dogma
-7096 Destiny Hero - Plasma
-7096 Destiny Hero - Plasma
-7096 Destiny Hero - Plasma
+6558 Gorz the Emissary of Darkness
+7421 Dark Armed Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
 6784 Elemental Hero Stratos
-7424 Doomsday Horror
-6660 Destiny Hero - Diamond Dude
-6660 Destiny Hero - Diamond Dude
-6660 Destiny Hero - Diamond Dude
-6755 Destiny Hero - Defender
-6755 Destiny Hero - Defender
-4597 Morphing Jar
-7095 Destiny Hero - Disk Commander
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+7423 Armageddon Knight
+7561 Dark Grepher
+7178 Necro Gardna
+7714 Mind Master
+7195 Elemental Hero Neos Alius
+6390 Cyber Dragon
+5833 Chaos Sorcerer
+6150 The Tricky
+4803 Brain Control
+4817 Mind Control
 4891 Heavy Storm
-6951 Over Destiny
-6951 Over Destiny
 4909 Mystical Space Typhoon
-4818 Scapegoat
-5330 The Warrior Returning Alive
-5330 The Warrior Returning Alive
+7747 Emergency Teleport
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
 5328 Reinforcement of the Army
-6950 Destiny Draw
-5537 Terraforming
-5537 Terraforming
-7248 Trade-In
-7248 Trade-In
-5276 Fusion Gate
-5276 Fusion Gate
-6782 Future Fusion
-6782 Future Fusion
-6782 Future Fusion
-5114 Torrential Tribute
-7466 Chain Material
-7466 Chain Material
-7466 Chain Material
-6679 Destiny Signal
-6679 Destiny Signal
+6901 Instant Fusion
+6901 Instant Fusion
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+8223 Trap Stun
+4861 Solemn Judgment
 4989 Call of the Haunted
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4966 Premature Burial
+7570 Allure of Darkness
 
-[extra]  # 3 cards
-7615 Destiny End Dragoon
-7615 Destiny End Dragoon
-7615 Destiny End Dragoon
+[extra]  # 15 cards
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7734 Stardust Dragon
+7371 Dark End Dragon
+7698 Colossal Fighter
+7898 Black Rose Dragon
+7552 Ally of Justice Catastor
+7738 Thought Ruler Archfiend
+7737 Magical Android
+8038 Arcanite Magician
+8038 Arcanite Magician
+4501 Musician King
+7403 Chimeratech Fortress Dragon
+4174 Darkfire Dragon
+7550 Flamvell Uruquizas
 
 [side]  # 0 cards

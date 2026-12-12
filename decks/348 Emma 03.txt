@@ -1,63 +1,65 @@
 # RCP348 - Emma 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 2 at EGWCQ24 by Freja (https://formatlibrary.com/decks/47231, Format Library)
 
-[main]  # 40 cards
-6390 Cyber Dragon
-6390 Cyber Dragon
-6831 Cyberdark Edge
-6831 Cyberdark Edge
-6831 Cyberdark Edge
-6832 Cyberdark Keel
-6832 Cyberdark Keel
-6832 Cyberdark Keel
-6830 Cyberdark Horn
-6830 Cyberdark Horn
-6830 Cyberdark Horn
-7193 Hunter Dragon
-8947 Delta Flyer
-8001 Black Salvo
-8001 Black Salvo
-6118 Masked Dragon
-6118 Masked Dragon
-6118 Masked Dragon
-9048 Dragunity Aklys
-8392 Dragunity Phalanx
-8784 Dread Dragon
-8784 Dread Dragon
-8716 Dragunity Corsesca
-4891 Heavy Storm
-6783 Overload Fusion
-4909 Mystical Space Typhoon
-7217 Cyberdark Impact!
+[main]  # 41 cards
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+6308 Machina Force
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+7849 Plaguespreader Zombie
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+7592 Lyla, Lightsworn Sorceress
+6558 Gorz the Emissary of Darkness
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
 4803 Brain Control
-4821 Card Destruction
-6433 Dragon's Mirror
-4910 Giant Trunade
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-6782 Future Fusion
-5129 Limiter Removal
-5114 Torrential Tribute
-4887 Mirror Force
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5432 Book of Moon
+8223 Trap Stun
+8223 Trap Stun
 5400 Bottomless Trap Hole
-4907 The Forceful Sentry
-4989 Call of the Haunted
+5860 Chaos Emperor Dragon - Envoy of the End
+5114 Torrential Tribute
+4861 Solemn Judgment
+4887 Mirror Force
+7400 Dimensional Prison
+6619 Karma Cut
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-5502 Five-Headed Dragon
-6734 Chimeratech Overdragon
-6833 Cyberdark Dragon
-6833 Cyberdark Dragon
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-8974 Scrap Dragon
-9120 Karakuri Shogun mdl 00 "Burei"
-9120 Karakuri Shogun mdl 00 "Burei"
 7899 Iron Chain Dragon
-7899 Iron Chain Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+8652 Drill Warrior
+7897 Turbo Warrior
+8581 Junk Archer
+7733 Nitro Warrior
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7698 Colossal Fighter
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

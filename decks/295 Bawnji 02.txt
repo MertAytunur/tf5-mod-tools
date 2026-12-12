@@ -1,48 +1,64 @@
 # RCP295 - Bawnji 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Beat, place 3 at BEAK03 by Ledio (https://formatlibrary.com/decks/22756, Format Library)
 
 [main]  # 40 cards
-6591 B.E.S. Covered Core
-6591 B.E.S. Covered Core
-6591 B.E.S. Covered Core
-6498 B.E.S. Tetran
-6498 B.E.S. Tetran
-6199 Big Core
-7678 B.E.S. Big Core MK-2
-7678 B.E.S. Big Core MK-2
-7678 B.E.S. Big Core MK-2
-8179 Brain Golem
-6419 B.E.S. Crystal Core
-3749 B.E.S. Assault Core
-3749 B.E.S. Assault Core
-3749 B.E.S. Assault Core
-6323 Moai Interceptor Cannons
-6323 Moai Interceptor Cannons
-7610 DUCKER Mobile Cannon
-7610 DUCKER Mobile Cannon
-7610 DUCKER Mobile Cannon
-6603 Treeborn Frog
-6603 Treeborn Frog
-4891 Heavy Storm
-5236 Foolish Burial
-4663 Megamorph
-5099 Soul Exchange
-5099 Soul Exchange
-5099 Soul Exchange
-3750 Shield Recovery
-3750 Shield Recovery
-4803 Brain Control
-7389 Hand Destruction
-6511 Pot of Avarice
-4901 Delinquent Duo
-5609 Dark Core
-5609 Dark Core
-6514 Boss Rush
-6514 Boss Rush
-6514 Boss Rush
-5129 Limiter Removal
-7010 The Transmigration Prophecy
+6390 Cyber Dragon
+6390 Cyber Dragon
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7574 Honest
+7574 Honest
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
+8263 Snowman Eater
+5432 Book of Moon
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4842 Monster Reborn
+7637 Hero Blast
+7637 Hero Blast
+6279 Phoenix Wing Wind Blast
+5740 Skill Drain
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+6990 Elemental Hero Grand Neos
+7301 Superalloy Beast Raptinus
+7552 Ally of Justice Catastor
+7734 Stardust Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

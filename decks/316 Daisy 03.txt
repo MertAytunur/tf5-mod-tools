@@ -1,64 +1,64 @@
 # RCP316 - Daisy 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Dragon Beat, place 2 at DDEV03 by Xico (https://formatlibrary.com/decks/19381, Format Library)
+# Edison list: Dragon Beat, place 7 at EWCQ12 by RAIDEN (https://formatlibrary.com/decks/73105, Format Library)
 
 [main]  # 40 cards
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7343 White Night Dragon
-7567 Prime Material Dragon
-8143 Totem Dragon
-8143 Totem Dragon
-8176 Koa'ki Meiru Drago
-8176 Koa'ki Meiru Drago
-8176 Koa'ki Meiru Drago
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
-6118 Masked Dragon
-6118 Masked Dragon
-6118 Masked Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
 7094 Exploder Dragon
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
+6944 Infernal Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+7689 Magna Drago
+6118 Masked Dragon
+7567 Prime Material Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8143 Totem Dragon
+7343 White Night Dragon
 6782 Future Fusion
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
-5905 Smashing Ground
-4803 Brain Control
 4891 Heavy Storm
-5432 Book of Moon
-5432 Book of Moon
 4909 Mystical Space Typhoon
-5675 My Body as a Shield
-7400 Dimensional Prison
-4343 Raigeki
+4963 Nobleman of Crossout
+4964 Nobleman of Extermination
+5328 Reinforcement of the Army
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-8609 Starlight Road
-4988 Dust Tornado
 4989 Call of the Haunted
+6284 Deck Devastation Virus
+7400 Dimensional Prison
+7400 Dimensional Prison
+4860 Change of Heart
+4887 Mirror Force
 4861 Solemn Judgment
-5446 Trap Dustshoot
+8609 Starlight Road
 5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 5502 Five-Headed Dragon
-5502 Five-Headed Dragon
-7987 Armory Arm
 7552 Ally of Justice Catastor
-7737 Magical Android
-7550 Flamvell Uruquizas
-7548 Brionac, Dragon of the Ice Barrier
-7899 Iron Chain Dragon
-7736 Goyo Guardian
 8090 Ancient Fairy Dragon
 7898 Black Rose Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+8192 Exploder Dragonwing
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7737 Magical Android
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8195 Trident Dragion
 
 [side]  # 0 cards

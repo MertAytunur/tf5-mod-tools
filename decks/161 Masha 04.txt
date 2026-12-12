@@ -1,64 +1,64 @@
 # RCP161 - Masha 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Dragon Beat, place 1 at DDEV04 by Fitz (https://formatlibrary.com/decks/27768, Format Library)
+# Edison list: Dragon Beat, place 2 at YRS07 by Keegan (https://formatlibrary.com/decks/2221, Format Library)
 
 [main]  # 40 cards
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
-7567 Prime Material Dragon
-8176 Koa'ki Meiru Drago
-8176 Koa'ki Meiru Drago
-8005 Debris Dragon
-8005 Debris Dragon
-8005 Debris Dragon
 7094 Exploder Dragon
-6939 Card Trooper
-5526 Spirit Reaper
-8263 Snowman Eater
-8263 Snowman Eater
-8755 Super-Nimble Mega Hamster
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-6558 Gorz the Emissary of Darkness
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-6782 Future Fusion
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8143 Totem Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+7343 White Night Dragon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
 4891 Heavy Storm
 4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4989 Call of the Haunted
-5446 Trap Dustshoot
-4861 Solemn Judgment
-4887 Mirror Force
-5114 Torrential Tribute
 7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4988 Dust Tornado
-4844 Pot of Greed
-8609 Starlight Road
+5005 Ring of Destruction
+4887 Mirror Force
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
 5502 Five-Headed Dragon
-7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
-7987 Armory Arm
 7552 Ally of Justice Catastor
-7548 Brionac, Dragon of the Ice Barrier
-7899 Iron Chain Dragon
-7899 Iron Chain Dragon
-8090 Ancient Fairy Dragon
 7898 Black Rose Dragon
-8192 Exploder Dragonwing
-7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+8192 Exploder Dragonwing
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7737 Magical Android
+7549 Mist Wurm
 7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 8195 Trident Dragion
 
 [side]  # 0 cards

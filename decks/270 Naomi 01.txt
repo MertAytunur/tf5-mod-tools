@@ -1,64 +1,64 @@
 # RCP270 - Naomi 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Lightsworn Fairy, place 4 at GLAD01 by Ichigo Kurosaki (https://formatlibrary.com/decks/21320, Format Library)
+# Edison list: Lightsworn, place 3 at EWCQCAT25 by Abubu (https://formatlibrary.com/decks/68233, Format Library)
 
 [main]  # 40 cards
-8283 Archlord Kristya
-8283 Archlord Kristya
-8283 Archlord Kristya
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-7673 Herald of Orange Light
-7673 Herald of Orange Light
-7673 Herald of Orange Light
-7849 Plaguespreader Zombie
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-5433 Mirage of Nightmare
-7599 Judgment Dragon
-7599 Judgment Dragon
-7574 Honest
-7574 Honest
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-7591 Jain, Lightsworn Paladin
-7797 Ehren, Lightsworn Monk
 7796 Aurkus, Lightsworn Druid
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+6390 Cyber Dragon
+6390 Cyber Dragon
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
 7594 Lumina, Lightsworn Summoner
-8595 Shire, Lightsworn Spirit
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
 7868 Charge of the Light Brigade
+5127 Cold Wave
+5236 Foolish Burial
+4891 Heavy Storm
 7625 Solar Recharge
 7625 Solar Recharge
 7625 Solar Recharge
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
 5993 Beckoning Light
 5993 Beckoning Light
-4989 Call of the Haunted
+5993 Beckoning Light
+4887 Mirror Force
+6278 Threatening Roar
+4343 Raigeki
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7987 Armory Arm
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-7737 Magical Android
-7548 Brionac, Dragon of the Ice Barrier
-7736 Goyo Guardian
-8085 Tempest Magician
+8090 Ancient Fairy Dragon
+7987 Armory Arm
 7898 Black Rose Dragon
-7864 Avenging Knight Parshath
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
-7734 Stardust Dragon
-7738 Thought Ruler Archfiend
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
 7549 Mist Wurm
-7372 Light End Dragon
-7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

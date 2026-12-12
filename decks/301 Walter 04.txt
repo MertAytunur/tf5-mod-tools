@@ -36,7 +36,7 @@
 4887 Mirror Force
 7400 Dimensional Prison
 7400 Dimensional Prison
-4898 Snatch Steal
+5005 Ring of Destruction
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5914 Compulsory Evacuation Device

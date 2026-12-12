@@ -1,54 +1,64 @@
 # RCP323 - Mint 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell, place 13 at RBET04 by Santoli (https://formatlibrary.com/decks/3725, Format Library)
 
 [main]  # 40 cards
-4095 Catapult Turtle
-4095 Catapult Turtle
-4095 Catapult Turtle
-7839 Genex Neutron
-7839 Genex Neutron
-7839 Genex Neutron
-8797 Biofalcon
-8797 Biofalcon
-8797 Biofalcon
-5067 Rocket Warrior
-5067 Rocket Warrior
-8782 Second Booster
-8782 Second Booster
-8782 Second Booster
-8306 Turbo Rocket
-8306 Turbo Rocket
-8306 Turbo Rocket
-7699 Turbo Booster
-7699 Turbo Booster
-7699 Turbo Booster
-5162 Creature Swap
-5162 Creature Swap
-4898 Snatch Steal
-4818 Scapegoat
-4354 Swords of Revealing Light
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5671 Mass Driver
-5290 Spell Shattering Arrow
-5290 Spell Shattering Arrow
-5290 Spell Shattering Arrow
-8662 Rocket Pilder
-8662 Rocket Pilder
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
-6219 Rare Metalmorph
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+6558 Gorz the Emissary of Darkness
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8263 Snowman Eater
+8263 Snowman Eater
+6400 Summoner Monk
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4907 The Forceful Sentry
+4887 Mirror Force
+5399 Royal Oppression
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 6 cards
-7987 Armory Arm
-7987 Armory Arm
-7987 Armory Arm
-8331 Turbo Cannon
-8331 Turbo Cannon
-8331 Turbo Cannon
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

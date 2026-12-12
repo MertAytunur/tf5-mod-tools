@@ -36,7 +36,7 @@
 5905 Smashing Ground
 5905 Smashing Ground
 5355 Shrink
-4343 Raigeki
+4342 Dark Hole
 4354 Swords of Revealing Light
 4989 Call of the Haunted
 7636 Limit Reverse

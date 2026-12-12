@@ -1,63 +1,65 @@
 # RCP053 - Tetsu Trudge 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell, place 2 at BCS07 by ChaiTea (https://formatlibrary.com/decks/22361, Format Library)
 
-[main]  # 40 cards
-7659 Kuraz the Light Monarch
-7659 Kuraz the Light Monarch
-7659 Kuraz the Light Monarch
-6753 Destiny Hero - Dasher
-6753 Destiny Hero - Dasher
-6784 Elemental Hero Stratos
-8372 Koa'ki Meiru War Arms
-7423 Armageddon Knight
-7423 Armageddon Knight
-7561 Dark Grepher
-7561 Dark Grepher
-7687 Junk Synchron
-7687 Junk Synchron
-7178 Necro Gardna
-7430 The Immortal Bushi
-7430 The Immortal Bushi
-7093 Spell Striker
-7093 Spell Striker
-8170 Torapart
-8170 Torapart
-8170 Torapart
+[main]  # 41 cards
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+6939 Card Trooper
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+8639 Gravekeeper's Descendant
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5655 Breaker the Magical Warrior
+8011 Blackwing - Gale the Whirlwind
+7868 Charge of the Light Brigade
+7570 Allure of Darkness
+4803 Brain Control
+4817 Mind Control
 4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-5330 The Warrior Returning Alive
-5330 The Warrior Returning Alive
-5328 Reinforcement of the Army
-4821 Card Destruction
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5622 Rivalry of Warlords
-5622 Rivalry of Warlords
-5622 Rivalry of Warlords
-5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
-5400 Bottomless Trap Hole
-4913 Cyber Jar
+5432 Book of Moon
+5432 Book of Moon
+8350 Rekindling
+8350 Rekindling
 4989 Call of the Haunted
+5114 Torrential Tribute
+4861 Solemn Judgment
+7400 Dimensional Prison
+5860 Chaos Emperor Dragon - Envoy of the End
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5446 Trap Dustshoot
+8609 Starlight Road
+5914 Compulsory Evacuation Device
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 7698 Colossal Fighter
 7698 Colossal Fighter
-7698 Colossal Fighter
-8860 Junk Destroyer
-7551 X-Saber Urbellum
-8581 Junk Archer
-8736 Lightning Warrior
-8736 Lightning Warrior
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
-7835 X-Saber Wayne
-7835 X-Saber Wayne
-7696 Junk Warrior
-7696 Junk Warrior
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7552 Ally of Justice Catastor
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

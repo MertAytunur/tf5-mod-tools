@@ -1,57 +1,64 @@
 # RCP059 - Vizor 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gadget, place None at None by danielomaster (https://formatlibrary.com/decks/35510, Format Library)
 
 [main]  # 40 cards
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
-8174 Koa'ki Meiru Powerhand
-3689 Tech Genus Rush Rhino BE-04
-3689 Tech Genus Rush Rhino BE-04
-3689 Tech Genus Rush Rhino BE-04
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-3688 Tech Genus Werewolf BW-03
-3688 Tech Genus Werewolf BW-03
-3688 Tech Genus Werewolf BW-03
-3687 Tech Genus Striker WA-01
-3687 Tech Genus Striker WA-01
-3687 Tech Genus Striker WA-01
-3686 Tech Genus Cyber Magician SC-01
-3686 Tech Genus Cyber Magician SC-01
-3686 Tech Genus Cyber Magician SC-01
-3693 Buster Blaster
-3693 Buster Blaster
-3693 Buster Blaster
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-4817 Mind Control
-4803 Brain Control
-4910 Giant Trunade
-4354 Swords of Revealing Light
+8011 Blackwing - Gale the Whirlwind
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6151 Green Gadget
+6151 Green Gadget
+7849 Plaguespreader Zombie
+6155 Red Gadget
+6155 Red Gadget
+8089 Tragoedia
+6156 Yellow Gadget
+6156 Yellow Gadget
+4835 Fissure
+6130 Hammer Shot
+6130 Hammer Shot
+5217 Lightning Vortex
 5129 Limiter Removal
-8197 One for One
-5114 Torrential Tribute
-6521 Roll Out!
-6521 Roll Out!
-6521 Roll Out!
-4887 Mirror Force
-3694 Double Type Rescue
-3694 Double Type Rescue
-3694 Double Type Rescue
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
 5400 Bottomless Trap Hole
-4342 Dark Hole
-4989 Call of the Haunted
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4860 Change of Heart
+4887 Mirror Force
+5399 Royal Oppression
+8609 Starlight Road
+5114 Torrential Tribute
+4851 Ultimate Offering
+4851 Ultimate Offering
+4861 Solemn Judgment
+7349 Dark Bribe
+4803 Brain Control
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6155 Red Gadget
+6151 Green Gadget
+6156 Yellow Gadget
 
-[extra]  # 9 cards
-3692 Tech Genus Blade Gunner MAXX-10000
-3692 Tech Genus Blade Gunner MAXX-10000
-3692 Tech Genus Blade Gunner MAXX-10000
-3690 Tech Genus Power Gladiator WAX-1000
-3690 Tech Genus Power Gladiator WAX-1000
-3690 Tech Genus Power Gladiator WAX-1000
-3691 Tech Genus Wonder Magician SCX-1000
-3691 Tech Genus Wonder Magician SCX-1000
-3691 Tech Genus Wonder Magician SCX-1000
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8090 Ancient Fairy Dragon
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,63 +1,65 @@
 # RCP241 - Rayna 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 1 at EWCQGRE25 by Mr. Chair (https://formatlibrary.com/decks/68153, Format Library)
 
-[main]  # 40 cards
-8132 Endymion, the Master Magician
-8132 Endymion, the Master Magician
-8465 Crusader of Endymion
-8465 Crusader of Endymion
-7799 Magical Exemplar
-7799 Magical Exemplar
-8134 Defender, the Magical Knight
-8134 Defender, the Magical Knight
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-7718 Psychic Commander
-7716 Krebons
-7716 Krebons
-5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7690 Frequency Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-5650 Apprentice Magician
-4434 Magician of Faith
-4891 Heavy Storm
-7747 Emergency Teleport
-7747 Emergency Teleport
-7747 Emergency Teleport
-4909 Mystical Space Typhoon
+[main]  # 41 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+6939 Card Trooper
+7413 Cyber Valley
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7595 Ryko, Lightsworn Hunter
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5432 Book of Moon
 4803 Brain Control
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
-8135 Magical Citadel of Endymion
-8135 Magical Citadel of Endymion
-8135 Magical Citadel of Endymion
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-8136 Spell Power Grasp
-4861 Solemn Judgment
-5114 Torrential Tribute
-7349 Dark Bribe
-7349 Dark Bribe
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+4857 Soul Release
+5400 Bottomless Trap Hole
+4966 Premature Burial
 4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+5399 Royal Oppression
+5114 Torrential Tribute
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
 [extra]  # 15 cards
-7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
 7738 Thought Ruler Archfiend
-8038 Arcanite Magician
-8038 Arcanite Magician
-8038 Arcanite Magician
-7900 Psychic Lifetrancer
-8479 Explosive Magician
-8479 Explosive Magician
-8479 Explosive Magician
-8085 Tempest Magician
-8085 Tempest Magician
-8085 Tempest Magician
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

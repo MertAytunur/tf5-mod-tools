@@ -1,58 +1,64 @@
 # RCP334 - Nadine 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 2 at EWCQ03 by Icarus89 (https://formatlibrary.com/decks/31235, Format Library)
 
 [main]  # 40 cards
-8236 Fabled Soulkius
-7574 Honest
-7574 Honest
-6879 Snipe Hunter
-8394 Fabled Ashenveil
-8233 Fabled Urustos
-8094 Fabled Gallabas
-8094 Fabled Gallabas
-8093 Fabled Grimro
-8093 Fabled Grimro
-8095 Fabled Kushano
-8557 The Fabled Ganashia
-8557 The Fabled Ganashia
-8393 Fabled Dyf
-8234 Fabled Krus
-8234 Fabled Krus
-8556 The Fabled Cerburrel
-8556 The Fabled Cerburrel
-7894 Fabled Raven
-7894 Fabled Raven
-4597 Morphing Jar
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-8235 Fabled Topi
-6512 Dark World Lightning
-6512 Dark World Lightning
-7002 Dark World Dealings
-7002 Dark World Dealings
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-4821 Card Destruction
-6511 Pot of Avarice
-5688 Magical Stone Excavation
-5217 Lightning Vortex
-4898 Snatch Steal
-5544 Raigeki Break
-5544 Raigeki Break
-5993 Beckoning Light
-7465 Hate Buster
-7465 Hate Buster
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+7687 Junk Synchron
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+4803 Brain Control
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+5505 Enemy Controller
+5505 Enemy Controller
+4844 Pot of Greed
+5675 My Body as a Shield
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+8086 Treacherous Trap Hole
 
-[extra]  # 10 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8415 Fabled Ragin
-8415 Fabled Ragin
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+[extra]  # 15 cards
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7552 Ally of Justice Catastor
+7696 Junk Warrior
+7987 Armory Arm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

@@ -1,64 +1,64 @@
 # RCP268 - Cali 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Machina Gadget, place 2 at SDS02 by PapiChurro (https://formatlibrary.com/decks/58597, Format Library)
+# Edison list: Machina Gadget, place 9 at EWCQ12 by GreedyGoblin (https://formatlibrary.com/decks/73090, Format Library)
 
 [main]  # 40 cards
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
 8692 Machina Fortress
 8692 Machina Fortress
 8692 Machina Fortress
 6308 Machina Force
-8693 Machina Gearframe
-8693 Machina Gearframe
-8693 Machina Gearframe
 6151 Green Gadget
 6151 Green Gadget
-6151 Green Gadget
-6155 Red Gadget
 6155 Red Gadget
 6155 Red Gadget
 6156 Yellow Gadget
 6156 Yellow Gadget
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+8011 Blackwing - Gale the Whirlwind
 6390 Cyber Dragon
-8344 Solidarity
-8344 Solidarity
-8344 Solidarity
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
 5129 Limiter Removal
-4803 Brain Control
+6511 Pot of Avarice
 5905 Smashing Ground
 5905 Smashing Ground
 5905 Smashing Ground
-4909 Mystical Space Typhoon
 4891 Heavy Storm
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5446 Trap Dustshoot
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7400 Dimensional Prison
-7400 Dimensional Prison
-4860 Change of Heart
-5114 Torrential Tribute
-4887 Mirror Force
+4909 Mystical Space Typhoon
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 4861 Solemn Judgment
-4864 Horn of Heaven
-4864 Horn of Heaven
+8609 Starlight Road
+5446 Trap Dustshoot
+4988 Dust Tornado
+4844 Pot of Greed
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4887 Mirror Force
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
-8334 XX-Saber Gottoms
-7549 Mist Wurm
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-7371 Dark End Dragon
-7734 Stardust Dragon
+8038 Arcanite Magician
+8036 Blackwing Armor Master
 7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7737 Magical Android
-7552 Ally of Justice Catastor
-7987 Armory Arm
+8137 Power Tool Dragon
+7551 X-Saber Urbellum
+7864 Avenging Knight Parshath
+7698 Colossal Fighter
+7371 Dark End Dragon
+7372 Light End Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

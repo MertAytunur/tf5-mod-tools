@@ -1,63 +1,64 @@
 # RCP004 - Yusei Fudo 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Quickdraw Plant, place 1 at YRS02 by brandis72 (https://formatlibrary.com/decks/2128, Format Library)
 
 [main]  # 40 cards
-8439 Quickdraw Synchron
-8439 Quickdraw Synchron
-8439 Quickdraw Synchron
-8005 Debris Dragon
-8005 Debris Dragon
-7687 Junk Synchron
-7687 Junk Synchron
-7687 Junk Synchron
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
 6654 Dandylion
 6654 Dandylion
-7990 Shield Wing
-7990 Shield Wing
-8862 Synchron Explorer
-8862 Synchron Explorer
-8862 Synchron Explorer
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-8933 Effect Veiler
-8933 Effect Veiler
-7986 Tuningware
-7986 Tuningware
-8440 Level Eater
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+4597 Morphing Jar
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7893 Tytannial, Princess of Camellias
+5432 Book of Moon
+5432 Book of Moon
 4891 Heavy Storm
-5236 Foolish Burial
 4909 Mystical Space Typhoon
-9122 Tuning
-9122 Tuning
-9122 Tuning
 6511 Pot of Avarice
-8197 One for One
-7694 Scrap-Iron Scarecrow
-7694 Scrap-Iron Scarecrow
-5114 Torrential Tribute
-8609 Starlight Road
-8609 Starlight Road
+6511 Pot of Avarice
+6511 Pot of Avarice
 5400 Bottomless Trap Hole
-4842 Monster Reborn
+5400 Bottomless Trap Hole
 4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
+7400 Dimensional Prison
+4988 Dust Tornado
+4812 Graceful Charity
+8675 Fiendish Chain
+8675 Fiendish Chain
+8675 Fiendish Chain
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-9117 Shooting Star Dragon
-8860 Junk Destroyer
-8860 Junk Destroyer
-8860 Junk Destroyer
-7734 Stardust Dragon
-7734 Stardust Dragon
-7679 Road Warrior
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+8652 Drill Warrior
+8652 Drill Warrior
+7736 Goyo Guardian
+7899 Iron Chain Dragon
 8581 Junk Archer
 7733 Nitro Warrior
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
 7897 Turbo Warrior
-8652 Drill Warrior
-7696 Junk Warrior
-7696 Junk Warrior
-7987 Armory Arm
-9118 Formula Synchron
 
 [side]  # 0 cards

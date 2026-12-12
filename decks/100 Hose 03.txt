@@ -37,7 +37,7 @@
 5544 Raigeki Break
 5544 Raigeki Break
 7400 Dimensional Prison
-4898 Snatch Steal
+4901 Delinquent Duo
 5124 Magic Cylinder
 4887 Mirror Force
 5446 Trap Dustshoot

@@ -1,63 +1,65 @@
 # RCP003 - Yusei Fudo 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Quickdraw Plant, place 2 at SDS01 by Freja (https://formatlibrary.com/decks/34052, Format Library)
 
-[main]  # 40 cards
-8439 Quickdraw Synchron
-8004 Turret Warrior
-8937 Stronghold Guardian
-8735 Junk Blader
+[main]  # 41 cards
 8005 Debris Dragon
-8006 Hyper Synchron
-8438 Max Warrior
-7841 Road Synchron
-8746 Quick-Span Knight
-7687 Junk Synchron
-7687 Junk Synchron
-8934 Dash Warrior
-8615 Drill Synchron
-8781 Card Breaker
-7688 Speed Warrior
-7700 Nitro Synchron
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-7985 Fortress Warrior
-8436 Majestic Dragon
-8437 Stardust Xiaolong
-7870 Turbo Synchron
-7686 Sonic Chick
-7699 Turbo Booster
-4913 Cyber Jar
-5328 Reinforcement of the Army
-9122 Tuning
-9122 Tuning
-7739 Fighting Spirit
-8197 One for One
-7754 Graceful Revival
-7754 Graceful Revival
-8582 Scrubbed Raid
-7694 Scrap-Iron Scarecrow
-7694 Scrap-Iron Scarecrow
-8838 Power Frame
-8838 Power Frame
-8215 Miracle Locus
+8005 Debris Dragon
+8005 Debris Dragon
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+6654 Dandylion
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7893 Tytannial, Princess of Camellias
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+6603 Treeborn Frog
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
+6939 Card Trooper
+4054 Sangan
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5236 Foolish Burial
+4891 Heavy Storm
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5114 Torrential Tribute
+4861 Solemn Judgment
+5446 Trap Dustshoot
+5544 Raigeki Break
+4887 Mirror Force
+7400 Dimensional Prison
+4900 Confiscation
 4989 Call of the Haunted
-7989 Limiter Overload
 
 [extra]  # 15 cards
-8475 Majestic Star Dragon
-8860 Junk Destroyer
-7734 Stardust Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
-7679 Road Warrior
-8581 Junk Archer
-9194 Seven Swords Warrior
-7733 Nitro Warrior
-8736 Lightning Warrior
-7897 Turbo Warrior
 8652 Drill Warrior
-7696 Junk Warrior
-7696 Junk Warrior
-7987 Armory Arm
+8652 Drill Warrior
+7897 Turbo Warrior
+8581 Junk Archer
+7733 Nitro Warrior
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+8195 Trident Dragion
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

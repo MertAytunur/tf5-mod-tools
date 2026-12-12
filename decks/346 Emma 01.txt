@@ -1,56 +1,64 @@
 # RCP346 - Emma 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 3 at BEAK08 by Salamandar (https://formatlibrary.com/decks/46665, Format Library)
 
 [main]  # 40 cards
-9042 Malefic Truth Dragon
-7421 Dark Armed Dragon
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+6308 Machina Force
+6939 Card Trooper
 6390 Cyber Dragon
-6390 Cyber Dragon
-4930 Mystic Tomato
-4930 Mystic Tomato
-6831 Cyberdark Edge
-6831 Cyberdark Edge
-6832 Cyberdark Keel
-6832 Cyberdark Keel
-6830 Cyberdark Horn
-6830 Cyberdark Horn
-7423 Armageddon Knight
-7423 Armageddon Knight
-6879 Snipe Hunter
-7351 Phantom of Chaos
-7193 Hunter Dragon
-7193 Hunter Dragon
-4054 Sangan
-8001 Black Salvo
-8001 Black Salvo
-4597 Morphing Jar
-6941 Burial from a Different Dimension
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+6558 Gorz the Emissary of Darkness
+7849 Plaguespreader Zombie
+4758 Jinzo
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 4891 Heavy Storm
-6783 Overload Fusion
-4842 Monster Reborn
-7217 Cyberdark Impact!
-7453 Dark Eruption
-7453 Dark Eruption
-7389 Hand Destruction
-7389 Hand Destruction
-4821 Card Destruction
-4910 Giant Trunade
-5129 Limiter Removal
-5114 Torrential Tribute
-6284 Deck Devastation Virus
-6284 Deck Devastation Virus
-7153 Eradicator Epidemic Virus
-7153 Eradicator Epidemic Virus
+4909 Mystical Space Typhoon
+4803 Brain Control
+7868 Charge of the Light Brigade
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4901 Delinquent Duo
+5914 Compulsory Evacuation Device
 4989 Call of the Haunted
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 8 cards
-6734 Chimeratech Overdragon
-6734 Chimeratech Overdragon
-6833 Cyberdark Dragon
-6833 Cyberdark Dragon
-9120 Karakuri Shogun mdl 00 "Burei"
-9120 Karakuri Shogun mdl 00 "Burei"
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7550 Flamvell Uruquizas
+8085 Tempest Magician
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

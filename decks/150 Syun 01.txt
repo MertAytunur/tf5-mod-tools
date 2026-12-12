@@ -1,63 +1,64 @@
 # RCP150 - Syun 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Beat, place 3 at PKOG01 by prostorm (https://formatlibrary.com/decks/925, Format Library)
 
 [main]  # 40 cards
-6540 Armed Dragon LV10
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-4007 Blue-Eyes White Dragon
-6107 Armed Dragon LV7
-6106 Armed Dragon LV5
-6106 Armed Dragon LV5
-8176 Koa'ki Meiru Drago
-8176 Koa'ki Meiru Drago
-8420 Golem Dragon
-8420 Golem Dragon
-8189 Lava Dragon
-6105 Armed Dragon LV3
-6105 Armed Dragon LV3
-7094 Exploder Dragon
-7094 Exploder Dragon
-6118 Masked Dragon
-6118 Masked Dragon
-7850 The White Stone of Legend
-7850 The White Stone of Legend
-4891 Heavy Storm
-5162 Creature Swap
-5162 Creature Swap
+6390 Cyber Dragon
+6390 Cyber Dragon
+7105 Elemental Hero Captain Gold
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7574 Honest
+7574 Honest
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-5355 Shrink
-4860 Change of Heart
-5345 Stamping Destruction
-5345 Stamping Destruction
-4803 Brain Control
-6511 Pot of Avarice
-4910 Giant Trunade
-4354 Swords of Revealing Light
-6133 Level Up!
-6133 Level Up!
-6907 Level Down!?
-5675 My Body as a Shield
-5675 My Body as a Shield
-5560 Interdimensional Matter Transporter
-5114 Torrential Tribute
+5328 Reinforcement of the Army
+6399 Skyscraper
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7349 Dark Bribe
+7400 Dimensional Prison
+7400 Dimensional Prison
+5433 Mirage of Nightmare
+7637 Hero Blast
+7637 Hero Blast
+7637 Hero Blast
 4887 Mirror Force
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+8609 Starlight Road
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8417 Ally of Justice Decisive Armor
-8195 Trident Dragion
-8732 Trishula, Dragon of the Ice barrier
-7836 Ally of Justice Light Gazer
-7698 Colossal Fighter
-8974 Scrap Dragon
-8974 Scrap Dragon
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7899 Iron Chain Dragon
-7899 Iron Chain Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7552 Ally of Justice Catastor
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+6614 D.3.S. Frog
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+5502 Five-Headed Dragon
+7179 Ojama Knight
+7301 Superalloy Beast Raptinus
+7734 Stardust Dragon
 
 [side]  # 0 cards

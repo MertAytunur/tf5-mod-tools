@@ -1,6 +1,6 @@
 # RCP095 - Georg 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Cat Control, place 1 at EWCQLEX25 by VIB3S (https://formatlibrary.com/decks/68315, Format Library)
+# Edison list: Cat Control, place 3 at SJCED10 by Billy Brake (https://formatlibrary.com/decks/2983, Format Library)
 
 [main]  # 41 cards
 7516 Caius the Shadow Monarch
@@ -8,48 +8,46 @@
 6390 Cyber Dragon
 6390 Cyber Dragon
 7421 Dark Armed Dragon
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
 6558 Gorz the Emissary of Darkness
 8639 Gravekeeper's Descendant
-5509 Gravekeeper's Spy
 5509 Gravekeeper's Spy
 5509 Gravekeeper's Spy
 6262 Rescue Cat
 7595 Ryko, Lightsworn Hunter
 7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
 4054 Sangan
 6400 Summoner Monk
-7849 Plaguespreader Zombie
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
-6161 Gold Sarcophagus
+7570 Allure of Darkness
 5432 Book of Moon
 5432 Book of Moon
 4803 Brain Control
 4891 Heavy Storm
 4817 Mind Control
-5127 Cold Wave
 5675 My Body as a Shield
 4909 Mystical Space Typhoon
 6511 Pot of Avarice
 6511 Pot of Avarice
+5905 Smashing Ground
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5914 Compulsory Evacuation Device
 7400 Dimensional Prison
-4667 Crush Card Virus
-4887 Mirror Force
+7400 Dimensional Prison
+4343 Raigeki
+4988 Dust Tornado
 4861 Solemn Judgment
-5114 Torrential Tribute
+8609 Starlight Road
 5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7987 Armory Arm
 7552 Ally of Justice Catastor
-8090 Ancient Fairy Dragon
 8038 Arcanite Magician
 8038 Arcanite Magician
 7898 Black Rose Dragon
@@ -58,8 +56,10 @@
 7736 Goyo Guardian
 7737 Magical Android
 7549 Mist Wurm
+7735 Red Dragon Archfiend
 7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 7551 X-Saber Urbellum
-7371 Dark End Dragon
 
 [side]  # 0 cards

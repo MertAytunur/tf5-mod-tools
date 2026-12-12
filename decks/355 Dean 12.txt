@@ -1,60 +1,67 @@
 # RCP355 - Dean 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 1 at 10FDT by joshuajohnson (https://formatlibrary.com/decks/39884, Format Library)
 
-[main]  # 40 cards
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-7965 Ally of Justice Cosmic Gateway
-7965 Ally of Justice Cosmic Gateway
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7826 Ally of Justice Thousand Arms
-7826 Ally of Justice Thousand Arms
-7826 Ally of Justice Thousand Arms
-7964 Ally of Justice Thunder Armor
-7961 Ally of Justice Nullfier
-7961 Ally of Justice Nullfier
-8407 Ally of Justice Omni-Weapon
-8407 Ally of Justice Omni-Weapon
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-4891 Heavy Storm
-5433 Mirage of Nightmare
-4803 Brain Control
-5212 United We Stand
-5212 United We Stand
-7389 Hand Destruction
-7389 Hand Destruction
-4910 Giant Trunade
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
-5114 Torrential Tribute
+[main]  # 43 cards
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7722 Gladiator Beast Equeste
+8083 Gladiator Beast Retiari
+8083 Gladiator Beast Retiari
+7285 Gladiator Beast Bestiari
+7284 Gladiator Beast Murmillo
+7289 Gladiator Beast Secutor
+8025 Gladiator Beast Samnite
+6262 Rescue Cat
+7482 Test Tiger
+7482 Test Tiger
+7482 Test Tiger
+8160 Hedge Guard
+7460 Gladiator Proving Ground
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5355 Shrink
+4901 Delinquent Duo
+5127 Cold Wave
+4909 Mystical Space Typhoon
+4988 Dust Tornado
+8223 Trap Stun
+8223 Trap Stun
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4861 Solemn Judgment
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5446 Trap Dustshoot
+4886 Waboku
+4886 Waboku
+4886 Waboku
 4887 Mirror Force
-3784 Attribute Chameleon
-3784 Attribute Chameleon
-5919 DNA Transplant
-5919 DNA Transplant
-5919 DNA Transplant
+4989 Call of the Haunted
 
-[extra]  # 12 cards
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7734 Stardust Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
 
 [side]  # 0 cards

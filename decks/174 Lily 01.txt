@@ -1,48 +1,64 @@
 # RCP174 - Lily 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 2 at PBR48 by Icarus89 (https://formatlibrary.com/decks/67568, Format Library)
 
 [main]  # 40 cards
-7392 Exodius the Ultimate Forbidden Lord
-7392 Exodius the Ultimate Forbidden Lord
-4028 Summoned Skull
-4028 Summoned Skull
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5004 Vorse Raider
-5004 Vorse Raider
-4027 Exodia the Forbidden One
-4597 Morphing Jar
-4024 Left Leg of the Forbidden One
-4026 Left Arm of the Forbidden One
-4023 Right Leg of the Forbidden One
-4025 Right Arm of the Forbidden One
-8497 Faustian Bargain
-8497 Faustian Bargain
-7151 Recurring Nightmare
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7943 Flip Flop Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7602 Unifrog
+6603 Treeborn Frog
+6603 Treeborn Frog
+4926 Mother Grizzly
+4926 Mother Grizzly
+6558 Gorz the Emissary of Darkness
+5908 Salvage
+5908 Salvage
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4803 Brain Control
+4900 Confiscation
 4891 Heavy Storm
-5236 Foolish Burial
-5631 Diffusion Wave-Motion
-4909 Mystical Space Typhoon
-7488 Veil of Darkness
-7488 Veil of Darkness
-5729 Twin Swords of Flashing Light - Tryce
-7453 Dark Eruption
-4821 Card Destruction
-4910 Giant Trunade
-5660 Tribe-Infecting Virus
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-6129 Dark Factory of Mass Production
-5738 Ojama Trio
-5114 Torrential Tribute
-4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7737 Magical Android
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8129 Elemental Hero Absolute Zero
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

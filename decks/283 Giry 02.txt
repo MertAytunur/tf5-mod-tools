@@ -1,58 +1,64 @@
 # RCP283 - Giry 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 3 at GOPPO03 by TheDuckMurderer (https://formatlibrary.com/decks/68112, Format Library)
 
 [main]  # 40 cards
-5664 Koitsu
-5664 Koitsu
-7571 Athena
-7571 Athena
-7571 Athena
-5642 Aitsu
-5642 Aitsu
-7574 Honest
-7574 Honest
-6423 Doitsu
-6423 Doitsu
-6423 Doitsu
-7572 Hecatrice
-7572 Hecatrice
-7572 Hecatrice
-6411 Soitsu
-6411 Soitsu
-6411 Soitsu
-7837 Chaos-End Master
-7837 Chaos-End Master
-7837 Chaos-End Master
-6000 Marshmallon
-7573 Valhalla, Hall of the Fallen
-7573 Valhalla, Hall of the Fallen
-5604 Combination Attack
-4909 Mystical Space Typhoon
-5328 Reinforcement of the Army
-4905 Rush Recklessly
-4844 Pot of Greed
+7873 Copy Plant
+6654 Dandylion
+6654 Dandylion
+7427 Gigaplant
+7427 Gigaplant
+6558 Gorz the Emissary of Darkness
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7667 Nettles
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+5236 Foolish Burial
 4910 Giant Trunade
-4354 Swords of Revealing Light
-9008 Solemn Warning
-9008 Solemn Warning
-4861 Solemn Judgment
-6521 Roll Out!
-6521 Roll Out!
-6582 Damage Condenser
-6582 Damage Condenser
-6582 Damage Condenser
-5623 Formation Union
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7903 Mark of the Rose
+7903 Mark of the Rose
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8435 Supervise
+8435 Supervise
+8435 Supervise
+4895 Upstart Goblin
+4895 Upstart Goblin
+5433 Mirage of Nightmare
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 10 cards
-7549 Mist Wurm
-7549 Mist Wurm
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
-7372 Light End Dragon
-7372 Light End Dragon
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7987 Armory Arm
+8478 Black Brutdrago
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

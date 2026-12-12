@@ -5,6 +5,28 @@ The original ISO is never modified.
 
 ## 2026-12-12
 
+### Every NPC deck an Edison list (replaces the theme-only pass and the staples idea)
+- Owner: "i still see some decks really bad the number of decks do not correspond please make them all edison power
+  level we will munally add jank decks later on". The staples pass (`tools/staples.py`) was only dry-run, never applied.
+- Downloaded more lists (`fetch_formatlibrary.py`, PER 5 -> 12): 432 Edison lists, OTK still excluded.
+- New `tools/assign_all.py`: all 404 NPC decks (all but 000-001) get an Edison list: own theme (105), character theme
+  (92), owner overrides (32: Jack Atlas Dragon Beat, Leo Machina Gadget, Luna Fairy / Lightsworn Fairy, Akiza 01/02/11/12
+  plant decks - owner: "yeah your suggestions are good"), else one archetype per character chosen for variety (175).
+  56 archetypes, 334 different lists; higher deck levels get the better-placed lists. Per deck:
+  `changes/2026-12-12_edison_all.md`. Owner's hand edits of 002/018 are replaced ("no skip").
+- Signature cards per main character were proposed, then dropped (owner: "i changed my mind nvm" - "signature cards").
+- Forbidden pass run again on all 404 decks (one card each; `changes/2026-12-12_forbidden_pass.md`; the first run's
+  list kept as `..._v1_superseded.md`). Deck editor: 0 decks flagged.
+- Both ISOs rebuilt: deck archive 111,312 of 120,896 bytes. Not played yet.
+
+### Deck editor: one forbidden card is legal; Edison list
+- Owner: "can you edit the editor so 1 forbidden card is not a illegal deck i will make some illegal deck manually later
+  but for now each npc will have a forbidden card".
+- `deck_editor.py` / `.html`: a deck may hold one copy of one forbidden card; two or more are flagged ("N forbidden
+  cards (only 1 allowed)"), limited / semi-limited counts as before. The editor now reads its limits from
+  `custom_banlist.txt` (the Edison list installed in the game) instead of the game's built-in list. Checked through
+  the server code: 48 decks flagged before the Edison-for-all pass (mostly the game's own level-04 decks).
+
 ### One Edison-forbidden card in every NPC deck
 - Owner: "we also need to add one forbidden card to each deck lets change up those to create unique decks", then
   "some of them are combo cards such as last turn lets confirm tose before adding them" and "mscientiest cyber stein

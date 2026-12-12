@@ -1,64 +1,64 @@
 # RCP397 - Duelua 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Blackwing, place 1 at EWCQCGN26 by Niclas Leichnitz (https://formatlibrary.com/decks/83102, Format Library)
+# Edison list: Blackwing, place 1 at BEAK11 by Yondaime (https://formatlibrary.com/decks/75580, Format Library)
 
 [main]  # 40 cards
-8013 Blackwing - Sirocco the Dawn
-8013 Blackwing - Sirocco the Dawn
-8013 Blackwing - Sirocco the Dawn
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8012 Blackwing - Bora the Spear
-8012 Blackwing - Bora the Spear
-8012 Blackwing - Bora the Spear
-8164 Blackwing - Kalut the Moon Shadow
-8164 Blackwing - Kalut the Moon Shadow
-8164 Blackwing - Kalut the Moon Shadow
 8162 Blackwing - Blizzard the Far North
 8162 Blackwing - Blizzard the Far North
 8162 Blackwing - Blizzard the Far North
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
 8011 Blackwing - Gale the Whirlwind
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
 8296 Blackwing - Vayu the Emblem of Honor
 7421 Dark Armed Dragon
-6558 Gorz the Emissary of Darkness
-8203 Black Whirlwind
-8203 Black Whirlwind
 7570 Allure of Darkness
+8203 Black Whirlwind
+8203 Black Whirlwind
+5432 Book of Moon
 4803 Brain Control
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-5432 Book of Moon
-6709 Icarus Attack
-6709 Icarus Attack
-6709 Icarus Attack
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4901 Delinquent Duo
-5114 Torrential Tribute
-4887 Mirror Force
-5446 Trap Dustshoot
+5005 Ring of Destruction
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5399 Royal Oppression
 4861 Solemn Judgment
-4863 Seven Tools of the Bandit
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
 8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
 7371 Dark End Dragon
-7734 Stardust Dragon
-8036 Blackwing Armor Master
-8036 Blackwing Armor Master
-7898 Black Rose Dragon
 7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
-8193 Blackwing Armed Wing
-8193 Blackwing Armed Wing
 7737 Magical Android
-7552 Ally of Justice Catastor
-7403 Chimeratech Fortress Dragon
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

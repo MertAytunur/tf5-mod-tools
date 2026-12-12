@@ -1,48 +1,64 @@
 # RCP293 - Taku 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Zombie, place 3 at RBET07 by ChaiTea (https://formatlibrary.com/decks/29185, Format Library)
 
 [main]  # 40 cards
-6890 Lightning Punisher
-8711 Genex Ally Crusher
-8711 Genex Ally Crusher
-8711 Genex Ally Crusher
-4930 Mystic Tomato
-4930 Mystic Tomato
-4930 Mystic Tomato
-7423 Armageddon Knight
-7423 Armageddon Knight
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-7687 Junk Synchron
-7687 Junk Synchron
-7178 Necro Gardna
+7421 Dark Armed Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
 7849 Plaguespreader Zombie
-5650 Apprentice Magician
-5650 Apprentice Magician
-5505 Enemy Controller
-5505 Enemy Controller
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-4812 Graceful Charity
-6905 Miraculous Rebirth
-6905 Miraculous Rebirth
+7561 Dark Grepher
+6784 Elemental Hero Stratos
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
+7376 Evil Hero Infernal Prodigy
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8263 Snowman Eater
+8263 Snowman Eater
+5526 Spirit Reaper
+6161 Gold Sarcophagus
+5328 Reinforcement of the Army
 7570 Allure of Darkness
-5675 My Body as a Shield
-5675 My Body as a Shield
-7520 By Order of the Emperor
-7520 By Order of the Emperor
-7520 By Order of the Emperor
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5210 Jar of Greed
-5210 Jar of Greed
+6782 Future Fusion
+4817 Mind Control
+4803 Brain Control
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
+6078 Return from the Different Dimension
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
 5005 Ring of Destruction
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-4989 Call of the Haunted
+7400 Dimensional Prison
+4988 Dust Tornado
+6147 Mind Crush
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7301 Superalloy Beast Raptinus
+7550 Flamvell Uruquizas
+7987 Armory Arm
+7698 Colossal Fighter
+7552 Ally of Justice Catastor
+7737 Magical Android
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7371 Dark End Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

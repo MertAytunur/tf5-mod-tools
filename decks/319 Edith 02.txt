@@ -1,48 +1,64 @@
 # RCP319 - Edith 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 2 at BEAK05 by Ghostrider15 (https://formatlibrary.com/decks/36059, Format Library)
 
 [main]  # 40 cards
-6244 Behemoth the King of All Animals
-6244 Behemoth the King of All Animals
-6262 Rescue Cat
-7071 Crystal Beast Amethyst Cat
-8964 Lock Cat
-8964 Lock Cat
-5667 Dark Cat with White Tail
-5667 Dark Cat with White Tail
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-8322 Magicat
-6243 Catnipped Kitty
-8596 Rinyan, Lightsworn Rogue
-8812 Key Mouse
-8812 Key Mouse
-8812 Key Mouse
-7728 Kinka-byo
-5595 Neko Mane King
-5665 Cat's Ear Tribe
-5665 Cat's Ear Tribe
-8555 The Fabled Catsith
-8555 The Fabled Catsith
-4932 Gaia Power
-4932 Gaia Power
-4818 Scapegoat
-8494 Spiritual Forest
-8494 Spiritual Forest
-5537 Terraforming
-5537 Terraforming
-6274 The Big March of Animals
-6274 The Big March of Animals
-5217 Lightning Vortex
-4860 Change of Heart
-6281 Beast Soul Swap
-6281 Beast Soul Swap
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
-8380 Berserking
-8380 Berserking
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7535 Flamvell Guard
+8176 Koa'ki Meiru Drago
+7401 Vortex Trooper
+7401 Vortex Trooper
+8089 Tragoedia
+4895 Upstart Goblin
+4895 Upstart Goblin
+5860 Chaos Emperor Dragon - Envoy of the End
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6901 Instant Fusion
+6901 Instant Fusion
+6782 Future Fusion
+4821 Card Destruction
+4891 Heavy Storm
+6511 Pot of Avarice
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+8195 Trident Dragion
+4300 Dragoness the Wicked Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+6657 Elemental Hero Mariner
+7179 Ojama Knight
+5502 Five-Headed Dragon
 
 [side]  # 0 cards

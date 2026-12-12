@@ -1,61 +1,64 @@
 # RCP373 - Wade 14
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero, place 1 at BCS16 by Ruben (https://formatlibrary.com/decks/41077, Format Library)
 
 [main]  # 40 cards
-7964 Ally of Justice Thunder Armor
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7963 Ally of Justice Enemy Catcher
-7963 Ally of Justice Enemy Catcher
-7960 Ally Mind
-7960 Ally Mind
-7960 Ally Mind
-8407 Ally of Justice Omni-Weapon
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-8112 Ally of Justice Unlimiter
-8112 Ally of Justice Unlimiter
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
-7454 Fires of Doomsday
+7423 Armageddon Knight
+7423 Armageddon Knight
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
+7359 Mezuki
+7849 Plaguespreader Zombie
+4054 Sangan
+8186 Spined Gillman
+7570 Allure of Darkness
 4803 Brain Control
-5432 Book of Moon
-5005 Ring of Destruction
-4910 Giant Trunade
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
+6672 E - Emergency Call
+5236 Foolish Burial
+6782 Future Fusion
+4891 Heavy Storm
+4817 Mind Control
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+5328 Reinforcement of the Army
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5433 Mirage of Nightmare
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
 5114 Torrential Tribute
-4887 Mirror Force
-5919 DNA Transplant
-5919 DNA Transplant
-5919 DNA Transplant
+5446 Trap Dustshoot
 
-[extra]  # 13 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
 7736 Goyo Guardian
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

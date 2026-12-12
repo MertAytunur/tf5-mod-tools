@@ -1,48 +1,65 @@
 # RCP218 - Wisteria 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie TeleDAD, place 8 at DDEV05 by dartx (https://formatlibrary.com/decks/30036, Format Library)
 
-[main]  # 40 cards
-7112 Sky Scourge Enrise
-7112 Sky Scourge Enrise
-6613 Demise, King of Armageddon
-6613 Demise, King of Armageddon
+[main]  # 41 cards
+7423 Armageddon Knight
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+7561 Dark Grepher
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6393 Elemental Hero Bubbleman
+6784 Elemental Hero Stratos
+5561 Goblin Zombie
+5561 Goblin Zombie
 6558 Gorz the Emissary of Darkness
-5833 Chaos Sorcerer
-5491 Gil Garth
-5491 Gil Garth
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-4786 Dunames Dark Witch
-4786 Dunames Dark Witch
-7574 Honest
-7574 Honest
-6879 Snipe Hunter
-4916 Senju of the Thousand Hands
-4916 Senju of the Thousand Hands
-4929 Sonic Bird
-4929 Sonic Bird
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-4597 Morphing Jar
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7359 Mezuki
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+4054 Sangan
+5526 Spirit Reaper
+7215 Zombie Master
+7570 Allure of Darkness
+4803 Brain Control
 6941 Burial from a Different Dimension
+7747 Emergency Teleport
+5236 Foolish Burial
+6782 Future Fusion
 4891 Heavy Storm
-4663 Megamorph
-6996 Advanced Ritual Art
+4817 Mind Control
 4909 Mystical Space Typhoon
-5127 Cold Wave
-4821 Card Destruction
-5784 Contract with the Abyss
-5784 Contract with the Abyss
-4354 Swords of Revealing Light
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5217 Lightning Vortex
+5328 Reinforcement of the Army
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
+4861 Solemn Judgment
 5114 Torrential Tribute
-5400 Bottomless Trap Hole
-5433 Mirage of Nightmare
-7349 Dark Bribe
-7349 Dark Bribe
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7737 Magical Android
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

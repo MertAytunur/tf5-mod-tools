@@ -1,48 +1,64 @@
 # RCP197 - Rei 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell Zombie, place 1 at BCS02 by Fitz (https://formatlibrary.com/decks/20656, Format Library)
 
 [main]  # 40 cards
-6558 Gorz the Emissary of Darkness
-6390 Cyber Dragon
-6390 Cyber Dragon
-4930 Mystic Tomato
-4930 Mystic Tomato
-5766 Dark Scorpion - Meanae the Thorn
-5766 Dark Scorpion - Meanae the Thorn
-5766 Dark Scorpion - Meanae the Thorn
-6879 Snipe Hunter
-6479 Hydrogeddon
-6479 Hydrogeddon
-6479 Hydrogeddon
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5248 Kycoo the Ghost Destroyer
-4054 Sangan
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+7849 Plaguespreader Zombie
+7215 Zombie Master
 5526 Spirit Reaper
-4108 Mask of Darkness
-4108 Mask of Darkness
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+7421 Dark Armed Dragon
 4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
 4909 Mystical Space Typhoon
+4803 Brain Control
+4817 Mind Control
+8350 Rekindling
+8350 Rekindling
+5430 Book of Life
+5430 Book of Life
 5432 Book of Moon
-4905 Rush Recklessly
-4905 Rush Recklessly
-4910 Giant Trunade
+5432 Book of Moon
+5446 Trap Dustshoot
 5114 Torrential Tribute
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-4667 Crush Card Virus
-4667 Crush Card Virus
+4861 Solemn Judgment
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5113 Fairy Box
-5113 Fairy Box
-4989 Call of the Haunted
+4966 Premature Burial
+7400 Dimensional Prison
+4988 Dust Tornado
+6078 Return from the Different Dimension
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7371 Dark End Dragon
 
 [side]  # 0 cards

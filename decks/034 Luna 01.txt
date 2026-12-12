@@ -1,50 +1,64 @@
 # RCP034 - Luna 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 4 at PKOG01 by JainaEgo (https://formatlibrary.com/decks/885, Format Library)
 
 [main]  # 40 cards
-8294 Sunlight Unicorn
-5201 Dancing Fairy
-5201 Dancing Fairy
-5197 Fire Princess
-5197 Fire Princess
-5204 Cure Mermaid
-5204 Cure Mermaid
-8442 Regulus
-8794 Bird of Roses
-9103 Wattkiwi
-9103 Wattkiwi
-6769 Neo-Spacian Air Hummingbird
-6000 Marshmallon
-6429 Ebon Magician Curran
-5975 White Magician Pikeru
-8292 Kuribon
-7609 Golden Ladybug
-8293 Sunny Pixie
-8795 Spore
-8795 Spore
-4320 Horn of the Unicorn
-8338 Ancient Forest
-8338 Ancient Forest
-8339 Emergency Assistance
+8283 Archlord Kristya
+8283 Archlord Kristya
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4844 Pot of Greed
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-9008 Solemn Warning
-9008 Solemn Warning
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7400 Dimensional Prison
+4342 Dark Hole
+4988 Dust Tornado
+4887 Mirror Force
+6078 Return from the Different Dimension
 4861 Solemn Judgment
-5125 Solemn Wishes
-5125 Solemn Wishes
-8355 Pixie Ring
-5134 Gravity Bind
-5990 Wall of Revealing Light
-4986 Gift of The Mystical Elf
-8356 Fairy Wind
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 2 cards
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

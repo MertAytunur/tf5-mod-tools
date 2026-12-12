@@ -1,60 +1,64 @@
 # RCP282 - Giry 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 5 at PBR56 by dunko_sekka (https://formatlibrary.com/decks/81932, Format Library)
 
 [main]  # 40 cards
-5251 Soul of Purity and Light
-5504 X-Head Cannon
-5504 X-Head Cannon
-6471 V-Tiger Jet
-6471 V-Tiger Jet
-7574 Honest
-7574 Honest
-7843 Jade Knight
-7843 Jade Knight
-4924 Shining Angel
-4924 Shining Angel
-5555 Z-Metal Tank
-5555 Z-Metal Tank
-6475 W-Wing Catapult
-6475 W-Wing Catapult
-5552 Y-Dragon Head
-5552 Y-Dragon Head
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-8695 Scrap Recycler
-8695 Scrap Recycler
-5604 Combination Attack
-5604 Combination Attack
-4909 Mystical Space Typhoon
-4936 Luminous Spark
-4936 Luminous Spark
-5537 Terraforming
-5537 Terraforming
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7427 Gigaplant
+7427 Gigaplant
+6654 Dandylion
+6654 Dandylion
+7873 Copy Plant
+7873 Copy Plant
+7667 Nettles
+7893 Tytannial, Princess of Camellias
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+4895 Upstart Goblin
+4895 Upstart Goblin
+4342 Dark Hole
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+8435 Supervise
+8435 Supervise
+8435 Supervise
+7903 Mark of the Rose
+7903 Mark of the Rose
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5236 Foolish Burial
+4891 Heavy Storm
 4910 Giant Trunade
-4343 Raigeki
-6138 Fusion Weapon
-6138 Fusion Weapon
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
-6078 Return from the Different Dimension
-6521 Roll Out!
-6521 Roll Out!
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+5544 Raigeki Break
+5544 Raigeki Break
+4861 Solemn Judgment
 
-[extra]  # 12 cards
-5556 XYZ-Dragon Cannon
-5556 XYZ-Dragon Cannon
-6484 VWXYZ-Dragon Catapult Cannon
-6484 VWXYZ-Dragon Catapult Cannon
-5625 XZ-Tank Cannon
-5625 XZ-Tank Cannon
-5553 XY-Dragon Cannon
-5553 XY-Dragon Cannon
-6483 VW-Tiger Catapult
-6483 VW-Tiger Catapult
-5626 YZ-Tank Dragon
-5626 YZ-Tank Dragon
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+8478 Black Brutdrago
+8478 Black Brutdrago
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7549 Mist Wurm
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

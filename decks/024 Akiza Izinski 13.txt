@@ -1,28 +1,32 @@
 # RCP024 - Akiza Izinski 13
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: TeleDAD, place 2 at DOCEWCQ01 by asso (https://formatlibrary.com/decks/68091, Format Library)
+# Edison list: TeleDAD, place 3 at BEAK11 by TheDuckMurderer (https://formatlibrary.com/decks/75585, Format Library)
 
-[main]  # 40 cards
-6558 Gorz the Emissary of Darkness
-7421 Dark Armed Dragon
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6949 Destiny Hero - Malicious
-6949 Destiny Hero - Malicious
+[main]  # 41 cards
+5561 Goblin Zombie
+5561 Goblin Zombie
+5526 Spirit Reaper
 6784 Elemental Hero Stratos
-7716 Krebons
-7716 Krebons
-7716 Krebons
-7849 Plaguespreader Zombie
 7423 Armageddon Knight
 7561 Dark Grepher
-7178 Necro Gardna
+5328 Reinforcement of the Army
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7721 Destructotron
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
 7714 Mind Master
-7195 Elemental Hero Neos Alius
-6390 Cyber Dragon
-5833 Chaos Sorcerer
-6150 The Tricky
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7359 Mezuki
+7215 Zombie Master
+7570 Allure of Darkness
 4803 Brain Control
 4817 Mind Control
 4891 Heavy Storm
@@ -30,35 +34,32 @@
 7747 Emergency Teleport
 8050 Telekinetic Power Well
 8050 Telekinetic Power Well
-5328 Reinforcement of the Army
-6901 Instant Fusion
-6901 Instant Fusion
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
-8223 Trap Stun
-4861 Solemn Judgment
-4989 Call of the Haunted
-4887 Mirror Force
-5114 Torrential Tribute
+8050 Telekinetic Power Well
+6078 Return from the Different Dimension
 5446 Trap Dustshoot
-5660 Tribe-Infecting Virus
-7570 Allure of Darkness
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5114 Torrential Tribute
+4887 Mirror Force
+7400 Dimensional Prison
+4667 Crush Card Virus
+8223 Trap Stun
 
 [extra]  # 15 cards
+7987 Armory Arm
+7737 Magical Android
+7552 Ally of Justice Catastor
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
 7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
-7734 Stardust Dragon
-7371 Dark End Dragon
-7698 Colossal Fighter
+8333 Ancient Sacred Wyvern
+7900 Psychic Lifetrancer
 7898 Black Rose Dragon
-7552 Ally of Justice Catastor
 7738 Thought Ruler Archfiend
-7737 Magical Android
-8038 Arcanite Magician
-8038 Arcanite Magician
-4501 Musician King
-7403 Chimeratech Fortress Dragon
-4174 Darkfire Dragon
-7550 Flamvell Uruquizas
+7734 Stardust Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7549 Mist Wurm
 
 [side]  # 0 cards

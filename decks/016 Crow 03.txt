@@ -31,7 +31,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4898 Snatch Steal
+4812 Graceful Charity
 6709 Icarus Attack
 6709 Icarus Attack
 6709 Icarus Attack

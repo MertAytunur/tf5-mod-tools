@@ -1,57 +1,64 @@
 # RCP031 - Leo 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 9 at RBET01 by deleted_user_6fc189f62e3e (https://formatlibrary.com/decks/1219, Format Library)
 
 [main]  # 40 cards
-8957 Wattpheasant
-8957 Wattpheasant
-8801 Wattgiraffe
-8801 Wattgiraffe
-4051 Oscillo Hero #2
-9103 Wattkiwi
-9103 Wattkiwi
-9106 Wattsquirrel
-9106 Wattsquirrel
-8803 Wattwoodpecker
-8803 Wattwoodpecker
-8802 Wattfox
-8802 Wattfox
-8956 Wattlemur
-9105 Wattdragonfly
-9105 Wattdragonfly
-8955 Wattbetta
-9104 Watthopper
-9104 Watthopper
-9128 Wattjustment
-9127 Wattcastle
-8981 Wattcine
-8981 Wattcine
-8829 Wattcube
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+4803 Brain Control
+5162 Creature Swap
+5162 Creature Swap
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-4938 Messenger of Peace
-4938 Messenger of Peace
-4938 Messenger of Peace
-9151 Wattkeeper
-9151 Wattkeeper
-9002 Wattcannon
-9008 Solemn Warning
-9008 Solemn Warning
+5129 Limiter Removal
+5905 Smashing Ground
+5905 Smashing Ground
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+4678 Harpie's Feather Duster
+4887 Mirror Force
+5399 Royal Oppression
+5399 Royal Oppression
 4861 Solemn Judgment
-5990 Wall of Revealing Light
-4842 Monster Reborn
-4989 Call of the Haunted
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 9 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
 8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8975 Wattchimera
-8975 Wattchimera
-8975 Wattchimera
+8137 Power Tool Dragon
+7898 Black Rose Dragon
+7551 X-Saber Urbellum
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

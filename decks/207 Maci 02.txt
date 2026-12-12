@@ -1,54 +1,64 @@
 # RCP207 - Maci 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 2 at ELCQ23A by Sparky (https://formatlibrary.com/decks/32688, Format Library)
 
 [main]  # 40 cards
-7057 Armoroid
-7057 Armoroid
-6723 Puppet King
-6388 UFOroid
-6388 UFOroid
-6388 UFOroid
-6745 Rescueroid
-6745 Rescueroid
-5143 Skull Mariner
-5143 Skull Mariner
-5143 Skull Mariner
-6735 Expressroid
-6735 Expressroid
-6735 Expressroid
-4924 Shining Angel
-4924 Shining Angel
-4924 Shining Angel
-6736 Ambulanceroid
-6736 Ambulanceroid
-6736 Ambulanceroid
+6308 Machina Force
+6308 Machina Force
+6308 Machina Force
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6939 Card Trooper
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7592 Lyla, Lightsworn Sorceress
+6558 Gorz the Emissary of Darkness
+7849 Plaguespreader Zombie
+8263 Snowman Eater
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4803 Brain Control
+7868 Charge of the Light Brigade
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-6398 Power Bond
-6398 Power Bond
-6398 Power Bond
-4354 Swords of Revealing Light
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-6782 Future Fusion
-5129 Limiter Removal
-6747 Supercharge
-6747 Supercharge
 4887 Mirror Force
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
 5400 Bottomless Trap Hole
-5660 Tribe-Infecting Virus
-6219 Rare Metalmorph
-6219 Rare Metalmorph
+5005 Ring of Destruction
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 6 cards
-6395 UFOroid Fighter
-6395 UFOroid Fighter
-6395 UFOroid Fighter
-6744 Ambulance Rescueroid
-6744 Ambulance Rescueroid
-6744 Ambulance Rescueroid
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+7301 Superalloy Beast Raptinus
+7734 Stardust Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

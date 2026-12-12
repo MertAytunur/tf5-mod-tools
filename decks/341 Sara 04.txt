@@ -1,63 +1,64 @@
 # RCP341 - Sara 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at SESB19 by Startstr (https://formatlibrary.com/decks/80909, Format Library)
 
 [main]  # 40 cards
-8960 Naturia Bamboo Shoot
-8960 Naturia Bamboo Shoot
-8960 Naturia Bamboo Shoot
-8244 Naturia Cliff
-8244 Naturia Cliff
-8244 Naturia Cliff
-8242 Naturia Dragonfly
-8721 Naturia Mantis
-8721 Naturia Mantis
-8720 Naturia Stinkbug
-8720 Naturia Stinkbug
-8567 Naturia Butterfly
-8567 Naturia Butterfly
-8400 Naturia Fruitfly
-8400 Naturia Fruitfly
-8400 Naturia Fruitfly
-6258 The Earth - Hex-Sealed Fusion
-8100 Naturia Antjaw
-8103 Naturia Cosmobeet
-8103 Naturia Cosmobeet
-4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-4844 Pot of Greed
-4909 Mystical Space Typhoon
-6542 Inferno Reckless Summon
-6542 Inferno Reckless Summon
-4842 Monster Reborn
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+7195 Elemental Hero Neos Alius
+7258 Evil Hero Malicious Edge
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7687 Junk Synchron
+6558 Gorz the Emissary of Darkness
+8617 Battle Fader
+6672 E - Emergency Call
+5328 Reinforcement of the Army
 4803 Brain Control
-4812 Graceful Charity
-4910 Giant Trunade
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+5099 Soul Exchange
+5660 Tribe-Infecting Virus
+4891 Heavy Storm
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
 5114 Torrential Tribute
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+5446 Trap Dustshoot
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
 
 [extra]  # 15 cards
-8727 Naturia Exterio
-8119 Naturia Leodrake
-8732 Trishula, Dragon of the Ice barrier
-7698 Colossal Fighter
-7734 Stardust Dragon
-8578 Naturia Landoise
-8578 Naturia Landoise
-7898 Black Rose Dragon
-7736 Goyo Guardian
-8260 Naturia Barkion
-8260 Naturia Barkion
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7987 Armory Arm
 7548 Brionac, Dragon of the Ice Barrier
 7552 Ally of Justice Catastor
-7969 Naturia Beast
-7969 Naturia Beast
+7736 Goyo Guardian
+7737 Magical Android
+7696 Junk Warrior
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

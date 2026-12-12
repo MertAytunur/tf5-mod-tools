@@ -1,51 +1,64 @@
 # RCP027 - Leo 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 9 at EWCQ08 by KoleAyers (https://formatlibrary.com/decks/42885, Format Library)
 
 [main]  # 40 cards
-7881 Gadget Hauler
-6934 Boot-Up Soldier - Dread Dynamo
-8016 Morphtronic Slingen
-7876 Morphtronic Datatron
-7875 Morphtronic Magnen
-7875 Morphtronic Magnen
-7875 Morphtronic Magnen
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-8166 Morphtronic Remoten
-8169 Gadget Arms
-7878 Morphtronic Cameran
-7878 Morphtronic Cameran
-7878 Morphtronic Cameran
-7880 Morphtronic Clocken
-7882 Gadget Driver
-8793 Morphtronic Vacuumen
-8298 Morphtronic Magnen Bar
-7874 Morphtronic Celfon
-7874 Morphtronic Celfon
-4891 Heavy Storm
-4901 Delinquent Duo
-3639 Central Shield
-7907 Morphtronic Cord
-7906 Morphtronic Accelerator
-7908 Morphtronic Engine
-8206 Morphtronic Repair Unit
-8044 Morphtronic Rusty Engine
-4910 Giant Trunade
-3638 Power Converter
-7905 Factory of 100 Machines
-3640 Pain to Power
-8850 Morphtronics, Scramble!
-8224 Morphtronic Bind
-8224 Morphtronic Bind
-8224 Morphtronic Bind
-8067 Morphtronic Forcefield
-7926 Morphtransition
-8068 Morphtronic Mix-up
-4989 Call of the Haunted
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+7349 Dark Bribe
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+4842 Monster Reborn
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
 
-[extra]  # 3 cards
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

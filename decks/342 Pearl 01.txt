@@ -1,50 +1,64 @@
 # RCP342 - Pearl 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ojama, place None at None by shadowcrow30 (https://formatlibrary.com/decks/19887, Format Library)
 
 [main]  # 40 cards
-7574 Honest
-7574 Honest
-7050 Nova Summoner
-7050 Nova Summoner
-4924 Shining Angel
-4924 Shining Angel
-7109 Zeradias, Herald of Heaven
-7109 Zeradias, Herald of Heaven
-5249 Summoner of Illusions
-5249 Summoner of Illusions
-6000 Marshmallon
-4198 Key Mace
-4198 Key Mace
-7277 Cloudian - Smoke Ball
-7277 Cloudian - Smoke Ball
-4401 Dancing Elf
-4401 Dancing Elf
-6018 Mokey Mokey
-6018 Mokey Mokey
-6018 Mokey Mokey
-6211 Mokey Mokey Smackdown
-6211 Mokey Mokey Smackdown
-8276 Coat of Justice
-8276 Coat of Justice
-5432 Book of Moon
-4678 Harpie's Feather Duster
-5982 The Sanctuary in the Sky
-5982 The Sanctuary in the Sky
-6060 Triangle Power
-6511 Pot of Avarice
-6511 Pot of Avarice
-4354 Swords of Revealing Light
-8370 A Major Upset
-6072 Order to Smash
-6072 Order to Smash
-6912 Justi-Break
-6912 Justi-Break
-6066 Human-Wave Tactics
-6066 Human-Wave Tactics
+5812 Ojama Black
+5812 Ojama Black
+5761 Ojama Green
+5761 Ojama Green
+5811 Ojama Yellow
+5811 Ojama Yellow
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+8265 Ojama Blue
+8265 Ojama Blue
+8265 Ojama Blue
+8264 Ojama Red
+8264 Ojama Red
+8264 Ojama Red
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+8266 Ojama Country
+8266 Ojama Country
+8266 Ojama Country
+5839 Ojama Delta Hurricane!!
+6470 Ojamagic
+4837 Polymerization
+4837 Polymerization
+7445 Super Polymerization
+7445 Super Polymerization
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+7400 Dimensional Prison
+7400 Dimensional Prison
+4898 Snatch Steal
+8675 Fiendish Chain
+8675 Fiendish Chain
+8675 Fiendish Chain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4887 Mirror Force
+4989 Call of the Haunted
 
-[extra]  # 2 cards
-6205 Mokey Mokey King
-6205 Mokey Mokey King
+[extra]  # 15 cards
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+7696 Junk Warrior
+7696 Junk Warrior
+7696 Junk Warrior
+7552 Ally of Justice Catastor
+7737 Magical Android
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7549 Mist Wurm
+7549 Mist Wurm
 
 [side]  # 0 cards

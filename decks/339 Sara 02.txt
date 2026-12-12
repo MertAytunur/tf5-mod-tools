@@ -1,63 +1,64 @@
 # RCP339 - Sara 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at PBR26 by Yondaime (https://formatlibrary.com/decks/41697, Format Library)
 
 [main]  # 40 cards
-9109 Naturia Stag Beetle
-8401 Naturia Hydrangea
-8960 Naturia Bamboo Shoot
-8960 Naturia Bamboo Shoot
-8244 Naturia Cliff
-8244 Naturia Cliff
-8244 Naturia Cliff
-8569 Naturia Strawberry
-8101 Naturia Spiderfang
-8242 Naturia Dragonfly
-9108 Naturia Pumpkin
-8399 Naturia Horneedle
-8723 Naturia White Oak
-8721 Naturia Mantis
-8720 Naturia Stinkbug
-8567 Naturia Butterfly
-8400 Naturia Fruitfly
-8102 Naturia Rosewhip
-8245 Naturia Tulip
-8959 Naturia Beans
-7947 Naturia Vein
-5005 Ring of Destruction
-4932 Gaia Power
-4932 Gaia Power
-9130 Leodrake's Mane
-9130 Leodrake's Mane
-9130 Leodrake's Mane
-7914 The World Tree
-7914 The World Tree
-7671 Miracle Fertilizer
-7671 Miracle Fertilizer
-8055 Verdant Sanctuary
-8982 Naturia Forest
-8982 Naturia Forest
-9129 Barkion's Bark
-9129 Barkion's Bark
-8988 Miracle Synchro Fusion
-8983 Landoise's Luminous Moss
-9152 Exterio's Fang
-9152 Exterio's Fang
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6654 Dandylion
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7788 Dupe Frog
+7788 Dupe Frog
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+4803 Brain Control
+6672 E - Emergency Call
+6782 Future Fusion
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4342 Dark Hole
+8197 One for One
+5328 Reinforcement of the Army
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-8727 Naturia Exterio
-8727 Naturia Exterio
-8727 Naturia Exterio
-8119 Naturia Leodrake
-8119 Naturia Leodrake
-8119 Naturia Leodrake
-8578 Naturia Landoise
-8578 Naturia Landoise
-8578 Naturia Landoise
-8260 Naturia Barkion
-8260 Naturia Barkion
-8260 Naturia Barkion
-7969 Naturia Beast
-7969 Naturia Beast
-7969 Naturia Beast
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7696 Junk Warrior
+7737 Magical Android
+7734 Stardust Dragon
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

@@ -1,64 +1,64 @@
 # RCP248 - Ida 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Zombie, place 9 at EWCQ04 by AN21 (https://formatlibrary.com/decks/32211, Format Library)
+# Edison list: Zombie, place 5 at YRS43 by Spiritchaser (https://formatlibrary.com/decks/2690, Format Library)
 
 [main]  # 40 cards
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7421 Dark Armed Dragon
-4054 Sangan
-7849 Plaguespreader Zombie
-5526 Spirit Reaper
-7359 Mezuki
-7358 Shutendoji
-5561 Goblin Zombie
-5561 Goblin Zombie
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-4930 Mystic Tomato
 8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+7421 Dark Armed Dragon
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
+5526 Spirit Reaper
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
 8089 Tragoedia
-6558 Gorz the Emissary of Darkness
+7215 Zombie Master
+7215 Zombie Master
+7570 Allure of Darkness
 5430 Book of Life
 5430 Book of Life
-5430 Book of Life
-5162 Creature Swap
-5162 Creature Swap
-4911 Painful Choice
-4817 Mind Control
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-6078 Return from the Different Dimension
-4989 Call of the Haunted
-5446 Trap Dustshoot
-4861 Solemn Judgment
-5114 Torrential Tribute
-4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
+4667 Crush Card Virus
+4988 Dust Tornado
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+8609 Starlight Road
+5114 Torrential Tribute
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-7737 Magical Android
-7550 Flamvell Uruquizas
-7548 Brionac, Dragon of the Ice Barrier
-7848 Doomkaiser Dragon
-7851 Revived King Ha Des
-7697 Gaia Knight, the Force of Earth
-7736 Goyo Guardian
-7551 X-Saber Urbellum
 7898 Black Rose Dragon
-7734 Stardust Dragon
-7371 Dark End Dragon
-7738 Thought Ruler Archfiend
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
 7549 Mist Wurm
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

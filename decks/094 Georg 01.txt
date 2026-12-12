@@ -1,64 +1,65 @@
 # RCP094 - Georg 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: X-Saber, place 4 at EWCQ09 by Karthi_Tekkz (https://formatlibrary.com/decks/50713, Format Library)
+# Edison list: Cat Control, place 9 at DDEV04 by Pichardo1468 (https://formatlibrary.com/decks/27787, Format Library)
 
-[main]  # 40 cards
+[main]  # 41 cards
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
 6262 Rescue Cat
 7595 Ryko, Lightsworn Hunter
 7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+6400 Summoner Monk
 8755 Super-Nimble Mega Hamster
 8755 Super-Nimble Mega Hamster
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
-8753 XX-Saber Emmersblade
-8753 XX-Saber Emmersblade
-8753 XX-Saber Emmersblade
-8326 XX-Saber Faultroll
-8326 XX-Saber Faultroll
-8326 XX-Saber Faultroll
-8522 XX-Saber Fulhelmknight
-8522 XX-Saber Fulhelmknight
-8522 XX-Saber Fulhelmknight
-8327 XX-Saber Ragigura
-8327 XX-Saber Ragigura
-8637 XX-Saber Garsem
-5432 Book of Moon
 5432 Book of Moon
 4803 Brain Control
+5127 Cold Wave
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
 4891 Heavy Storm
 4817 Mind Control
 4909 Mystical Space Typhoon
-8197 One for One
 6511 Pot of Avarice
-8282 Gottoms' Emergency Call
-8282 Gottoms' Emergency Call
+6511 Pot of Avarice
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7400 Dimensional Prison
+5835 Black Luster Soldier - Envoy of the Beginning
 4887 Mirror Force
-7400 Dimensional Prison
-7400 Dimensional Prison
-4860 Change of Heart
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-8609 Starlight Road
+5399 Royal Oppression
 4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8334 XX-Saber Gottoms
-8334 XX-Saber Gottoms
-8655 XX-Saber Hyunlei
-7551 X-Saber Urbellum
-7734 Stardust Dragon
-7734 Stardust Dragon
-7549 Mist Wurm
-7737 Magical Android
-7548 Brionac, Dragon of the Ice Barrier
-7736 Goyo Guardian
-7698 Colossal Fighter
-7898 Black Rose Dragon
-7987 Armory Arm
-7738 Thought Ruler Archfiend
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

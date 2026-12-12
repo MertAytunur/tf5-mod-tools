@@ -1,50 +1,66 @@
 # RCP038 - Luna 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 5 at PBR47 by James_A (https://formatlibrary.com/decks/66630, Format Library)
 
-[main]  # 40 cards
-7604 Batteryman Industrial Strength
-8811 Batteryman Fuel Cell
-7603 Batteryman Charger
-7603 Batteryman Charger
+[main]  # 42 cards
+8283 Archlord Kristya
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
 7574 Honest
 7574 Honest
-7879 Morphtronic Radion
-7879 Morphtronic Radion
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-6339 Batteryman AA
-6339 Batteryman AA
-6339 Batteryman AA
-8082 Rai-Mei
-8082 Rai-Mei
-6703 Batteryman D
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-8829 Wattcube
-8829 Wattcube
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7050 Nova Summoner
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+5719 D.D. Warrior Lady
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7413 Cyber Valley
+7595 Ryko, Lightsworn Hunter
+6939 Card Trooper
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+8350 Rekindling
+8350 Rekindling
 4891 Heavy Storm
-4663 Megamorph
 4909 Mystical Space Typhoon
-7629 Short Circuit
-5212 United We Stand
-5212 United We Stand
-6348 Battery Charger
-6348 Battery Charger
-4910 Giant Trunade
-3638 Power Converter
-4343 Raigeki
-5217 Lightning Vortex
-7766 Judgment of Thunder
-7766 Judgment of Thunder
-7647 Portable Battery Pack
-7647 Portable Battery Pack
+4803 Brain Control
+4817 Mind Control
+5432 Book of Moon
+5432 Book of Moon
+4812 Graceful Charity
+5400 Bottomless Trap Hole
 5114 Torrential Tribute
+4887 Mirror Force
+4861 Solemn Judgment
+5446 Trap Dustshoot
 4989 Call of the Haunted
+6078 Return from the Different Dimension
 
-[extra]  # 2 cards
-8137 Power Tool Dragon
-8137 Power Tool Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7737 Magical Android
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7864 Avenging Knight Parshath
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

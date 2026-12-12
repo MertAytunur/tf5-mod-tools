@@ -42,7 +42,7 @@
 6470 Ojamagic
 7223 Symbols of Duty
 4895 Upstart Goblin
-4342 Dark Hole
+4844 Pot of Greed
 4989 Call of the Haunted
 
 [extra]  # 15 cards

@@ -1,56 +1,64 @@
 # RCP377 - Maia 14
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Zombie, place 3 at RBET05 by SilchasRuin (https://formatlibrary.com/decks/5773, Format Library)
 
 [main]  # 40 cards
-7960 Ally Mind
-7960 Ally Mind
-4742 Blast Sphere
-4742 Blast Sphere
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-8813 Ally of Justice Core Destroyer
-8813 Ally of Justice Core Destroyer
-8409 Ally of Justice Cycle Reader
-8409 Ally of Justice Cycle Reader
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+4930 Mystic Tomato
+4930 Mystic Tomato
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
+6784 Elemental Hero Stratos
+7359 Mezuki
+7849 Plaguespreader Zombie
+5526 Spirit Reaper
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5430 Book of Life
+5430 Book of Life
+7570 Allure of Darkness
+4803 Brain Control
+4817 Mind Control
+5236 Foolish Burial
+6782 Future Fusion
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4803 Brain Control
-4910 Giant Trunade
-4842 Monster Reborn
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-4861 Solemn Judgment
+8089 Tragoedia
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 5114 Torrential Tribute
-5210 Jar of Greed
-5210 Jar of Greed
 4887 Mirror Force
-3784 Attribute Chameleon
-3784 Attribute Chameleon
-5919 DNA Transplant
-5919 DNA Transplant
-7349 Dark Bribe
-7349 Dark Bribe
+5446 Trap Dustshoot
+4861 Solemn Judgment
+6078 Return from the Different Dimension
+4989 Call of the Haunted
+5433 Mirage of Nightmare
 
-[extra]  # 8 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7403 Chimeratech Fortress Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7987 Armory Arm
 
 [side]  # 0 cards

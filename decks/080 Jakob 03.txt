@@ -1,48 +1,64 @@
 # RCP080 - Jakob 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Plant Frog, place 3 at EWCQ06 by LeoBacca (https://formatlibrary.com/decks/39231, Format Library)
 
 [main]  # 40 cards
-5016 King Tiger Wanghu
-5016 King Tiger Wanghu
-5016 King Tiger Wanghu
-4915 Giant Rat
-4915 Giant Rat
-4922 Nimble Momonga
-4922 Nimble Momonga
-4922 Nimble Momonga
-3670 Machine Emperor Grannel ∞
-3672 Grannel Attack
-3673 Grannel Guard
-3674 Grannel Carrier
-3671 Grannel Top
-3659 Grand Core
-3659 Grand Core
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6654 Dandylion
+6654 Dandylion
+7788 Dupe Frog
+7788 Dupe Frog
+8318 Fishborg Blaster
+7943 Flip Flop Frog
+6558 Gorz the Emissary of Darkness
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+5377 Yamata Dragon
+5377 Yamata Dragon
+5377 Yamata Dragon
+4803 Brain Control
+5505 Enemy Controller
+4913 Cyber Jar
+5236 Foolish Burial
 4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-7399 Burden of the Mighty
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
 8197 One for One
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
+4895 Upstart Goblin
+4895 Upstart Goblin
 4887 Mirror Force
-8230 Grave of the Super Ancient Organism
-8230 Grave of the Super Ancient Organism
-8230 Grave of the Super Ancient Organism
-3695 Twin Vortex
-3695 Twin Vortex
-3695 Twin Vortex
-5994 Draining Shield
-5994 Draining Shield
-4343 Raigeki
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
-7636 Limit Reverse
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8038 Arcanite Magician
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

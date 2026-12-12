@@ -1,65 +1,64 @@
 # RCP387 - Ryusei 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at PBR24 by AlexDyManss (https://formatlibrary.com/decks/40336, Format Library)
 
-[main]  # 43 cards
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7258 Evil Hero Malicious Edge
 6558 Gorz the Emissary of Darkness
-6390 Cyber Dragon
-7838 Sphere of Chaos
-7838 Sphere of Chaos
-7837 Chaos-End Master
-7837 Chaos-End Master
-5318 Marauding Captain
-5318 Marauding Captain
-7703 Shield Warrior
 7687 Junk Synchron
-7687 Junk Synchron
-7687 Junk Synchron
-6000 Marshmallon
-7990 Shield Wing
-7990 Shield Wing
-7688 Speed Warrior
-7688 Speed Warrior
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-5330 The Warrior Returning Alive
-5330 The Warrior Returning Alive
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
 4803 Brain Control
+6672 E - Emergency Call
+5505 Enemy Controller
+4343 Raigeki
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
+8197 One for One
 5328 Reinforcement of the Army
-5127 Cold Wave
-5212 United We Stand
-5432 Book of Moon
-5432 Book of Moon
-4910 Giant Trunade
-5217 Lightning Vortex
-7694 Scrap-Iron Scarecrow
-7694 Scrap-Iron Scarecrow
-5114 Torrential Tribute
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-4887 Mirror Force
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+5099 Soul Exchange
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5446 Trap Dustshoot
 
-[extra]  # 14 cards
-7698 Colossal Fighter
-7698 Colossal Fighter
-7734 Stardust Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
 7898 Black Rose Dragon
-7898 Black Rose Dragon
-7736 Goyo Guardian
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7698 Colossal Fighter
+7736 Goyo Guardian
 7696 Junk Warrior
-7696 Junk Warrior
-7696 Junk Warrior
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

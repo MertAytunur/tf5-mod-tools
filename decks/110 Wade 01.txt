@@ -1,63 +1,64 @@
 # RCP110 - Wade 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero, place 2 at BCS05 by Mечты о красных роз🌹 (https://formatlibrary.com/decks/21029, Format Library)
 
 [main]  # 40 cards
-7347 Splendid Venus
-6696 Voltanis the Adjudicator
-7674 Herald of Perfection
-7674 Herald of Perfection
-7047 Meltiel, Sage of the Sky
-7047 Meltiel, Sage of the Sky
-7052 Gellenduo
-7052 Gellenduo
-7048 Harvest Angel of Wisdom
-7048 Harvest Angel of Wisdom
-7109 Zeradias, Herald of Heaven
-7109 Zeradias, Herald of Heaven
-6690 Bountiful Artemis
-6690 Bountiful Artemis
-5900 Manju of the Ten Thousand Hands
-5900 Manju of the Ten Thousand Hands
-6000 Marshmallon
-7673 Herald of Orange Light
-7673 Herald of Orange Light
-6692 Herald of Purple Light
-6692 Herald of Purple Light
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+7561 Dark Grepher
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+7376 Evil Hero Infernal Prodigy
+6558 Gorz the Emissary of Darkness
+7849 Plaguespreader Zombie
+8263 Snowman Eater
+8263 Snowman Eater
+8186 Spined Gillman
+7570 Allure of Darkness
+5432 Book of Moon
+4803 Brain Control
+6672 E - Emergency Call
+6782 Future Fusion
 4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-8834 Dawn of the Herald
-8834 Dawn of the Herald
-5982 The Sanctuary in the Sky
-5982 The Sanctuary in the Sky
-9008 Solemn Warning
-9008 Solemn Warning
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4913 Cyber Jar
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
 4861 Solemn Judgment
-6712 Forced Back
-6712 Forced Back
-7473 Drastic Drop Off
-7473 Drastic Drop Off
-4804 Negate Attack
-4901 Delinquent Duo
-6217 Divine Wrath
-6217 Divine Wrath
-7349 Dark Bribe
-7349 Dark Bribe
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8819 Chaos Goddess
-8819 Chaos Goddess
-8917 Vylon Epsilon
-8917 Vylon Epsilon
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
-7372 Light End Dragon
-7372 Light End Dragon
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8916 Vylon Sigma
-8916 Vylon Sigma
-9188 Vylon Delta
-9188 Vylon Delta
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
 7736 Goyo Guardian
+7737 Magical Android
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
 
 [side]  # 0 cards

@@ -1,64 +1,66 @@
 # RCP155 - Disa 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Diva Frog, place 1 at ELCQ24B by Lonnen (https://formatlibrary.com/decks/47840, Format Library)
+# Edison list: Diva Frog, place 2 at BEAK11 by TimPontes (https://formatlibrary.com/decks/75612, Format Library)
 
-[main]  # 40 cards
-6654 Dandylion
-6654 Dandylion
-6424 Des Frog
-6424 Des Frog
-6424 Des Frog
+[main]  # 42 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
 7788 Dupe Frog
 7788 Dupe Frog
-7788 Dupe Frog
-8318 Fishborg Blaster
-8318 Fishborg Blaster
-8318 Fishborg Blaster
-7943 Flip Flop Frog
-6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+7117 Raiza the Storm Monarch
+4054 Sangan
+7838 Sphere of Chaos
+7838 Sphere of Chaos
+8186 Spined Gillman
 7601 Substitoad
 7601 Substitoad
 7601 Substitoad
 8469 Swap Frog
 8469 Swap Frog
 8469 Swap Frog
-6603 Treeborn Frog
+6190 Thestalos the Firestorm Monarch
 6603 Treeborn Frog
 7602 Unifrog
-5236 Foolish Burial
-4891 Heavy Storm
-8493 Moray of Greed
-8493 Moray of Greed
-8493 Moray of Greed
-8197 One for One
-6511 Pot of Avarice
-6511 Pot of Avarice
-6511 Pot of Avarice
-5908 Salvage
-5908 Salvage
-5908 Salvage
-5448 Reckless Greed
-5448 Reckless Greed
-5448 Reckless Greed
 4803 Brain Control
-4860 Change of Heart
+5505 Enemy Controller
+4678 Harpie's Feather Duster
+4891 Heavy Storm
 4909 Mystical Space Typhoon
+8197 One for One
+5908 Salvage
+5908 Salvage
+5099 Soul Exchange
+4988 Dust Tornado
+4887 Mirror Force
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
 
 [extra]  # 15 cards
-7987 Armory Arm
-7987 Armory Arm
-7698 Colossal Fighter
 7552 Ally of Justice Catastor
-7548 Brionac, Dragon of the Ice Barrier
-7734 Stardust Dragon
-7736 Goyo Guardian
-7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7987 Armory Arm
 7898 Black Rose Dragon
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7696 Junk Warrior
+7696 Junk Warrior
 7737 Magical Android
 7549 Mist Wurm
-7735 Red Dragon Archfiend
+7734 Stardust Dragon
 7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

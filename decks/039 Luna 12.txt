@@ -1,51 +1,64 @@
 # RCP039 - Luna 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 9 at EWCQ14 by CottonCandyBrandy (https://formatlibrary.com/decks/84945, Format Library)
 
 [main]  # 40 cards
-7604 Batteryman Industrial Strength
-8811 Batteryman Fuel Cell
-8811 Batteryman Fuel Cell
-7603 Batteryman Charger
-7603 Batteryman Charger
-6685 Super-Electromagnetic Voltech Dragon
-8810 Batteryman AAA
-8810 Batteryman AAA
-8810 Batteryman AAA
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-6339 Batteryman AA
-6339 Batteryman AA
-6339 Batteryman AA
-6428 Batteryman C
-6703 Batteryman D
-6703 Batteryman D
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
+7796 Aurkus, Lightsworn Druid
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7868 Charge of the Light Brigade
+5127 Cold Wave
+5236 Foolish Burial
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
 4891 Heavy Storm
-7628 Quick Charger
-4909 Mystical Space Typhoon
-6542 Inferno Reckless Summon
-7629 Short Circuit
-3639 Central Shield
-8830 Electromagnetic Shield
-6348 Battery Charger
-7751 Recycling Batteries
-4910 Giant Trunade
-3638 Power Converter
-8664 Power Pickaxe
-4966 Premature Burial
-8663 Break! Draw!
-3640 Pain to Power
-5217 Lightning Vortex
-8662 Rocket Pilder
-7766 Judgment of Thunder
-7647 Portable Battery Pack
-4989 Call of the Haunted
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+5993 Beckoning Light
+5993 Beckoning Light
+6278 Threatening Roar
+6278 Threatening Roar
+4844 Pot of Greed
+5446 Trap Dustshoot
 
-[extra]  # 3 cards
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
+8333 Ancient Sacred Wyvern
+7864 Avenging Knight Parshath
 
 [side]  # 0 cards

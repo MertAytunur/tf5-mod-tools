@@ -1,397 +1,409 @@
 # One Edison-forbidden card per NPC deck
 
-30 Monster Reborn, 29 Pot of Greed, 27 Graceful Charity, 23 Delinquent Duo, 22 Tribe-Infecting Virus, 21 Raigeki, 20 Snatch Steal, 19 Dark Hole, 19 Ring of Destruction, 18 Mirage of Nightmare, 17 Harpie's Feather Duster, 16 Change of Heart, 14 Premature Burial, 13 Cyber Jar, 12 Crush Card Virus, 11 Painful Choice, 10 The Forceful Sentry, 10 Magician of Faith, 8 Black Luster Soldier - Envoy of the Beginning, 8 Imperial Order, 7 Witch of the Black Forest, 7 Confiscation, 6 Sinister Serpent, 2 Chaos Emperor Dragon - Envoy of the End
 
-- 003 Yusei Fudo 02: +Cyber Jar, -Mystical Space Typhoon
-- 004 Yusei Fudo 03: +Monster Reborn, -Bottomless Trap Hole
-- 005 Yusei Fudo 04: +Delinquent Duo, -Dimensional Prison
-- 006 Yusei Fudo 11: +Pot of Greed, -Mystical Space Typhoon
-- 007 Yusei Fudo 12: +Dark Hole, -Mystical Space Typhoon
-- 008 Yusei Fudo 13: +Painful Choice, -Bottomless Trap Hole
-- 009 Yusei Fudo 14: +Snatch Steal, -Compulsory Evacuation Device
-- 010 Jack Atlas 01: +Graceful Charity, -Bottomless Trap Hole
-- 011 Jack Atlas 02: +Monster Reborn, -Swords of Revealing Light
-- 012 Jack Atlas 03: +Harpie's Feather Duster, -Bottomless Trap Hole
-- 013 Jack Atlas 04: +Raigeki, -Card Trooper
-- 014 Crow 01: +Dark Hole, -Dimensional Prison
-- 015 Crow 02: +Crush Card Virus, -Mystical Space Typhoon
-- 016 Crow 03: +Snatch Steal, -Dimensional Prison
-- 017 Crow 04: +Change of Heart, -Dimensional Prison
-- 019 Akiza Izinski 02: +Mirage of Nightmare, -Mystical Space Typhoon
-- 020 Akiza Izinski 03: +Change of Heart, -Upstart Goblin
-- 021 Akiza Izinski 04: +Monster Reborn, -Bottomless Trap Hole
-- 022 Akiza Izinski 11: +Graceful Charity, -Mystical Space Typhoon
-- 023 Akiza Izinski 12: +Harpie's Feather Duster, -Mystical Space Typhoon
-- 024 Akiza Izinski 13: +Tribe-Infecting Virus, -Dust Tornado
-- 025 Akiza Izinski 14: +The Forceful Sentry, -Dimensional Prison
-- 026 Leo 01: +Premature Burial, -Swords of Revealing Light
-- 027 Leo 02: +Delinquent Duo, -Mystical Space Typhoon
-- 028 Leo 03: +Mirage of Nightmare, -Mystical Space Typhoon
-- 029 Leo 04: +Confiscation, -Mystical Space Typhoon
-- 030 Leo 11: +Graceful Charity, -Magic Cylinder
-- 031 Leo 12: +Monster Reborn, -Magic Cylinder
-- 032 Leo 13: +Pot of Greed, -Magic Cylinder
-- 033 Leo 14: +Harpie's Feather Duster, -Bottomless Trap Hole
-- 034 Luna 01: +Pot of Greed, -Swords of Revealing Light
-- 035 Luna 02: +Monster Reborn, -Swords of Revealing Light
-- 036 Luna 03: +Mirage of Nightmare, -Draining Shield
-- 037 Luna 04: +Painful Choice, -Bottomless Trap Hole
-- 038 Luna 11: +Raigeki, -Swords of Revealing Light
-- 039 Luna 12: +Premature Burial, -Swords of Revealing Light
-- 040 Luna 13: +Tribe-Infecting Virus, -Mystical Space Typhoon
-- 041 Luna 14: +Snatch Steal, -Mystical Space Typhoon
-- 042 Carly Carmine 01: +Ring of Destruction, -Compulsory Evacuation Device
-- 043 Carly Carmine 02: +Snatch Steal, -Swords of Revealing Light
-- 044 Carly Carmine 03: +Tribe-Infecting Virus, -Compulsory Evacuation Device
-- 045 Carly Carmine 04: +Change of Heart, -Creature Swap
-- 046 Mina Simington 01: +Black Luster Soldier - Envoy of the Beginning, -Swords of Revealing Light
-- 047 Mina Simington 02: +Dark Hole, -Swords of Revealing Light
-- 048 Mina Simington 03: +Harpie's Feather Duster, -Phantom of Chaos
-- 049 Mina Simington 04: +Monster Reborn, -Upstart Goblin
-- 050 Tetsu Trudge 01: +Mirage of Nightmare, -Swords of Revealing Light
-- 051 Tetsu Trudge 02: +Graceful Charity, -Shrink
-- 052 Tetsu Trudge 03: +Crush Card Virus, -Dimensional Prison
-- 053 Tetsu Trudge 04: +Cyber Jar, -Bottomless Trap Hole
-- 054 Lazar 01: +Monster Reborn, -Swords of Revealing Light
-- 055 Lazar 02: +Pot of Greed, -Swords of Revealing Light
-- 056 Lazar 03: +Graceful Charity, -Swords of Revealing Light
-- 057 Lazar 04: +Dark Hole, -Swords of Revealing Light
-- 058 Vizor 01: +Tribe-Infecting Virus, -Lightning Vortex
-- 059 Vizor 02: +Dark Hole, -Bottomless Trap Hole
-- 060 Vizor 03: +Painful Choice, -Dimensional Prison
-- 061 Vizor 04: +Black Luster Soldier - Envoy of the Beginning, -Mystical Space Typhoon
-- 062 Sherry LeBlanc 01: +Snatch Steal, -Mystical Space Typhoon
-- 063 Sherry LeBlanc 02: +Confiscation, -Mystical Space Typhoon
-- 064 Sherry LeBlanc 03: +Painful Choice, -Bottomless Trap Hole
-- 065 Sherry LeBlanc 04: +Tribe-Infecting Virus, -Compulsory Evacuation Device
-- 066 Kalin Kessler 01: +Graceful Charity, -Mystical Space Typhoon
-- 067 Kalin Kessler 02: +Harpie's Feather Duster, -Mystical Space Typhoon
-- 068 Kalin Kessler 03: +Crush Card Virus, -Mystical Space Typhoon
-- 069 Kalin Kessler 04: +Change of Heart, -Compulsory Evacuation Device
-- 070 Primo 01: +Premature Burial, -Bottomless Trap Hole
-- 071 Primo 02: +Mirage of Nightmare, -Creature Swap
-- 072 Primo 03: +Change of Heart, -Bottomless Trap Hole
-- 074 Lester 01: +Raigeki, -Bottomless Trap Hole
-- 075 Lester 02: +Sinister Serpent, -Creature Swap
-- 076 Lester 03: +Mirage of Nightmare, -Bottomless Trap Hole
-- 078 Jakob 01: +Confiscation, -Bottomless Trap Hole
-- 079 Jakob 02: +Tribe-Infecting Virus, -Bottomless Trap Hole
-- 080 Jakob 03: +Raigeki, -Draining Shield
-- 082 Jack Atlas 11: +Mirage of Nightmare, -Bottomless Trap Hole
-- 083 Jack Atlas 12: +Snatch Steal, -Mystical Space Typhoon
-- 084 Jack Atlas 13: +Crush Card Virus, -Mystical Space Typhoon
-- 085 Jack Atlas 14: +Cyber Jar, -Dust Tornado
-- 086 yobi 01: +Pot of Greed, -Scapegoat
-- 087 yobi 02: +Premature Burial, -Mystical Space Typhoon
-- 088 yobi 03: +Monster Reborn, -Bottomless Trap Hole
-- 089 yobi 04: +Delinquent Duo, -Book of Moon
-- 090 Mimicry 01: +Graceful Charity, -Dimensional Prison
-- 091 Mimicry 02: +Black Luster Soldier - Envoy of the Beginning, -Creature Swap
-- 092 Mimicry 03: +Change of Heart, -Shrink
-- 093 Mimicry 04: +Raigeki, -Shrink
-- 094 Georg 01: +Change of Heart, -Dimensional Prison
-- 095 Georg 02: +Crush Card Virus, -Dimensional Prison
-- 096 Georg 03: +Graceful Charity, -Dust Tornado
-- 097 Georg 04: +Black Luster Soldier - Envoy of the Beginning, -Dust Tornado
-- 098 Hose 01: +Pot of Greed, -Enemy Controller
-- 099 Hose 02: +Black Luster Soldier - Envoy of the Beginning, -Bottomless Trap Hole
-- 100 Hose 03: +Snatch Steal, -Dimensional Prison
-- 101 Hose 04: +Harpie's Feather Duster, -Dimensional Prison
-- 102 Lioside 01: +Dark Hole, -Compulsory Evacuation Device
-- 103 Lioside 02: +Raigeki, -Swords of Revealing Light
-- 104 Lioside 03: +Sinister Serpent, -Compulsory Evacuation Device
-- 105 Lioside 04: +Monster Reborn, -Bottomless Trap Hole
-- 106 Dean 01: +Graceful Charity, -Dimensional Prison
-- 107 Dean 02: +Painful Choice, -Lightning Vortex
-- 108 Dean 03: +Monster Reborn, -Dimensional Prison
-- 109 Dean 04: +Tribe-Infecting Virus, -Dimensional Prison
-- 110 Wade 01: +Delinquent Duo, -Negate Attack
-- 111 Wade 02: +Sinister Serpent, -Negate Attack
-- 112 Wade 03: +Snatch Steal, -Compulsory Evacuation Device
-- 113 Wade 04: +Harpie's Feather Duster, -Compulsory Evacuation Device
-- 114 Gillian 01: +Snatch Steal, -Creature Swap
-- 115 Gillian 02: +Ring of Destruction, -Dust Tornado
-- 116 Gillian 03: +Harpie's Feather Duster, -Creature Swap
-- 118 KENYoU 01: +Pot of Greed, -Enemy Controller
-- 119 KENYoU 02: +Mirage of Nightmare, -Creature Swap
-- 120 KENYoU 03: +Dark Hole, -Enemy Controller
-- 122 Bivin 01: +Monster Reborn, -Creature Swap
-- 123 Bivin 02: +Dark Hole, -Bottomless Trap Hole
-- 124 Bivin 03: +Graceful Charity, -Creature Swap
-- 126 Rio 01: +Cyber Jar, -Shrink
-- 127 Rio 02: +Pot of Greed, -Shrink
-- 128 Rio 03: +Premature Burial, -Shrink
-- 129 Rio 04: +Tribe-Infecting Virus, -Shrink
-- 130 Mathew 01: +Monster Reborn, -Bottomless Trap Hole
-- 131 Mathew 02: +Raigeki, -Hammer Shot
-- 132 Mathew 03: +Dark Hole, -Bottomless Trap Hole
-- 134 Enzo 01: +Pot of Greed, -Book of Moon
-- 135 Enzo 02: +Harpie's Feather Duster, -Book of Moon
-- 136 Enzo 03: +Raigeki, -Book of Moon
-- 137 Enzo 04: +Cyber Jar, -Book of Moon
-- 138 Terence 01: +Tribe-Infecting Virus, -Mystical Space Typhoon
-- 139 Terence 02: +Raigeki, -Mystical Space Typhoon
-- 140 Terence 03: +Delinquent Duo, -Dust Tornado
-- 141 Terence 04: +Graceful Charity, -Dust Tornado
-- 142 Simon 01: +Ring of Destruction, -Sakuretsu Armor
-- 143 Simon 02: +Harpie's Feather Duster, -Shrink
-- 144 Simon 03: +Raigeki, -Shrink
-- 145 Simon 04: +Chaos Emperor Dragon - Envoy of the End, -Shrink
-- 146 Jaime 01: +Monster Reborn, -Swords of Revealing Light
-- 147 Jaime 02: +Dark Hole, -Nobleman of Crossout
+## Run 15:44: 32 Monster Reborn, 30 Graceful Charity, 27 Dark Hole, 25 Tribe-Infecting Virus, 25 Raigeki, 25 Ring of Destruction, 24 Pot of Greed, 24 Harpie's Feather Duster, 20 Snatch Steal, 20 Delinquent Duo, 19 Change of Heart, 19 Painful Choice, 18 Premature Burial, 16 Mirage of Nightmare, 14 Black Luster Soldier - Envoy of the Beginning, 12 Cyber Jar, 11 Confiscation, 11 The Forceful Sentry, 11 Crush Card Virus, 10 Sinister Serpent, 9 Chaos Emperor Dragon - Envoy of the End, 2 Imperial Order
+
+- 002 Yusei Fudo 01: +Cyber Jar, -Dimensional Prison
+- 003 Yusei Fudo 02: +Confiscation, -Dimensional Prison
+- 004 Yusei Fudo 03: +Graceful Charity, -Dust Tornado
+- 005 Yusei Fudo 04: +Snatch Steal, -Dimensional Prison
+- 006 Yusei Fudo 11: +Premature Burial, -Bottomless Trap Hole
+- 007 Yusei Fudo 12: +Tribe-Infecting Virus, -Book of Moon
+- 008 Yusei Fudo 13: +Monster Reborn, -Dust Tornado
+- 009 Yusei Fudo 14: +The Forceful Sentry, -Book of Moon
+- 010 Jack Atlas 01: +Snatch Steal, -Dimensional Prison
+- 011 Jack Atlas 02: +Monster Reborn, -Dimensional Prison
+- 012 Jack Atlas 03: +Graceful Charity, -Bottomless Trap Hole
+- 013 Jack Atlas 04: +Raigeki, -Dust Tornado
+- 014 Crow 01: +Crush Card Virus, -Dimensional Prison
+- 015 Crow 02: +Dark Hole, -Dimensional Prison
+- 016 Crow 03: +Graceful Charity, -Dimensional Prison
+- 017 Crow 04: +Pot of Greed, -Dimensional Prison
+- 018 Akiza Izinski 01: +Change of Heart, -Mystical Space Typhoon
+- 019 Akiza Izinski 02: +Harpie's Feather Duster, -Upstart Goblin
+- 020 Akiza Izinski 03: +Dark Hole, -Upstart Goblin
+- 021 Akiza Izinski 04: +Raigeki, -Dust Tornado
+- 022 Akiza Izinski 11: +Monster Reborn, -Creature Swap
+- 023 Akiza Izinski 12: +Premature Burial, -Dimensional Prison
+- 024 Akiza Izinski 13: +Crush Card Virus, -Dimensional Prison
+- 025 Akiza Izinski 14: +Painful Choice, -Dimensional Prison
+- 026 Leo 01: +Dark Hole, -Nobleman of Crossout
+- 027 Leo 02: +Monster Reborn, -Dust Tornado
+- 028 Leo 03: +Change of Heart, -Dimensional Prison
+- 029 Leo 04: +Sinister Serpent, -Dimensional Prison
+- 030 Leo 11: +Premature Burial, -Dimensional Prison
+- 031 Leo 12: +Harpie's Feather Duster, -Dust Tornado
+- 032 Leo 13: +Ring of Destruction, -Creature Swap
+- 033 Leo 14: +Raigeki, -Dimensional Prison
+- 034 Luna 01: +Dark Hole, -Dimensional Prison
+- 035 Luna 02: +Painful Choice, -Threatening Roar
+- 036 Luna 03: +Cyber Jar, -Bottomless Trap Hole
+- 037 Luna 04: +Snatch Steal, -Threatening Roar
+- 038 Luna 11: +Graceful Charity, -Book of Moon
+- 039 Luna 12: +Pot of Greed, -Threatening Roar
+- 040 Luna 13: +Raigeki, -Bottomless Trap Hole
+- 041 Luna 14: +Harpie's Feather Duster, -Card Trooper
+- 042 Carly Carmine 01: +Change of Heart, -Upstart Goblin
+- 043 Carly Carmine 02: +Mirage of Nightmare, -Upstart Goblin
+- 044 Carly Carmine 03: +Ring of Destruction, -Upstart Goblin
+- 045 Carly Carmine 04: +Black Luster Soldier - Envoy of the Beginning, -Vortex Trooper
+- 046 Mina Simington 01: +Ring of Destruction, -Mirror Force
+- 047 Mina Simington 02: +Dark Hole, -Threatening Roar
+- 048 Mina Simington 03: +Monster Reborn, -Threatening Roar
+- 049 Mina Simington 04: +Raigeki, -Upstart Goblin
+- 050 Tetsu Trudge 01: +Tribe-Infecting Virus, -Dimensional Prison
+- 051 Tetsu Trudge 02: +Harpie's Feather Duster, -Dimensional Prison
+- 052 Tetsu Trudge 03: +Painful Choice, -Dimensional Prison
+- 053 Tetsu Trudge 04: +Chaos Emperor Dragon - Envoy of the End, -Dimensional Prison
+- 054 Lazar 01: +Sinister Serpent, -Bottomless Trap Hole
+- 055 Lazar 02: +Dark Hole, -Dimensional Prison
+- 056 Lazar 03: +Premature Burial, -Dimensional Prison
+- 057 Lazar 04: +Monster Reborn, -Dimensional Prison
+- 058 Vizor 01: +Monster Reborn, -Dimensional Prison
+- 059 Vizor 02: +Change of Heart, -Dimensional Prison
+- 060 Vizor 03: +Sinister Serpent, -Dimensional Prison
+- 061 Vizor 04: +Tribe-Infecting Virus, -Dimensional Prison
+- 062 Sherry LeBlanc 01: +Tribe-Infecting Virus, -Compulsory Evacuation Device
+- 063 Sherry LeBlanc 02: +The Forceful Sentry, -Compulsory Evacuation Device
+- 064 Sherry LeBlanc 03: +Harpie's Feather Duster, -Dimensional Prison
+- 065 Sherry LeBlanc 04: +Delinquent Duo, -Compulsory Evacuation Device
+- 066 Kalin Kessler 01: +Mirage of Nightmare, -Lightning Vortex
+- 067 Kalin Kessler 02: +Cyber Jar, -Book of Moon
+- 068 Kalin Kessler 03: +Graceful Charity, -Compulsory Evacuation Device
+- 069 Kalin Kessler 04: +Pot of Greed, -Dimensional Prison
+- 070 Primo 01: +Mirage of Nightmare, -Dimensional Prison
+- 071 Primo 02: +Ring of Destruction, -Dimensional Prison
+- 072 Primo 03: +Graceful Charity, -Bottomless Trap Hole
+- 073 Primo 04: +Chaos Emperor Dragon - Envoy of the End, -Dimensional Prison
+- 074 Lester 01: +Monster Reborn, -Battle Fader
+- 075 Lester 02: +Delinquent Duo, -Card Trooper
+- 076 Lester 03: +Graceful Charity, -Battle Fader
+- 077 Lester 04: +Dark Hole, -Battle Fader
+- 078 Jakob 01: +Graceful Charity, -Enemy Controller
+- 079 Jakob 02: +Tribe-Infecting Virus, -Enemy Controller
+- 080 Jakob 03: +Cyber Jar, -Enemy Controller
+- 081 Jakob 04: +Pot of Greed, -Enemy Controller
+- 082 Jack Atlas 11: +Premature Burial, -Dimensional Prison
+- 083 Jack Atlas 12: +Change of Heart, -Dimensional Prison
+- 084 Jack Atlas 13: +Mirage of Nightmare, -Dust Tornado
+- 085 Jack Atlas 14: +Ring of Destruction, -Dimensional Prison
+- 086 yobi 01: +Snatch Steal, -Dust Tornado
+- 087 yobi 02: +Graceful Charity, -Dimensional Prison
+- 088 yobi 03: +Delinquent Duo, -Bottomless Trap Hole
+- 089 yobi 04: +Sinister Serpent, -Dust Tornado
+- 090 Mimicry 01: +Monster Reborn, -Dimensional Prison
+- 091 Mimicry 02: +Pot of Greed, -Creature Swap
+- 092 Mimicry 03: +Premature Burial, -Dimensional Prison
+- 093 Mimicry 04: +Graceful Charity, -Dimensional Prison
+- 094 Georg 01: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 095 Georg 02: +Raigeki, -Dimensional Prison
+- 096 Georg 03: +Tribe-Infecting Virus, -Dust Tornado
+- 097 Georg 04: +Painful Choice, -Bottomless Trap Hole
+- 098 Hose 01: +Pot of Greed, -Dimensional Prison
+- 099 Hose 02: +Graceful Charity, -Dimensional Prison
+- 100 Hose 03: +Delinquent Duo, -Dimensional Prison
+- 101 Hose 04: +Monster Reborn, -Dimensional Prison
+- 102 Lioside 01: +Raigeki, -Compulsory Evacuation Device
+- 103 Lioside 02: +Harpie's Feather Duster, -Compulsory Evacuation Device
+- 104 Lioside 03: +Tribe-Infecting Virus, -Compulsory Evacuation Device
+- 105 Lioside 04: +Ring of Destruction, -Bottomless Trap Hole
+- 106 Dean 01: +Ring of Destruction, -Dust Tornado
+- 107 Dean 02: +Confiscation, -Bottomless Trap Hole
+- 108 Dean 03: +Painful Choice, -Dimensional Prison
+- 109 Dean 04: +Change of Heart, -Dimensional Prison
+- 110 Wade 01: +Cyber Jar, -Dimensional Prison
+- 111 Wade 02: +Ring of Destruction, -Bottomless Trap Hole
+- 112 Wade 03: +Delinquent Duo, -Compulsory Evacuation Device
+- 113 Wade 04: +Snatch Steal, -Compulsory Evacuation Device
+- 114 Gillian 01: +Painful Choice, -Card Trooper
+- 115 Gillian 02: +Change of Heart, -Threatening Roar
+- 116 Gillian 03: +Cyber Jar, -Bottomless Trap Hole
+- 117 Gillian 04: +Monster Reborn, -Card Trooper
+- 118 KENYoU 01: +Dark Hole, -Bottomless Trap Hole
+- 119 KENYoU 02: +Pot of Greed, -Dimensional Prison
+- 120 KENYoU 03: +Premature Burial, -Bottomless Trap Hole
+- 121 KENYoU 04: +Graceful Charity, -Dimensional Prison
+- 122 Bivin 01: +Change of Heart, -Dimensional Prison
+- 123 Bivin 02: +Tribe-Infecting Virus, -Bottomless Trap Hole
+- 124 Bivin 03: +Snatch Steal, -Dimensional Prison
+- 125 Bivin 04: +Sinister Serpent, -Dimensional Prison
+- 126 Rio 01: +Tribe-Infecting Virus, -Shrink
+- 127 Rio 02: +Confiscation, -Shrink
+- 128 Rio 03: +The Forceful Sentry, -Shrink
+- 129 Rio 04: +Cyber Jar, -Shrink
+- 130 Mathew 01: +Harpie's Feather Duster, -Threatening Roar
+- 131 Mathew 02: +Monster Reborn, -Upstart Goblin
+- 132 Mathew 03: +Mirage of Nightmare, -Upstart Goblin
+- 133 Mathew 04: +Raigeki, -Upstart Goblin
+- 134 Enzo 01: +Crush Card Virus, -Bottomless Trap Hole
+- 135 Enzo 02: +Ring of Destruction, -Dimensional Prison
+- 136 Enzo 03: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 137 Enzo 04: +Snatch Steal, -Dimensional Prison
+- 138 Terence 01: +Graceful Charity, -Dust Tornado
+- 139 Terence 02: +Monster Reborn, -Dust Tornado
+- 140 Terence 03: +Tribe-Infecting Virus, -Dust Tornado
+- 141 Terence 04: +Change of Heart, -Dust Tornado
+- 142 Simon 01: +Change of Heart, -Sakuretsu Armor
+- 143 Simon 02: +Monster Reborn, -Shrink
+- 144 Simon 03: +Dark Hole, -Shrink
+- 145 Simon 04: +Mirage of Nightmare, -Shrink
+- 146 Jaime 01: +Pot of Greed, -Swords of Revealing Light
+- 147 Jaime 02: +Sinister Serpent, -Nobleman of Crossout
 - 148 Jaime 03: +Mirage of Nightmare, -Swords of Revealing Light
-- 149 Jaime 04: +Pot of Greed, -Nobleman of Crossout
-- 150 Syun 01: +Change of Heart, -Shrink
-- 151 Syun 02: +Delinquent Duo, -Shrink
-- 152 Syun 03: +Premature Burial, -Nobleman of Crossout
-- 154 Disa 01: +The Forceful Sentry, -Dust Tornado
-- 155 Disa 02: +Change of Heart, -Enemy Controller
+- 149 Jaime 04: +Chaos Emperor Dragon - Envoy of the End, -Nobleman of Crossout
+- 150 Syun 01: +Mirage of Nightmare, -Dimensional Prison
+- 151 Syun 02: +Change of Heart, -Dimensional Prison
+- 152 Syun 03: +Confiscation, -Dimensional Prison
+- 153 Syun 04: +Graceful Charity, -Dimensional Prison
+- 154 Disa 01: +Monster Reborn, -Enemy Controller
+- 155 Disa 02: +Harpie's Feather Duster, -Enemy Controller
 - 156 Disa 03: +Delinquent Duo, -Dimensional Prison
 - 157 Disa 04: +Raigeki, -Dimensional Prison
-- 158 Masha 01: +Tribe-Infecting Virus, -Shrink
-- 159 Masha 02: +Raigeki, -Lightning Vortex
-- 160 Masha 03: +Premature Burial, -Dimensional Prison
-- 161 Masha 04: +Pot of Greed, -Dust Tornado
-- 162 Rie 01: +Cyber Jar, -Bottomless Trap Hole
-- 163 Rie 02: +The Forceful Sentry, -Bottomless Trap Hole
-- 164 Rie 03: +Crush Card Virus, -Bottomless Trap Hole
-- 166 Jewels 01: +Crush Card Virus, -Shrink
-- 167 Jewels 02: +Imperial Order, -Shrink
-- 168 Jewels 03: +Delinquent Duo, -Shrink
-- 169 Jewels 04: +Mirage of Nightmare, -Shrink
-- 170 Andrea 01: +Graceful Charity, -Shrink
-- 171 Andrea 02: +Monster Reborn, -Rush Recklessly
-- 172 Andrea 03: +The Forceful Sentry, -Shrink
-- 174 Lily 01: +Tribe-Infecting Virus, -Swords of Revealing Light
-- 175 Lily 02: +Graceful Charity, -Swords of Revealing Light
-- 176 Lily 03: +Snatch Steal, -Left Arm of the Forbidden One
-- 178 Maki 01: +Delinquent Duo, -Mystical Space Typhoon
-- 179 Maki 02: +Monster Reborn, -Swords of Revealing Light
-- 180 Maki 03: +Snatch Steal, -Enemy Controller
-- 182 Anca 01: +Snatch Steal, -Sakuretsu Armor
-- 183 Anca 02: +Graceful Charity, -Shrink
-- 184 Anca 03: +Ring of Destruction, -Sakuretsu Armor
-- 185 Anca 04: +Tribe-Infecting Virus, -Sakuretsu Armor
-- 186 Yumi 01: +Dark Hole, -Shrink
-- 187 Yumi 02: +The Forceful Sentry, -Creature Swap
-- 188 Yumi 03: +Monster Reborn, -Upstart Goblin
-- 190 Celia 01: +Delinquent Duo, -Dust Tornado
-- 191 Celia 02: +Tribe-Infecting Virus, -Dust Tornado
-- 192 Celia 03: +Snatch Steal, -Dust Tornado
-- 194 Rei 01: +Pot of Greed, -Shrink
-- 195 Rei 02: +Graceful Charity, -Amazoness Blowpiper
-- 196 Rei 03: +Mirage of Nightmare, -Dimensional Prison
-- 198 Kaia 01: +Delinquent Duo, -Bottomless Trap Hole
-- 199 Kaia 02: +Ring of Destruction, -Bottomless Trap Hole
-- 200 Kaia 03: +Premature Burial, -Scapegoat
-- 202 Maia 01: +Mirage of Nightmare, -Threatening Roar
-- 203 Maia 02: +Graceful Charity, -Swords of Revealing Light
-- 204 Maia 03: +Pot of Greed, -Threatening Roar
-- 205 Maia 04: +Monster Reborn, -Swords of Revealing Light
-- 206 Maci 01: +Imperial Order, -Lightning Vortex
-- 207 Maci 02: +Tribe-Infecting Virus, -Bottomless Trap Hole
-- 208 Maci 03: +Delinquent Duo, -Bottomless Trap Hole
-- 209 Maci 04: +Dark Hole, -Bottomless Trap Hole
-- 210 Nataly 01: +Black Luster Soldier - Envoy of the Beginning, -Enemy Controller
-- 211 Nataly 02: +Crush Card Virus, -Swords of Revealing Light
-- 212 Nataly 03: +Tribe-Infecting Virus, -Enemy Controller
-- 214 Kami 01: +Premature Burial, -Upstart Goblin
-- 215 Kami 02: +Graceful Charity, -Shrink
-- 216 Kami 03: +Raigeki, -Upstart Goblin
-- 217 Kami 04: +Delinquent Duo, -Upstart Goblin
-- 218 Wisteria 01: +Mirage of Nightmare, -Bottomless Trap Hole
+- 158 Masha 01: +Monster Reborn, -Bottomless Trap Hole
+- 159 Masha 02: +Snatch Steal, -Dust Tornado
+- 160 Masha 03: +Tribe-Infecting Virus, -Dust Tornado
+- 161 Masha 04: +Ring of Destruction, -Dimensional Prison
+- 162 Rie 01: +Cyber Jar, -Lightning Vortex
+- 163 Rie 02: +Delinquent Duo, -Bottomless Trap Hole
+- 164 Rie 03: +Painful Choice, -Mystical Space Typhoon
+- 165 Rie 04: +Chaos Emperor Dragon - Envoy of the End, -Mystical Space Typhoon
+- 166 Jewels 01: +Black Luster Soldier - Envoy of the Beginning, -Shrink
+- 167 Jewels 02: +Pot of Greed, -Shrink
+- 168 Jewels 03: +Chaos Emperor Dragon - Envoy of the End, -Shrink
+- 169 Jewels 04: +Tribe-Infecting Virus, -Shrink
+- 170 Andrea 01: +Raigeki, -Upstart Goblin
+- 171 Andrea 02: +Black Luster Soldier - Envoy of the Beginning, -Upstart Goblin
+- 172 Andrea 03: +Snatch Steal, -Vortex Trooper
+- 173 Andrea 04: +Cyber Jar, -Upstart Goblin
+- 174 Lily 01: +Confiscation, -Mystical Space Typhoon
+- 175 Lily 02: +Imperial Order, -Enemy Controller
+- 176 Lily 03: +Premature Burial, -Enemy Controller
+- 177 Lily 04: +Snatch Steal, -Upstart Goblin
+- 178 Maki 01: +Delinquent Duo, -Threatening Roar
+- 179 Maki 02: +Confiscation, -Enemy Controller
+- 180 Maki 03: +Tribe-Infecting Virus, -Enemy Controller
+- 181 Maki 04: +Pot of Greed, -Enemy Controller
+- 182 Anca 01: +Raigeki, -Sakuretsu Armor
+- 183 Anca 02: +Pot of Greed, -Sakuretsu Armor
+- 184 Anca 03: +Snatch Steal, -Sakuretsu Armor
+- 185 Anca 04: +Harpie's Feather Duster, -Sakuretsu Armor
+- 186 Yumi 01: +Raigeki, -Enemy Controller
+- 187 Yumi 02: +Black Luster Soldier - Envoy of the Beginning, -Enemy Controller
+- 188 Yumi 03: +Graceful Charity, -Enemy Controller
+- 189 Yumi 04: +Monster Reborn, -Enemy Controller
+- 190 Celia 01: +Change of Heart, -Upstart Goblin
+- 191 Celia 02: +Dark Hole, -Mystical Space Typhoon
+- 192 Celia 03: +Monster Reborn, -Dimensional Prison
+- 193 Celia 04: +Raigeki, -Enemy Controller
+- 194 Rei 01: +The Forceful Sentry, -Book of Moon
+- 195 Rei 02: +Harpie's Feather Duster, -Dust Tornado
+- 196 Rei 03: +Graceful Charity, -Dimensional Prison
+- 197 Rei 04: +Premature Burial, -Bottomless Trap Hole
+- 198 Kaia 01: +Mirage of Nightmare, -Dimensional Prison
+- 199 Kaia 02: +Pot of Greed, -Bottomless Trap Hole
+- 200 Kaia 03: +Graceful Charity, -Bottomless Trap Hole
+- 201 Kaia 04: +Premature Burial, -Dust Tornado
+- 202 Maia 01: +Tribe-Infecting Virus, -Dust Tornado
+- 203 Maia 02: +Crush Card Virus, -Bottomless Trap Hole
+- 204 Maia 03: +Ring of Destruction, -Threatening Roar
+- 205 Maia 04: +Change of Heart, -Bottomless Trap Hole
+- 206 Maci 01: +Cyber Jar, -Dimensional Prison
+- 207 Maci 02: +Ring of Destruction, -Bottomless Trap Hole
+- 208 Maci 03: +Change of Heart, -Dimensional Prison
+- 209 Maci 04: +Dark Hole, -Dust Tornado
+- 210 Nataly 01: +Crush Card Virus, -Bottomless Trap Hole
+- 211 Nataly 02: +Ring of Destruction, -Bottomless Trap Hole
+- 212 Nataly 03: +Dark Hole, -Dimensional Prison
+- 213 Nataly 04: +Monster Reborn, -Dimensional Prison
+- 214 Kami 01: +Dark Hole, -Upstart Goblin
+- 215 Kami 02: +Pot of Greed, -Upstart Goblin
+- 216 Kami 03: +Monster Reborn, -Upstart Goblin
+- 217 Kami 04: +Ring of Destruction, -Upstart Goblin
+- 218 Wisteria 01: +Crush Card Virus, -Dimensional Prison
 - 219 Wisteria 02: +Pot of Greed, -Bottomless Trap Hole
-- 220 Wisteria 03: +Graceful Charity, -Bottomless Trap Hole
-- 221 Wisteria 04: +Confiscation, -Bottomless Trap Hole
-- 222 Cherry 01: +Ring of Destruction, -Smashing Ground
-- 223 Cherry 02: +Raigeki, -Swords of Revealing Light
-- 224 Cherry 03: +Monster Reborn, -Swords of Revealing Light
-- 225 Cherry 04: +Cyber Jar, -Enemy Controller
-- 226 Yuma 01: +Confiscation, -Dimensional Prison
-- 227 Yuma 02: +Raigeki, -Dimensional Prison
-- 228 Yuma 03: +Dark Hole, -Mystical Space Typhoon
-- 229 Yuma 04: +Harpie's Feather Duster, -Mystical Space Typhoon
-- 230 Odelia 01: +The Forceful Sentry, -Enemy Controller
-- 231 Odelia 02: +Crush Card Virus, -Creature Swap
-- 232 Odelia 03: +Delinquent Duo, -Compulsory Evacuation Device
-- 234 Tasha 01: +Change of Heart, -Dimensional Prison
-- 235 Tasha 02: +Monster Reborn, -Dimensional Prison
-- 236 Tasha 03: +Raigeki, -Swords of Revealing Light
-- 238 Rayna 01: +Pot of Greed, -Smashing Ground
-- 239 Rayna 02: +Tribe-Infecting Virus, -Mystical Space Typhoon
-- 240 Rayna 03: +Black Luster Soldier - Envoy of the Beginning, -Swords of Revealing Light
-- 242 Bright 01: +Ring of Destruction, -Smashing Ground
-- 243 Bright 02: +Pot of Greed, -Smashing Ground
+- 220 Wisteria 03: +Dark Hole, -Bottomless Trap Hole
+- 221 Wisteria 04: +Tribe-Infecting Virus, -Compulsory Evacuation Device
+- 222 Cherry 01: +Harpie's Feather Duster, -Compulsory Evacuation Device
+- 223 Cherry 02: +Premature Burial, -Compulsory Evacuation Device
+- 224 Cherry 03: +Dark Hole, -Compulsory Evacuation Device
+- 225 Cherry 04: +Black Luster Soldier - Envoy of the Beginning, -Enemy Controller
+- 226 Yuma 01: +Raigeki, -Dimensional Prison
+- 227 Yuma 02: +Dark Hole, -Dimensional Prison
+- 228 Yuma 03: +Delinquent Duo, -Mystical Space Typhoon
+- 229 Yuma 04: +The Forceful Sentry, -Mystical Space Typhoon
+- 230 Odelia 01: +Graceful Charity, -Bottomless Trap Hole
+- 231 Odelia 02: +Confiscation, -Mystical Space Typhoon
+- 232 Odelia 03: +Crush Card Virus, -Bottomless Trap Hole
+- 233 Odelia 04: +Snatch Steal, -Bottomless Trap Hole
+- 234 Tasha 01: +Harpie's Feather Duster, -Dimensional Prison
+- 235 Tasha 02: +Ring of Destruction, -Dimensional Prison
+- 236 Tasha 03: +Dark Hole, -Dimensional Prison
+- 237 Tasha 04: +Painful Choice, -Dimensional Prison
+- 238 Rayna 01: +Delinquent Duo, -Creature Swap
+- 239 Rayna 02: +Harpie's Feather Duster, -Dimensional Prison
+- 240 Rayna 03: +Monster Reborn, -Smashing Ground
+- 241 Rayna 04: +Premature Burial, -Bottomless Trap Hole
+- 242 Bright 01: +Ring of Destruction, -Threatening Roar
+- 243 Bright 02: +Pot of Greed, -Threatening Roar
 - 244 Bright 03: +Monster Reborn, -Threatening Roar
 - 245 Bright 04: +Graceful Charity, -Threatening Roar
-- 246 Ida 01: +Crush Card Virus, -Bottomless Trap Hole
-- 247 Ida 02: +Ring of Destruction, -Shrink
-- 248 Ida 03: +Painful Choice, -Creature Swap
-- 249 Ida 04: +Sinister Serpent, -Creature Swap
-- 250 Nadia 01: +Premature Burial, -Shrink
-- 251 Nadia 02: +Delinquent Duo, -Shrink
-- 252 Nadia 03: +Chaos Emperor Dragon - Envoy of the End, -Bottomless Trap Hole
-- 254 Reyna 01: +Raigeki, -Dimensional Prison
-- 255 Reyna 02: +Ring of Destruction, -Dust Tornado
-- 256 Reyna 03: +Change of Heart, -Bottomless Trap Hole
-- 257 Reyna 04: +Crush Card Virus, -Dust Tornado
-- 258 Maggie 01: +Painful Choice, -Shrink
-- 259 Maggie 02: +Dark Hole, -Magic Cylinder
-- 260 Maggie 03: +Monster Reborn, -Shrink
-- 261 Maggie 04: +Chaos Emperor Dragon - Envoy of the End, -Shrink
-- 262 Hana 01: +Imperial Order, -Enemy Controller
-- 263 Hana 02: +Pot of Greed, -Shrink
-- 264 Hana 03: +Harpie's Feather Duster, -Rush Recklessly
-- 266 Cali 01: +Cyber Jar, -Dimensional Prison
-- 267 Cali 02: +Confiscation, -Dimensional Prison
-- 268 Cali 03: +Change of Heart, -Dimensional Prison
-- 269 Cali 04: +Snatch Steal, -Dimensional Prison
-- 270 Naomi 01: +Mirage of Nightmare, -Card Trooper
-- 271 Naomi 02: +Premature Burial, -Card Trooper
-- 272 Naomi 03: +Cyber Jar, -Threatening Roar
-- 273 Naomi 04: +Imperial Order, -Magic Cylinder
-- 274 Moses 01: +Graceful Charity, -Swords of Revealing Light
-- 275 Moses 02: +Pot of Greed, -Book of Moon
-- 276 Moses 03: +Snatch Steal, -Mystical Space Typhoon
-- 278 Ivan 01: +Monster Reborn, -Swords of Revealing Light
-- 279 Ivan 02: +Pot of Greed, -Crystal Beast Ruby Carbuncle
-- 280 Ivan 03: +Dark Hole, -Mystical Space Typhoon
-- 281 Ivan 04: +Mirage of Nightmare, -Mystical Space Typhoon
-- 282 Giry 01: +Raigeki, -Swords of Revealing Light
-- 283 Giry 02: +Pot of Greed, -Rush Recklessly
-- 284 Giry 03: +Tribe-Infecting Virus, -Swords of Revealing Light
-- 286 Michael 01: +Ring of Destruction, -Lightning Vortex
-- 287 Michael 02: +Crush Card Virus, -Lightning Vortex
-- 288 Michael 03: +Mirage of Nightmare, -Swords of Revealing Light
-- 289 Michael 04: +Pot of Greed, -Swords of Revealing Light
-- 290 Taku 01: +Sinister Serpent, -Upstart Goblin
-- 291 Taku 02: +Monster Reborn, -Upstart Goblin
-- 292 Taku 03: +Ring of Destruction, -Magic Cylinder
-- 294 Bawnji 01: +Change of Heart, -Shrink
-- 295 Bawnji 02: +Delinquent Duo, -Swords of Revealing Light
-- 296 Bawnji 03: +Imperial Order, -Swords of Revealing Light
-- 297 Bawnji 04: +Mirage of Nightmare, -Shrink
-- 298 Walter 01: +Pot of Greed, -Bottomless Trap Hole
-- 299 Walter 02: +Harpie's Feather Duster, -Enemy Controller
-- 300 Walter 03: +Cyber Jar, -Book of Moon
-- 301 Walter 04: +Snatch Steal, -Dimensional Prison
-- 302 Hayden 01: +Delinquent Duo, -Mystical Space Typhoon
-- 303 Hayden 02: +Premature Burial, -Bottomless Trap Hole
-- 304 Hayden 03: +Confiscation, -Mystical Space Typhoon
-- 306 Zanny 01: +Raigeki, -Dust Tornado
-- 307 Zanny 02: +Premature Burial, -Mystical Space Typhoon
-- 308 Zanny 03: +Change of Heart, -Swords of Revealing Light
-- 309 Zanny 04: +Crush Card Virus, -Creature Swap
-- 310 Nathan 01: +Snatch Steal, -Compulsory Evacuation Device
-- 311 Nathan 02: +Harpie's Feather Duster, -Compulsory Evacuation Device
-- 312 Nathan 03: +Tribe-Infecting Virus, -Creature Swap
-- 314 Daisy 01: +Dark Hole, -Swords of Revealing Light
-- 315 Daisy 02: +Tribe-Infecting Virus, -Swords of Revealing Light
-- 316 Daisy 03: +Raigeki, -Dimensional Prison
-- 317 Daisy 04: +Premature Burial, -Mystical Space Typhoon
-- 318 Edith 01: +Harpie's Feather Duster, -Lightning Vortex
-- 319 Edith 02: +Change of Heart, -Lightning Vortex
-- 320 Edith 03: +Mirage of Nightmare, -Swords of Revealing Light
-- 321 Edith 04: +Ring of Destruction, -Bottomless Trap Hole
-- 322 Mint 01: +The Forceful Sentry, -Creature Swap
-- 323 Mint 02: +Snatch Steal, -Creature Swap
-- 324 Mint 03: +Pot of Greed, -Swords of Revealing Light
-- 326 Lara 01: +Painful Choice, -Creature Swap
-- 327 Lara 02: +Cyber Jar, -Swords of Revealing Light
-- 328 Lara 03: +Raigeki, -Dimensional Prison
-- 329 Lara 04: +Monster Reborn, -Dimensional Prison
-- 330 Olivia 01: +Monster Reborn, -Waboku
-- 331 Olivia 02: +Ring of Destruction, -Swords of Revealing Light
-- 332 Olivia 03: +Delinquent Duo, -Swords of Revealing Light
-- 333 Olivia 04: +Dark Hole, -Upstart Goblin
-- 334 Nadine 01: +Snatch Steal, -Lightning Vortex
-- 335 Nadine 02: +Graceful Charity, -Lightning Vortex
-- 336 Nadine 03: +Cyber Jar, -Swords of Revealing Light
-- 338 Sara 01: +Imperial Order, -Swords of Revealing Light
-- 339 Sara 02: +Ring of Destruction, -Naturia Mosquito
-- 340 Sara 03: +Delinquent Duo, -Swords of Revealing Light
-- 342 Pearl 01: +Harpie's Feather Duster, -Book of Moon
-- 343 Pearl 02: +Delinquent Duo, -Swords of Revealing Light
-- 344 Pearl 03: +Monster Reborn, -Dimensional Prison
-- 345 Pearl 04: +Dark Hole, -Upstart Goblin
-- 346 Emma 01: +Monster Reborn, -Mystical Space Typhoon
-- 347 Emma 02: +Dark Hole, -Swords of Revealing Light
-- 348 Emma 03: +The Forceful Sentry, -Bottomless Trap Hole
-- 350 Alice 01: +Pot of Greed, -Swords of Revealing Light
-- 351 Alice 02: +Graceful Charity, -Lightning Vortex
-- 352 Alice 03: +Tribe-Infecting Virus, -Swords of Revealing Light
-- 354 Dean 11: +Crush Card Virus, -Mystical Space Typhoon
-- 355 Dean 12: +Mirage of Nightmare, -Mystical Space Typhoon
-- 356 Dean 13: +Dark Hole, -Mystical Space Typhoon
-- 357 Dean 14: +Raigeki, -Mystical Space Typhoon
-- 358 Wade 11: +Ring of Destruction, -Book of Moon
-- 359 Wade 12: +Pot of Greed, -Book of Moon
-- 360 Wade 13: +Mirage of Nightmare, -Book of Moon
-- 361 Wade 14: +Graceful Charity, -Book of Moon
-- 362 Dean 11: +Snatch Steal, -Mystical Space Typhoon
-- 363 Dean 12: +Pot of Greed, -Mystical Space Typhoon
-- 364 Dean 13: +Ring of Destruction, -Mystical Space Typhoon
-- 365 Dean 14: +Harpie's Feather Duster, -Mystical Space Typhoon
-- 366 Jack Atlas 11: +Premature Burial, -Bottomless Trap Hole
-- 367 Jack Atlas 12: +Tribe-Infecting Virus, -Mystical Space Typhoon
-- 368 Jack Atlas 13: +The Forceful Sentry, -Mystical Space Typhoon
-- 369 Jack Atlas 14: +Imperial Order, -Dust Tornado
-- 370 Wade 11: +Monster Reborn, -Book of Moon
-- 371 Wade 12: +Graceful Charity, -Book of Moon
-- 372 Wade 13: +Ring of Destruction, -Book of Moon
-- 373 Wade 14: +Ring of Destruction, -Book of Moon
-- 374 Maia 11: +Pot of Greed, -Swords of Revealing Light
-- 375 Maia 12: +Graceful Charity, -Swords of Revealing Light
-- 376 Maia 13: +Monster Reborn, -Swords of Revealing Light
-- 377 Maia 14: +Monster Reborn, -Swords of Revealing Light
-- 378 Lazar 11: +Snatch Steal, -Creature Swap
-- 379 Lazar 12: +Confiscation, -Creature Swap
-- 380 Lazar 13: +Black Luster Soldier - Envoy of the Beginning, -Creature Swap
-- 381 Lazar 14: +Delinquent Duo, -Creature Swap
-- 382 Jumbo 01: +Tribe-Infecting Virus, -Arcana Force 0 - The Fool
-- 383 Jumbo 02: +Ring of Destruction, -Arcana Force 0 - The Fool
-- 384 Jumbo 03: +Graceful Charity, -Dust Tornado
-- 385 Jumbo 04: +Painful Choice, -Dust Tornado
-- 386 Ryusei 01: +Cyber Jar, -Dimensional Prison
-- 388 Ryusei 03: +Delinquent Duo, -Lightning Vortex
-- 389 Ryusei 04: +Imperial Order, -Lightning Vortex
-- 390 King Jyaku 01: +Tribe-Infecting Virus, -Bottomless Trap Hole
-- 391 King Jyaku 02: +Premature Burial, -Dimensional Prison
-- 392 King Jyaku 03: +Crush Card Virus, -Mystical Space Typhoon
-- 393 King Jyaku 04: +Sinister Serpent, -Mystical Space Typhoon
-- 394 Duelua 01: +Pot of Greed, -Sakuretsu Armor
-- 395 Duelua 02: +Change of Heart, -Sakuretsu Armor
-- 396 Duelua 03: +The Forceful Sentry, -Dimensional Prison
-- 397 Duelua 04: +Delinquent Duo, -Dimensional Prison
-- 398 Dueluka 01: +Graceful Charity, -Sakuretsu Armor
-- 399 Dueluka 02: +Pot of Greed, -Sakuretsu Armor
-- 400 Dueluka 03: +Painful Choice, -Threatening Roar
-- 401 Dueluka 04: +Cyber Jar, -Dimensional Prison
-- 402 Nanosa 01: +Graceful Charity, -Giant Trunade
-- 403 Nanosa 02: +Painful Choice, -Giant Trunade
-- 404 Nanosa 03: +Snatch Steal, -Giant Trunade
-- 405 Nanosa 04: +Delinquent Duo, -Giant Trunade
-
-## Re-picked (owner: "magician of faith and witch is too fair as well")
-- 016 Crow 03: Witch of the Black Forest -> Snatch Steal
-- 043 Carly Carmine 02: Magician of Faith -> Snatch Steal
-- 053 Tetsu Trudge 04: Witch of the Black Forest -> Cyber Jar
-- 071 Primo 02: Magician of Faith -> Mirage of Nightmare
-- 102 Lioside 01: Magician of Faith -> Dark Hole
-- 141 Terence 04: Magician of Faith -> Graceful Charity
-- 152 Syun 03: Magician of Faith -> Premature Burial
-- 164 Rie 03: Witch of the Black Forest -> Crush Card Virus
-- 169 Jewels 04: Magician of Faith -> Mirage of Nightmare
-- 174 Lily 01: Magician of Faith -> Tribe-Infecting Virus
-- 208 Maci 03: Magician of Faith -> Delinquent Duo
-- 246 Ida 01: Witch of the Black Forest -> Crush Card Virus
-- 250 Nadia 01: Magician of Faith -> Premature Burial
-- 254 Reyna 01: Witch of the Black Forest -> Raigeki
-- 261 Maggie 04: Magician of Faith -> Chaos Emperor Dragon - Envoy of the End
-- 287 Michael 02: Witch of the Black Forest -> Crush Card Virus
-- 379 Lazar 12: Witch of the Black Forest -> Confiscation
-
-## Run 15:32: 1 The Forceful Sentry, 1 Change of Heart
-
-- 002 Yusei Fudo 01: +The Forceful Sentry, -Scapegoat
-- 018 Akiza Izinski 01: +Change of Heart, -Mystical Space Typhoon
+- 246 Ida 01: +Change of Heart, -Creature Swap
+- 247 Ida 02: +Ring of Destruction, -Dust Tornado
+- 248 Ida 03: +Crush Card Virus, -Dimensional Prison
+- 249 Ida 04: +Tribe-Infecting Virus, -Dust Tornado
+- 250 Nadia 01: +Snatch Steal, -Compulsory Evacuation Device
+- 251 Nadia 02: +Crush Card Virus, -Lightning Vortex
+- 252 Nadia 03: +Painful Choice, -Lightning Vortex
+- 253 Nadia 04: +Pot of Greed, -Compulsory Evacuation Device
+- 254 Reyna 01: +Snatch Steal, -Dimensional Prison
+- 255 Reyna 02: +Dark Hole, -Dimensional Prison
+- 256 Reyna 03: +Painful Choice, -Bottomless Trap Hole
+- 257 Reyna 04: +Sinister Serpent, -Creature Swap
+- 258 Maggie 01: +Harpie's Feather Duster, -Shrink
+- 259 Maggie 02: +Monster Reborn, -Shrink
+- 260 Maggie 03: +Dark Hole, -Shrink
+- 261 Maggie 04: +Mirage of Nightmare, -Shrink
+- 262 Hana 01: +Delinquent Duo, -Card Trooper
+- 263 Hana 02: +Black Luster Soldier - Envoy of the Beginning, -Card Trooper
+- 264 Hana 03: +Dark Hole, -Card Trooper
+- 265 Hana 04: +Chaos Emperor Dragon - Envoy of the End, -Card Trooper
+- 266 Cali 01: +Tribe-Infecting Virus, -Dimensional Prison
+- 267 Cali 02: +Raigeki, -Dimensional Prison
+- 268 Cali 03: +Pot of Greed, -Dust Tornado
+- 269 Cali 04: +Delinquent Duo, -Dimensional Prison
+- 270 Naomi 01: +Raigeki, -Threatening Roar
+- 271 Naomi 02: +Monster Reborn, -Threatening Roar
+- 272 Naomi 03: +Delinquent Duo, -Card Trooper
+- 273 Naomi 04: +Confiscation, -Card Trooper
+- 274 Moses 01: +Snatch Steal, -Dust Tornado
+- 275 Moses 02: +Change of Heart, -Book of Moon
+- 276 Moses 03: +Mirage of Nightmare, -Bottomless Trap Hole
+- 277 Moses 04: +Crush Card Virus, -Dimensional Prison
+- 278 Ivan 01: +Harpie's Feather Duster, -Mystical Space Typhoon
+- 279 Ivan 02: +Delinquent Duo, -Mystical Space Typhoon
+- 280 Ivan 03: +Snatch Steal, -Mystical Space Typhoon
+- 281 Ivan 04: +Tribe-Infecting Virus, -Mystical Space Typhoon
+- 282 Giry 01: +Dark Hole, -Upstart Goblin
+- 283 Giry 02: +Mirage of Nightmare, -Upstart Goblin
+- 284 Giry 03: +Confiscation, -Upstart Goblin
+- 285 Giry 04: +The Forceful Sentry, -Upstart Goblin
+- 286 Michael 01: +Tribe-Infecting Virus, -Threatening Roar
+- 287 Michael 02: +Ring of Destruction, -Threatening Roar
+- 288 Michael 03: +Snatch Steal, -Card Trooper
+- 289 Michael 04: +Graceful Charity, -Card Trooper
+- 290 Taku 01: +Raigeki, -Dust Tornado
+- 291 Taku 02: +Painful Choice, -Bottomless Trap Hole
+- 292 Taku 03: +The Forceful Sentry, -Book of Moon
+- 293 Taku 04: +Ring of Destruction, -Bottomless Trap Hole
+- 294 Bawnji 01: +Ring of Destruction, -Dimensional Prison
+- 295 Bawnji 02: +Monster Reborn, -Dimensional Prison
+- 296 Bawnji 03: +Raigeki, -Dimensional Prison
+- 297 Bawnji 04: +Premature Burial, -Dimensional Prison
+- 298 Walter 01: +Harpie's Feather Duster, -Dimensional Prison
+- 299 Walter 02: +Raigeki, -Bottomless Trap Hole
+- 300 Walter 03: +Monster Reborn, -Book of Moon
+- 301 Walter 04: +Ring of Destruction, -Dimensional Prison
+- 302 Hayden 01: +Ring of Destruction, -Dimensional Prison
+- 303 Hayden 02: +Premature Burial, -Dimensional Prison
+- 304 Hayden 03: +Painful Choice, -Dimensional Prison
+- 305 Hayden 04: +Graceful Charity, -Dimensional Prison
+- 306 Zanny 01: +Confiscation, -Dimensional Prison
+- 307 Zanny 02: +Raigeki, -Dimensional Prison
+- 308 Zanny 03: +Snatch Steal, -Dust Tornado
+- 309 Zanny 04: +Black Luster Soldier - Envoy of the Beginning, -Bottomless Trap Hole
+- 310 Nathan 01: +The Forceful Sentry, -Dimensional Prison
+- 311 Nathan 02: +Raigeki, -Dimensional Prison
+- 312 Nathan 03: +Harpie's Feather Duster, -Dimensional Prison
+- 313 Nathan 04: +Mirage of Nightmare, -Dimensional Prison
+- 314 Daisy 01: +Cyber Jar, -Upstart Goblin
+- 315 Daisy 02: +Raigeki, -Scapegoat
+- 316 Daisy 03: +Change of Heart, -Dimensional Prison
+- 317 Daisy 04: +The Forceful Sentry, -Upstart Goblin
+- 318 Edith 01: +Imperial Order, -Upstart Goblin
+- 319 Edith 02: +Chaos Emperor Dragon - Envoy of the End, -Upstart Goblin
+- 320 Edith 03: +Graceful Charity, -Giant Trunade
+- 321 Edith 04: +Change of Heart, -Upstart Goblin
+- 322 Mint 01: +Chaos Emperor Dragon - Envoy of the End, -Dimensional Prison
+- 323 Mint 02: +The Forceful Sentry, -Dimensional Prison
+- 324 Mint 03: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 325 Mint 04: +Tribe-Infecting Virus, -Dimensional Prison
+- 326 Lara 01: +Snatch Steal, -Dust Tornado
+- 327 Lara 02: +Premature Burial, -Bottomless Trap Hole
+- 328 Lara 03: +Painful Choice, -Dust Tornado
+- 329 Lara 04: +Crush Card Virus, -Dimensional Prison
+- 330 Olivia 01: +Tribe-Infecting Virus, -Upstart Goblin
+- 331 Olivia 02: +Premature Burial, -Dust Tornado
+- 332 Olivia 03: +Change of Heart, -Threatening Roar
+- 333 Olivia 04: +Graceful Charity, -Enemy Controller
+- 334 Nadine 01: +Pot of Greed, -Enemy Controller
+- 335 Nadine 02: +Premature Burial, -Mystical Space Typhoon
+- 336 Nadine 03: +Monster Reborn, -Enemy Controller
+- 337 Nadine 04: +Graceful Charity, -Enemy Controller
+- 338 Sara 01: +Graceful Charity, -Enemy Controller
+- 339 Sara 02: +Dark Hole, -Mystical Space Typhoon
+- 340 Sara 03: +Raigeki, -Dimensional Prison
+- 341 Sara 04: +Tribe-Infecting Virus, -Mystical Space Typhoon
+- 342 Pearl 01: +Snatch Steal, -Dimensional Prison
+- 343 Pearl 02: +Delinquent Duo, -Upstart Goblin
+- 344 Pearl 03: +Harpie's Feather Duster, -Dimensional Prison
+- 345 Pearl 04: +Pot of Greed, -Upstart Goblin
+- 346 Emma 01: +Delinquent Duo, -Dimensional Prison
+- 347 Emma 02: +Sinister Serpent, -Bottomless Trap Hole
+- 348 Emma 03: +Chaos Emperor Dragon - Envoy of the End, -Bottomless Trap Hole
+- 349 Emma 04: +Ring of Destruction, -Dimensional Prison
+- 350 Alice 01: +Graceful Charity, -Book of Moon
+- 351 Alice 02: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 352 Alice 03: +Painful Choice, -Dimensional Prison
+- 353 Alice 04: +Monster Reborn, -Book of Moon
+- 354 Dean 11: +Dark Hole, -Dimensional Prison
+- 355 Dean 12: +Delinquent Duo, -Shrink
+- 356 Dean 13: +Pot of Greed, -Dimensional Prison
+- 357 Dean 14: +Sinister Serpent, -Dimensional Prison
+- 358 Wade 11: +Painful Choice, -Upstart Goblin
+- 359 Wade 12: +Graceful Charity, -Bottomless Trap Hole
+- 360 Wade 13: +Monster Reborn, -Dimensional Prison
+- 361 Wade 14: +Pot of Greed, -Bottomless Trap Hole
+- 362 Dean 11: +Premature Burial, -Dimensional Prison
+- 363 Dean 12: +Monster Reborn, -Dimensional Prison
+- 364 Dean 13: +Harpie's Feather Duster, -Dimensional Prison
+- 365 Dean 14: +Graceful Charity, -Dimensional Prison
+- 366 Jack Atlas 11: +Painful Choice, -Dust Tornado
+- 367 Jack Atlas 12: +Tribe-Infecting Virus, -Dust Tornado
+- 368 Jack Atlas 13: +Black Luster Soldier - Envoy of the Beginning, -Upstart Goblin
+- 369 Jack Atlas 14: +Pot of Greed, -Dimensional Prison
+- 370 Wade 11: +Tribe-Infecting Virus, -Dimensional Prison
+- 371 Wade 12: +Black Luster Soldier - Envoy of the Beginning, -Book of Moon
+- 372 Wade 13: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 373 Wade 14: +Mirage of Nightmare, -Mirror Force
+- 374 Maia 11: +Painful Choice, -Bottomless Trap Hole
+- 375 Maia 12: +Graceful Charity, -Book of Moon
+- 376 Maia 13: +Delinquent Duo, -Mystical Space Typhoon
+- 377 Maia 14: +Mirage of Nightmare, -Dust Tornado
+- 378 Lazar 11: +Harpie's Feather Duster, -Dimensional Prison
+- 379 Lazar 12: +Confiscation, -Dimensional Prison
+- 380 Lazar 13: +Delinquent Duo, -Dimensional Prison
+- 381 Lazar 14: +Raigeki, -Dimensional Prison
+- 382 Jumbo 01: +Harpie's Feather Duster, -Dimensional Prison
+- 383 Jumbo 02: +Dark Hole, -Dimensional Prison
+- 384 Jumbo 03: +Monster Reborn, -Dimensional Prison
+- 385 Jumbo 04: +Cyber Jar, -Bottomless Trap Hole
+- 386 Ryusei 01: +Painful Choice, -Enemy Controller
+- 387 Ryusei 02: +Raigeki, -Enemy Controller
+- 388 Ryusei 03: +Delinquent Duo, -Dimensional Prison
+- 389 Ryusei 04: +Pot of Greed, -Lightning Vortex
+- 390 King Jyaku 01: +The Forceful Sentry, -Dust Tornado
+- 391 King Jyaku 02: +Ring of Destruction, -Dimensional Prison
+- 392 King Jyaku 03: +Mirage of Nightmare, -Mystical Space Typhoon
+- 393 King Jyaku 04: +Monster Reborn, -Mystical Space Typhoon
+- 394 Duelua 01: +Dark Hole, -Dimensional Prison
+- 395 Duelua 02: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 396 Duelua 03: +Sinister Serpent, -Dimensional Prison
+- 397 Duelua 04: +Ring of Destruction, -Dimensional Prison
+- 398 Dueluka 01: +Harpie's Feather Duster, -Dimensional Prison
+- 399 Dueluka 02: +Pot of Greed, -Threatening Roar
+- 400 Dueluka 03: +Painful Choice, -Dimensional Prison
+- 401 Dueluka 04: +Dark Hole, -Dimensional Prison
+- 402 Nanosa 01: +Dark Hole, -Magic Cylinder
+- 403 Nanosa 02: +Graceful Charity, -Threatening Roar
+- 404 Nanosa 03: +Tribe-Infecting Virus, -Giant Trunade
+- 405 Nanosa 04: +Black Luster Soldier - Envoy of the Beginning, -Magic Cylinder

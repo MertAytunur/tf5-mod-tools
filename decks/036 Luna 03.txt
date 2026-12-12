@@ -1,63 +1,64 @@
 # RCP036 - Luna 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 1 at ELCQ23A by Xico (https://formatlibrary.com/decks/32686, Format Library)
 
 [main]  # 40 cards
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+6558 Gorz the Emissary of Darkness
 7574 Honest
 7574 Honest
-8294 Sunlight Unicorn
-8294 Sunlight Unicorn
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7595 Ryko, Lightsworn Hunter
 4924 Shining Angel
 4924 Shining Angel
 4924 Shining Angel
-9103 Wattkiwi
-9103 Wattkiwi
-9103 Wattkiwi
-9106 Wattsquirrel
-9106 Wattsquirrel
-5200 Spirit of the Breeze
-5200 Spirit of the Breeze
-8292 Kuribon
-8293 Sunny Pixie
-4320 Horn of the Unicorn
-8339 Emergency Assistance
+7050 Nova Summoner
+7050 Nova Summoner
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+6390 Cyber Dragon
+6390 Cyber Dragon
+7413 Cyber Valley
+5824 Freed the Brave Wanderer
+5328 Reinforcement of the Army
+4803 Brain Control
+4817 Mind Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4936 Luminous Spark
-4936 Luminous Spark
-4818 Scapegoat
-5357 Cestus of Dagla
-5357 Cestus of Dagla
-4910 Giant Trunade
-5350 Emergency Provisions
-5350 Emergency Provisions
-5125 Solemn Wishes
-5125 Solemn Wishes
-5114 Torrential Tribute
-4887 Mirror Force
-4956 Ceasefire
-5994 Draining Shield
-5433 Mirage of Nightmare
-5124 Magic Cylinder
-7053 Aegis of Gaia
+4988 Dust Tornado
 4989 Call of the Haunted
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4913 Cyber Jar
+4887 Mirror Force
+7400 Dimensional Prison
+5914 Compulsory Evacuation Device
+4861 Solemn Judgment
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7372 Light End Dragon
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8333 Ancient Sacred Wyvern
-8975 Wattchimera
-8975 Wattchimera
-8975 Wattchimera
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
 7737 Magical Android
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8333 Ancient Sacred Wyvern
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

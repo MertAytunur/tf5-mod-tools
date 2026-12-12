@@ -1,0 +1,406 @@
+# Every NPC deck an Edison list
+
+- 002 Yusei Fudo 01: Quickdraw Plant (character theme), list 2791
+- 003 Yusei Fudo 02: Quickdraw Plant (character theme), list 34052
+- 004 Yusei Fudo 03: Quickdraw Plant (character theme), list 2128
+- 005 Yusei Fudo 04: Quickdraw Plant (theme 0.74), list 49141
+- 006 Yusei Fudo 11: Quickdraw Plant (character theme), list 50259
+- 007 Yusei Fudo 12: Quickdraw Plant (character theme), list 20776
+- 008 Yusei Fudo 13: Quickdraw Plant (character theme), list 2981
+- 009 Yusei Fudo 14: Quickdraw Plant (character theme), list 2688
+- 010 Jack Atlas 01: Dragon Beat (owner override), list 2221
+- 011 Jack Atlas 02: Dragon Beat (owner override), list 78940
+- 012 Jack Atlas 03: Dragon Beat (owner override), list 2455
+- 013 Jack Atlas 04: Dragon Beat (owner override), list 27768
+- 014 Crow 01: Blackwing (theme 0.28), list 66628
+- 015 Crow 02: Blackwing (character theme), list 68065
+- 016 Crow 03: Blackwing (theme 0.49), list 73741
+- 017 Crow 04: Blackwing (theme 0.62), list 83102
+- 018 Akiza Izinski 01: Amaryllis (owner override), list 1189
+- 019 Akiza Izinski 02: Gigavise (owner override), list 75618
+- 020 Akiza Izinski 03: Gigavise (theme 0.33), list 62349
+- 021 Akiza Izinski 04: Cat Plant (theme 0.35), list 23344
+- 022 Akiza Izinski 11: Cat Plant (owner override), list 3547
+- 023 Akiza Izinski 12: Amaryllis (owner override), list 39652
+- 024 Akiza Izinski 13: TeleDAD (theme 0.29), list 75585
+- 025 Akiza Izinski 14: TeleDAD (theme 0.29), list 46614
+- 026 Leo 01: Machina Gadget (owner override), list 2996
+- 027 Leo 02: Machina Gadget (owner override), list 42885
+- 028 Leo 03: Machina Gadget (owner override), list 67575
+- 029 Leo 04: Machina Gadget (owner override), list 47916
+- 030 Leo 11: Machina Gadget (owner override), list 1243
+- 031 Leo 12: Machina Gadget (owner override), list 1219
+- 032 Leo 13: Machina Gadget (owner override), list 25391
+- 033 Leo 14: Machina Gadget (owner override), list 58597
+- 034 Luna 01: Fairy (owner override), list 885
+- 035 Luna 02: Lightsworn Fairy (owner override), list 41581
+- 036 Luna 03: Fairy (owner override), list 32686
+- 037 Luna 04: Lightsworn Fairy (owner override), list 85583
+- 038 Luna 11: Fairy (owner override), list 66630
+- 039 Luna 12: Lightsworn Fairy (owner override), list 84945
+- 040 Luna 13: Fairy (owner override), list 2790
+- 041 Luna 14: Lightsworn Fairy (owner override), list 21359
+- 042 Carly Carmine 01: Dragon Turbo (variety), list 35655
+- 043 Carly Carmine 02: Dragon Turbo (variety), list 53753
+- 044 Carly Carmine 03: Dragon Turbo (variety), list 29182
+- 045 Carly Carmine 04: Dragon Turbo (variety), list 74819
+- 046 Mina Simington 01: Lightsworn (theme 0.73), list 68089
+- 047 Mina Simington 02: Lightsworn (character theme), list 2683
+- 048 Mina Simington 03: Lightsworn (character theme), list 39883
+- 049 Mina Simington 04: Phantom Turbo (theme 0.35), list 1206
+- 050 Tetsu Trudge 01: Flamvell (variety), list 22361
+- 051 Tetsu Trudge 02: Flamvell (variety), list 35664
+- 052 Tetsu Trudge 03: Flamvell (variety), list 27781
+- 053 Tetsu Trudge 04: Flamvell (variety), list 22361
+- 054 Lazar 01: Diva Hero Beat (variety), list 28319
+- 055 Lazar 02: Diva Hero Beat (variety), list 27827
+- 056 Lazar 03: Diva Hero Beat (variety), list 28676
+- 057 Lazar 04: Diva Hero Beat (variety), list 47766
+- 058 Vizor 01: Gadget (character theme), list 45692
+- 059 Vizor 02: Gadget (character theme), list 35510
+- 060 Vizor 03: Gadget (theme 0.46), list 45692
+- 061 Vizor 04: Gadget (character theme), list 2982
+- 062 Sherry LeBlanc 01: Tethys Turbo (character theme), list 73834
+- 063 Sherry LeBlanc 02: Tethys Turbo (character theme), list 73834
+- 064 Sherry LeBlanc 03: Fairy (theme 0.29), list 89252
+- 065 Sherry LeBlanc 04: Tethys Turbo (theme 0.45), list 73834
+- 066 Kalin Kessler 01: Jinzo Machina (variety), list 84232
+- 067 Kalin Kessler 02: Jinzo Machina (variety), list 60934
+- 068 Kalin Kessler 03: Jinzo Machina (variety), list 89294
+- 069 Kalin Kessler 04: Jinzo Machina (variety), list 68038
+- 070 Primo 01: Machina Control (variety), list 58192
+- 071 Primo 02: Machina Control (variety), list 47894
+- 072 Primo 03: Machina Control (variety), list 21288
+- 073 Primo 04: Machina Control (variety), list 47917
+- 074 Lester 01: Monster Mash (variety), list 85517
+- 075 Lester 02: Monster Mash (variety), list 87771
+- 076 Lester 03: Monster Mash (variety), list 89742
+- 077 Lester 04: Monster Mash (variety), list 47897
+- 078 Jakob 01: Plant Frog (variety), list 36064
+- 079 Jakob 02: Plant Frog (variety), list 36066
+- 080 Jakob 03: Plant Frog (variety), list 39231
+- 081 Jakob 04: Plant Frog (variety), list 36607
+- 082 Jack Atlas 11: Dragon Beat (owner override), list 20313
+- 083 Jack Atlas 12: Dragon Beat (owner override), list 1565
+- 084 Jack Atlas 13: Dragon Beat (owner override), list 42887
+- 085 Jack Atlas 14: Dragon Beat (owner override), list 19381
+- 086 yobi 01: Quickdraw Plant (character theme), list 2222
+- 087 yobi 02: Quickdraw Plant (character theme), list 2822
+- 088 yobi 03: Quickdraw Plant (character theme), list 73852
+- 089 yobi 04: Quickdraw Plant (theme 0.74), list 2821
+- 090 Mimicry 01: Gadget (theme 0.29), list 35510
+- 091 Mimicry 02: Zombie (theme 0.38), list 32211
+- 092 Mimicry 03: Hero Beat (theme 0.39), list 24370
+- 093 Mimicry 04: Hero Beat (theme 0.39), list 21290
+- 094 Georg 01: Cat Control (theme 0.28), list 27787
+- 095 Georg 02: Cat Control (theme 0.28), list 2983
+- 096 Georg 03: Cat Plant (theme 0.35), list 27785
+- 097 Georg 04: Cat Plant (theme 0.37), list 28053
+- 098 Hose 01: Evil Hero (character theme), list 25230
+- 099 Hose 02: Evil Hero (character theme), list 3688
+- 100 Hose 03: Evil Hero (theme 0.26), list 3681
+- 101 Hose 04: Evil Hero (theme 0.30), list 25230
+- 102 Lioside 01: Ancient Gear Machina (theme 0.44), list 46655
+- 103 Lioside 02: Ancient Gear Machina (character theme), list 67931
+- 104 Lioside 03: Ancient Gear Machina (theme 0.70), list 89295
+- 105 Lioside 04: Ancient Gear Machina (theme 0.64), list 89471
+- 106 Dean 01: Gladiator Beast (theme 0.35), list 2442
+- 107 Dean 02: Gladiator Beast (character theme), list 51731
+- 108 Dean 03: Gladiator Beast (theme 0.70), list 68937
+- 109 Dean 04: Gladiator Beast (theme 0.74), list 87757
+- 110 Wade 01: Diva Hero (variety), list 21029
+- 111 Wade 02: Diva Hero (variety), list 32272
+- 112 Wade 03: Tethys Turbo (theme 0.29), list 73834
+- 113 Wade 04: Tethys Turbo (theme 0.34), list 73834
+- 114 Gillian 01: Twilight (variety), list 68191
+- 115 Gillian 02: Twilight (variety), list 83232
+- 116 Gillian 03: Twilight (variety), list 89855
+- 117 Gillian 04: Twilight (variety), list 68191
+- 118 KENYoU 01: Vayu Control (variety), list 5767
+- 119 KENYoU 02: Vayu Control (variety), list 67936
+- 120 KENYoU 03: Vayu Control (variety), list 67933
+- 121 KENYoU 04: Vayu Control (variety), list 67932
+- 122 Bivin 01: Vayu Turbo (variety), list 60919
+- 123 Bivin 02: Vayu Turbo (variety), list 68910
+- 124 Bivin 03: Vayu Turbo (variety), list 77372
+- 125 Bivin 04: Vayu Turbo (variety), list 89175
+- 126 Rio 01: Anti-Meta Stun (theme 0.39), list 23172
+- 127 Rio 02: Anti-Meta Stun (character theme), list 23172
+- 128 Rio 03: Anti-Meta Stun (theme 0.49), list 23172
+- 129 Rio 04: Anti-Meta Stun (theme 0.50), list 23172
+- 130 Mathew 01: Gigavise (variety), list 53755
+- 131 Mathew 02: Gigavise (variety), list 60936
+- 132 Mathew 03: Gigavise (variety), list 68110
+- 133 Mathew 04: Gigavise (variety), list 84319
+- 134 Enzo 01: Cat Control (variety), list 2990
+- 135 Enzo 02: Cat Control (variety), list 39636
+- 136 Enzo 03: Cat Control (variety), list 83230
+- 137 Enzo 04: Cat Control (variety), list 68315
+- 138 Terence 01: Gemini Beat (character theme), list 31569
+- 139 Terence 02: Gemini Beat (character theme), list 31569
+- 140 Terence 03: Gemini Beat (theme 0.31), list 31569
+- 141 Terence 04: Gemini Beat (theme 0.45), list 31569
+- 142 Simon 01: Macro Stun (theme 0.30), list 28478
+- 143 Simon 02: Anti-Meta Stun (theme 0.26), list 23172
+- 144 Simon 03: Anti-Meta Stun (theme 0.50), list 23172
+- 145 Simon 04: Anti-Meta Stun (theme 0.60), list 23172
+- 146 Jaime 01: Alien (theme 0.34), list 1207
+- 147 Jaime 02: Alien (theme 0.31), list 6610
+- 148 Jaime 03: Alien (theme 0.47), list 1207
+- 149 Jaime 04: Alien (theme 0.50), list 6610
+- 150 Syun 01: Hero Beat (variety), list 925
+- 151 Syun 02: Hero Beat (variety), list 28337
+- 152 Syun 03: Hero Beat (variety), list 30966
+- 153 Syun 04: Hero Beat (variety), list 37637
+- 154 Disa 01: Diva Frog (character theme), list 65778
+- 155 Disa 02: Diva Frog (theme 0.30), list 75612
+- 156 Disa 03: Macro Monarch (theme 0.30), list 17143
+- 157 Disa 04: Macro Monarch (theme 0.37), list 17143
+- 158 Masha 01: Dragon Beat (character theme), list 2455
+- 159 Masha 02: Dragon Beat (character theme), list 30046
+- 160 Masha 03: Dragon Beat (theme 0.28), list 39268
+- 161 Masha 04: Dragon Beat (theme 0.28), list 2221
+- 162 Rie 01: Amaryllis (variety), list 60924
+- 163 Rie 02: Amaryllis (variety), list 31231
+- 164 Rie 03: Amaryllis (variety), list 27495
+- 165 Rie 04: Amaryllis (variety), list 68102
+- 166 Jewels 01: Anti-Meta Stun (character theme), list 23172
+- 167 Jewels 02: Anti-Meta Stun (character theme), list 23172
+- 168 Jewels 03: Anti-Meta Stun (character theme), list 23172
+- 169 Jewels 04: Anti-Meta Stun (character theme), list 23172
+- 170 Andrea 01: Dragon Turbo (variety), list 28052
+- 171 Andrea 02: Dragon Turbo (variety), list 37297
+- 172 Andrea 03: Dragon Turbo (variety), list 79115
+- 173 Andrea 04: Dragon Turbo (variety), list 68086
+- 174 Lily 01: Frog Monarch (variety), list 67568
+- 175 Lily 02: Frog Monarch (variety), list 34940
+- 176 Lily 03: Frog Monarch (variety), list 47914
+- 177 Lily 04: Frog Monarch (variety), list 89756
+- 178 Maki 01: Diva Frog (character theme), list 74816
+- 179 Maki 02: Diva Frog (character theme), list 79552
+- 180 Maki 03: Diva Frog (character theme), list 20283
+- 181 Maki 04: Diva Frog (character theme), list 83443
+- 182 Anca 01: Macro Stun (theme 0.28), list 28685
+- 183 Anca 02: Macro Stun (character theme), list 28685
+- 184 Anca 03: Macro Stun (theme 0.62), list 28478
+- 185 Anca 04: Macro Stun (theme 0.61), list 28685
+- 186 Yumi 01: Frog Monarch (character theme), list 56125
+- 187 Yumi 02: Frog Monarch (character theme), list 27990
+- 188 Yumi 03: Frog Monarch (theme 0.28), list 42880
+- 189 Yumi 04: Frog Monarch (character theme), list 67616
+- 190 Celia 01: Hero Frog (variety), list 39441
+- 191 Celia 02: Hero Frog (variety), list 68109
+- 192 Celia 03: Hero Frog (variety), list 63409
+- 193 Celia 04: Hero Frog (variety), list 89005
+- 194 Rei 01: Flamvell Zombie (variety), list 4607
+- 195 Rei 02: Flamvell Zombie (variety), list 28406
+- 196 Rei 03: Chaos Hero (theme 0.26), list 5677
+- 197 Rei 04: Flamvell Zombie (variety), list 20656
+- 198 Kaia 01: TeleDAD (character theme), list 63431
+- 199 Kaia 02: Vaskii Turbo (theme 0.29), list 37385
+- 200 Kaia 03: TeleDAD (character theme), list 47851
+- 201 Kaia 04: TeleDAD (character theme), list 68091
+- 202 Maia 01: Diva Hero Zombie (variety), list 17118
+- 203 Maia 02: Diva Hero Zombie (variety), list 2502
+- 204 Maia 03: Chain Burn (theme 0.27), list 35668
+- 205 Maia 04: Diva Hero Zombie (variety), list 67927
+- 206 Maci 01: Machina Control (variety), list 47245
+- 207 Maci 02: Machina Control (variety), list 32688
+- 208 Maci 03: Machina Control (variety), list 83186
+- 209 Maci 04: Machina Control (variety), list 43380
+- 210 Nataly 01: Vayu Turbo (variety), list 60425
+- 211 Nataly 02: Vayu Turbo (variety), list 65862
+- 212 Nataly 03: Vayu Turbo (variety), list 72283
+- 213 Nataly 04: Vayu Turbo (variety), list 85616
+- 214 Kami 01: Fish Control (theme 0.32), list 27236
+- 215 Kami 02: Fish Control (character theme), list 27236
+- 216 Kami 03: Fish Control (theme 0.45), list 27236
+- 217 Kami 04: Fish Control (theme 0.39), list 27236
+- 218 Wisteria 01: Zombie TeleDAD (variety), list 30036
+- 219 Wisteria 02: Zombie TeleDAD (variety), list 46708
+- 220 Wisteria 03: Zombie TeleDAD (variety), list 32505
+- 221 Wisteria 04: Zombie TeleDAD (variety), list 32715
+- 222 Cherry 01: Ancient Gear Machina (character theme), list 19392
+- 223 Cherry 02: Ancient Gear Machina (character theme), list 73073
+- 224 Cherry 03: Ancient Gear Machina (theme 0.28), list 20654
+- 225 Cherry 04: Mausoleum Frog (theme 0.26), list 28304
+- 226 Yuma 01: Ocean Control (theme 0.33), list 79612
+- 227 Yuma 02: Hero Beat (theme 0.70), list 28050
+- 228 Yuma 03: Fusion Gate Hero (theme 0.29), list 20305
+- 229 Yuma 04: Fusion Gate Hero (theme 0.26), list 20305
+- 230 Odelia 01: Zombie TeleDAD (character theme), list 73023
+- 231 Odelia 02: Zombie TeleDAD (character theme), list 5744
+- 232 Odelia 03: Zombie TeleDAD (character theme), list 75594
+- 233 Odelia 04: Zombie TeleDAD (character theme), list 31279
+- 234 Tasha 01: Six Samurai (theme 0.50), list 41615
+- 235 Tasha 02: Six Samurai (theme 0.39), list 41615
+- 236 Tasha 03: Six Samurai (character theme), list 41615
+- 237 Tasha 04: Six Samurai (character theme), list 41615
+- 238 Rayna 01: Fairy (variety), list 45702
+- 239 Rayna 02: Fairy (variety), list 25394
+- 240 Rayna 03: Fairy (variety), list 27217
+- 241 Rayna 04: Fairy (variety), list 68153
+- 242 Bright 01: Chain Burn (character theme), list 35668
+- 243 Bright 02: Chain Burn (character theme), list 35668
+- 244 Bright 03: Chain Burn (theme 0.52), list 35668
+- 245 Bright 04: Chain Burn (theme 0.65), list 35668
+- 246 Ida 01: Zombie (theme 0.29), list 875
+- 247 Ida 02: Zombie (character theme), list 35658
+- 248 Ida 03: Zombie (theme 0.34), list 2690
+- 249 Ida 04: Zombie (theme 0.39), list 35658
+- 250 Nadia 01: Jinzo Machina (variety), list 78931
+- 251 Nadia 02: Jinzo Machina (variety), list 84937
+- 252 Nadia 03: Jinzo Machina (variety), list 85534
+- 253 Nadia 04: Jinzo Machina (variety), list 89865
+- 254 Reyna 01: Zombie (theme 0.37), list 2690
+- 255 Reyna 02: Diva Zombie (theme 0.57), list 17149
+- 256 Reyna 03: Zombie (theme 0.65), list 27833
+- 257 Reyna 04: Zombie (theme 0.64), list 875
+- 258 Maggie 01: Anti-Meta Stun (character theme), list 23172
+- 259 Maggie 02: Anti-Meta Stun (character theme), list 23172
+- 260 Maggie 03: Anti-Meta Stun (character theme), list 23172
+- 261 Maggie 04: Anti-Meta Stun (theme 0.26), list 23172
+- 262 Hana 01: Flamvell Lightsworn (character theme), list 34067
+- 263 Hana 02: Flamvell Lightsworn (character theme), list 34067
+- 264 Hana 03: Flamvell Lightsworn (character theme), list 34067
+- 265 Hana 04: Flamvell Lightsworn (character theme), list 34067
+- 266 Cali 01: Gadget (theme 0.46), list 2982
+- 267 Cali 02: Gadget (theme 0.58), list 2982
+- 268 Cali 03: Machina Gadget (theme 0.44), list 73090
+- 269 Cali 04: Machina Gadget (theme 0.48), list 83179
+- 270 Naomi 01: Lightsworn (theme 0.33), list 68233
+- 271 Naomi 02: Lightsworn (theme 0.36), list 89193
+- 272 Naomi 03: Lightsworn Fairy (theme 0.60), list 33006
+- 273 Naomi 04: Lightsworn Fairy (theme 0.74), list 21320
+- 274 Moses 01: Diva Zombie (variety), list 37371
+- 275 Moses 02: Diva Zombie (variety), list 1513
+- 276 Moses 03: Diva Zombie (variety), list 22343
+- 277 Moses 04: Diva Zombie (variety), list 73950
+- 278 Ivan 01: Fusion Gate Hero (character theme), list 20305
+- 279 Ivan 02: Fusion Gate Hero (character theme), list 20305
+- 280 Ivan 03: Fusion Gate Hero (theme 0.28), list 20305
+- 281 Ivan 04: Fusion Gate Hero (theme 0.27), list 20305
+- 282 Giry 01: Gigavise (variety), list 81932
+- 283 Giry 02: Gigavise (variety), list 68112
+- 284 Giry 03: Gigavise (variety), list 84966
+- 285 Giry 04: Gigavise (variety), list 63845
+- 286 Michael 01: Lightsworn Fairy (variety), list 75588
+- 287 Michael 02: Lightsworn Fairy (variety), list 85015
+- 288 Michael 03: Lightsworn Fairy (variety), list 20277
+- 289 Michael 04: Lightsworn Fairy (variety), list 25226
+- 290 Taku 01: Diva Hero Zombie (variety), list 6665
+- 291 Taku 02: Diva Hero Zombie (variety), list 35660
+- 292 Taku 03: Diva Hero Zombie (variety), list 1760
+- 293 Taku 04: Diva Hero Zombie (variety), list 29185
+- 294 Bawnji 01: Hero Beat (variety), list 27830
+- 295 Bawnji 02: Hero Beat (variety), list 22756
+- 296 Bawnji 03: Hero Beat (variety), list 30328
+- 297 Bawnji 04: Hero Beat (variety), list 32723
+- 298 Walter 01: X-Saber (theme 0.31), list 50713
+- 299 Walter 02: X-Saber (character theme), list 18283
+- 300 Walter 03: X-Saber (theme 0.35), list 49435
+- 301 Walter 04: X-Saber (theme 0.45), list 50713
+- 302 Hayden 01: Blackwing (variety), list 68234
+- 303 Hayden 02: Blackwing (variety), list 67547
+- 304 Hayden 03: Blackwing (variety), list 73069
+- 305 Hayden 04: Blackwing (variety), list 78809
+- 306 Zanny 01: Cat Control (variety), list 68315
+- 307 Zanny 02: Cat Control (variety), list 30352
+- 308 Zanny 03: Cat Control (variety), list 28689
+- 309 Zanny 04: Cat Control (variety), list 2129
+- 310 Nathan 01: Diva Hero Beat (variety), list 73097
+- 311 Nathan 02: Diva Hero Beat (variety), list 49131
+- 312 Nathan 03: Diva Hero Beat (variety), list 27234
+- 313 Nathan 04: Diva Hero Beat (variety), list 32729
+- 314 Daisy 01: Frog Control (variety), list 84940
+- 315 Daisy 02: Frog Control (variety), list 87773
+- 316 Daisy 03: Dragon Beat (theme 0.30), list 73105
+- 317 Daisy 04: Frog Control (variety), list 79564
+- 318 Edith 01: Dragon Turbo (variety), list 1819
+- 319 Edith 02: Dragon Turbo (variety), list 36059
+- 320 Edith 03: Dragon Turbo (variety), list 66948
+- 321 Edith 04: Dragon Turbo (variety), list 53756
+- 322 Mint 01: Flamvell (variety), list 17134
+- 323 Mint 02: Flamvell (variety), list 3725
+- 324 Mint 03: Flamvell (variety), list 2985
+- 325 Mint 04: Flamvell (variety), list 17134
+- 326 Lara 01: Diva Zombie (character theme), list 27777
+- 327 Lara 02: Diva Zombie (character theme), list 886
+- 328 Lara 03: Diva Zombie (theme 0.35), list 25223
+- 329 Lara 04: Diva Zombie (theme 0.31), list 25400
+- 330 Olivia 01: Diva Frog (character theme), list 66941
+- 331 Olivia 02: Diva Frog (character theme), list 71497
+- 332 Olivia 03: Diva Frog (character theme), list 2523
+- 333 Olivia 04: Diva Frog (theme 0.37), list 47840
+- 334 Nadine 01: Frog Monarch (variety), list 31235
+- 335 Nadine 02: Frog Monarch (variety), list 72275
+- 336 Nadine 03: Frog Monarch (variety), list 36843
+- 337 Nadine 04: Frog Monarch (variety), list 50255
+- 338 Sara 01: Hero Frog (variety), list 32502
+- 339 Sara 02: Hero Frog (variety), list 41697
+- 340 Sara 03: Hero Frog (variety), list 55283
+- 341 Sara 04: Hero Frog (variety), list 80909
+- 342 Pearl 01: Ojama (character theme), list 19887
+- 343 Pearl 02: Ojama (character theme), list 78659
+- 344 Pearl 03: Ojama (theme 0.52), list 19887
+- 345 Pearl 04: Ojama (theme 0.54), list 78659
+- 346 Emma 01: Machina Control (variety), list 46665
+- 347 Emma 02: Machina Control (variety), list 27232
+- 348 Emma 03: Machina Control (variety), list 47231
+- 349 Emma 04: Machina Control (variety), list 47893
+- 350 Alice 01: Twilight (variety), list 939
+- 351 Alice 02: Twilight (variety), list 2993
+- 352 Alice 03: Twilight (variety), list 89813
+- 353 Alice 04: Twilight (variety), list 939
+- 354 Dean 11: Gladiator Beast (character theme), list 89006
+- 355 Dean 12: Gladiator Beast (character theme), list 39884
+- 356 Dean 13: Gladiator Beast (character theme), list 68372
+- 357 Dean 14: Gladiator Beast (character theme), list 81930
+- 358 Wade 11: Diva Hero (variety), list 1221
+- 359 Wade 12: Diva Hero (variety), list 27494
+- 360 Wade 13: Diva Hero (variety), list 30362
+- 361 Wade 14: Diva Hero (variety), list 59012
+- 362 Dean 11: Gladiator Beast (character theme), list 73737
+- 363 Dean 12: Gladiator Beast (character theme), list 36063
+- 364 Dean 13: Gladiator Beast (character theme), list 67569
+- 365 Dean 14: Gladiator Beast (character theme), list 83185
+- 366 Jack Atlas 11: Dragon Beat (owner override), list 42887
+- 367 Jack Atlas 12: Dragon Beat (owner override), list 27768
+- 368 Jack Atlas 13: Dragon Beat (owner override), list 34076
+- 369 Jack Atlas 14: Dragon Beat (owner override), list 20313
+- 370 Wade 11: Diva Hero (variety), list 66930
+- 371 Wade 12: Diva Hero (variety), list 25385
+- 372 Wade 13: Diva Hero (variety), list 61313
+- 373 Wade 14: Diva Hero (variety), list 41077
+- 374 Maia 11: Diva Hero Zombie (variety), list 42906
+- 375 Maia 12: Diva Hero Zombie (variety), list 23347
+- 376 Maia 13: Diva Hero Zombie (variety), list 21318
+- 377 Maia 14: Diva Hero Zombie (variety), list 5773
+- 378 Lazar 11: Diva Hero Beat (variety), list 31003
+- 379 Lazar 12: Diva Hero Beat (variety), list 32529
+- 380 Lazar 13: Diva Hero Beat (variety), list 47505
+- 381 Lazar 14: Diva Hero Beat (variety), list 32018
+- 382 Jumbo 01: Vayu Turbo (variety), list 58604
+- 383 Jumbo 02: Vayu Turbo (variety), list 64159
+- 384 Jumbo 03: Vayu Turbo (variety), list 70432
+- 385 Jumbo 04: Vayu Turbo (variety), list 79130
+- 386 Ryusei 01: Hero Frog (character theme), list 29618
+- 387 Ryusei 02: Hero Frog (character theme), list 40336
+- 388 Ryusei 03: Hero Frog (character theme), list 53862
+- 389 Ryusei 04: Hero Frog (character theme), list 68190
+- 390 King Jyaku 01: Dragon Beat (theme 0.36), list 39268
+- 391 King Jyaku 02: Dragon Beat (theme 0.33), list 19381
+- 392 King Jyaku 03: Assault Turbo (theme 0.55), list 24435
+- 393 King Jyaku 04: Assault Turbo (theme 0.55), list 63490
+- 394 Duelua 01: Blackwing (character theme), list 68559
+- 395 Duelua 02: Blackwing (character theme), list 66927
+- 396 Duelua 03: Blackwing (theme 0.64), list 71488
+- 397 Duelua 04: Blackwing (theme 0.64), list 75580
+- 398 Dueluka 01: Lightsworn (character theme), list 80898
+- 399 Dueluka 02: Lightsworn (character theme), list 83424
+- 400 Dueluka 03: Lightsworn (theme 0.95), list 20657
+- 401 Dueluka 04: Lightsworn (theme 0.95), list 80898
+- 402 Nanosa 01: Lightsworn (character theme), list 55242
+- 403 Nanosa 02: Lightsworn (character theme), list 70437
+- 404 Nanosa 03: Lightsworn (character theme), list 4629
+- 405 Nanosa 04: Lightsworn (character theme), list 55242

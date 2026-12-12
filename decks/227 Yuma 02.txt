@@ -1,6 +1,6 @@
 # RCP227 - Yuma 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Hero Beat, place 1 at GLAD01 by Alison (https://formatlibrary.com/decks/21290, Format Library)
+# Edison list: Hero Beat, place 3 at BCS12 by Heretic (https://formatlibrary.com/decks/28050, Format Library)
 
 [main]  # 40 cards
 6390 Cyber Dragon
@@ -13,9 +13,10 @@
 6784 Elemental Hero Stratos
 7574 Honest
 7574 Honest
+4597 Morphing Jar
 6770 Neo-Spacian Grand Mole
 8263 Snowman Eater
-8263 Snowman Eater
+5432 Book of Moon
 6672 E - Emergency Call
 6672 E - Emergency Call
 6672 E - Emergency Call
@@ -23,7 +24,6 @@
 8490 Gemini Spark
 8490 Gemini Spark
 8490 Gemini Spark
-4891 Heavy Storm
 6432 Miracle Fusion
 6432 Miracle Fusion
 6432 Miracle Fusion
@@ -35,16 +35,17 @@
 5914 Compulsory Evacuation Device
 7400 Dimensional Prison
 7400 Dimensional Prison
-4343 Raigeki
+4342 Dark Hole
 7637 Hero Blast
 7637 Hero Blast
-4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5740 Skill Drain
 4861 Solemn Judgment
 8609 Starlight Road
 5114 Torrential Tribute
-5446 Trap Dustshoot
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
 6396 Cyber Twin Dragon
@@ -54,11 +55,10 @@
 8122 Elemental Hero Gaia
 8122 Elemental Hero Gaia
 8122 Elemental Hero Gaia
+6990 Elemental Hero Grand Neos
 7301 Superalloy Beast Raptinus
 7552 Ally of Justice Catastor
-7548 Brionac, Dragon of the Ice Barrier
-7736 Goyo Guardian
-7737 Magical Android
+7734 Stardust Dragon
 7734 Stardust Dragon
 
 [side]  # 0 cards

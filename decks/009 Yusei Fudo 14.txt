@@ -1,63 +1,64 @@
 # RCP009 - Yusei Fudo 14
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Quickdraw Plant, place 1 at YRS43 by JainaEgo (https://formatlibrary.com/decks/2688, Format Library)
 
 [main]  # 40 cards
-6390 Cyber Dragon
-6390 Cyber Dragon
-8954 Scrap Golem
-8954 Scrap Golem
-9101 Scrap Soldier
-6400 Summoner Monk
-8950 Scrap Chimera
-8950 Scrap Chimera
-8950 Scrap Chimera
-8952 Scrap Beast
-8952 Scrap Beast
-8952 Scrap Beast
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 6939 Card Trooper
-8951 Scrap Goblin
-8951 Scrap Goblin
-7849 Plaguespreader Zombie
-7701 Quillbolt Hedgehog
-9102 Scrap Searcher
-9102 Scrap Searcher
-8440 Level Eater
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-8978 Scrapyard
-8978 Scrapyard
-8978 Scrapyard
-9126 Scrap Lube
-9126 Scrap Lube
-8979 Scrapstorm
-8979 Scrapstorm
-8979 Scrapstorm
-4817 Mind Control
-4803 Brain Control
+6980 D.D. Crow
+6980 D.D. Crow
+6654 Dandylion
+6654 Dandylion
+8005 Debris Dragon
+8005 Debris Dragon
+6558 Gorz the Emissary of Darkness
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+8089 Tragoedia
+7893 Tytannial, Princess of Camellias
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+5432 Book of Moon
+4907 The Forceful Sentry
+7868 Charge of the Light Brigade
 5127 Cold Wave
-4861 Solemn Judgment
-5914 Compulsory Evacuation Device
-4898 Snatch Steal
-5114 Torrential Tribute
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
 4887 Mirror Force
-4989 Call of the Haunted
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-9121 Scrap Twin Dragon
-9121 Scrap Twin Dragon
-9121 Scrap Twin Dragon
-8732 Trishula, Dragon of the Ice barrier
-7698 Colossal Fighter
-8974 Scrap Dragon
-8974 Scrap Dragon
-8974 Scrap Dragon
-8578 Naturia Landoise
-7898 Black Rose Dragon
-7736 Goyo Guardian
-8260 Naturia Barkion
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-7969 Naturia Beast
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+8652 Drill Warrior
+8652 Drill Warrior
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+8581 Junk Archer
+7733 Nitro Warrior
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7897 Turbo Warrior
 
 [side]  # 0 cards

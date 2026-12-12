@@ -1,55 +1,64 @@
 # RCP330 - Olivia 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 5 at IMNCS02 by Drazar (https://formatlibrary.com/decks/66941, Format Library)
 
 [main]  # 40 cards
-8570 Defender of the Ice Barrier
-8570 Defender of the Ice Barrier
-8809 Ronintoadin
-8809 Ronintoadin
-7943 Flip Flop Frog
-7943 Flip Flop Frog
-7602 Unifrog
-7602 Unifrog
-8725 Secret Guards of the Ice Barrier
-8725 Secret Guards of the Ice Barrier
-7529 Cryomancer of the Ice Barrier
-7529 Cryomancer of the Ice Barrier
-8252 Dewdark of the Ice Barrier
-8252 Dewdark of the Ice Barrier
-7788 Dupe Frog
-7788 Dupe Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
 7601 Substitoad
 7601 Substitoad
+7601 Substitoad
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+6424 Des Frog
 6603 Treeborn Frog
 6603 Treeborn Frog
+7602 Unifrog
+7943 Flip Flop Frog
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7687 Junk Synchron
+6558 Gorz the Emissary of Darkness
+6654 Dandylion
+8318 Fishborg Blaster
+4895 Upstart Goblin
+4895 Upstart Goblin
+5660 Tribe-Infecting Virus
+5908 Salvage
+5908 Salvage
+6511 Pot of Avarice
+6511 Pot of Avarice
+4803 Brain Control
+8197 One for One
 4891 Heavy Storm
-5908 Salvage
-5908 Salvage
-7627 Wetlands
-7627 Wetlands
-4818 Scapegoat
-5127 Cold Wave
-6435 Des Croaking
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
-4354 Swords of Revealing Light
-9131 Medallion of the Ice Barrier
-9131 Medallion of the Ice Barrier
-6054 Level Limit - Area B
-5134 Gravity Bind
-5990 Wall of Revealing Light
-7646 Froggy Forcefield
-4886 Waboku
-4842 Monster Reborn
+5236 Foolish Burial
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
+4887 Mirror Force
+5446 Trap Dustshoot
 
-[extra]  # 7 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
+[extra]  # 15 cards
+7987 Armory Arm
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP069 - Kalin Kessler 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Jinzo Machina, place 1 at ELCQ25C by PatrickStar (Top 1) (https://formatlibrary.com/decks/68038, Format Library)
 
 [main]  # 40 cards
-8275 Infernity Destroyer
-8272 Infernity Archfiend
-8272 Infernity Archfiend
-8272 Infernity Archfiend
-7423 Armageddon Knight
-7423 Armageddon Knight
-6400 Summoner Monk
-7561 Dark Grepher
-7561 Dark Grepher
-8740 Stygian Street Patrol
-8740 Stygian Street Patrol
-8443 Infernity Necromancer
-8443 Infernity Necromancer
-8443 Infernity Necromancer
-8790 Infernity Beetle
-8790 Infernity Beetle
-8790 Infernity Beetle
-7849 Plaguespreader Zombie
-8788 Infernity Mirage
-8788 Infernity Mirage
-8823 Infernity Launcher
-8823 Infernity Launcher
-8823 Infernity Launcher
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-5328 Reinforcement of the Army
-7453 Dark Eruption
-7453 Dark Eruption
-4821 Card Destruction
-4910 Giant Trunade
+5655 Breaker the Magical Warrior
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7716 Krebons
+7716 Krebons
+5248 Kycoo the Ghost Destroyer
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8694 Machina Peacekeeper
 7570 Allure of Darkness
-8197 One for One
-8846 Infernity Inferno
-8846 Infernity Inferno
-5914 Compulsory Evacuation Device
-4860 Change of Heart
+4803 Brain Control
+7747 Emergency Teleport
+6782 Future Fusion
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+5129 Limiter Removal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7400 Dimensional Prison
+4844 Pot of Greed
+4887 Mirror Force
+8609 Starlight Road
 5114 Torrential Tribute
-7349 Dark Bribe
-7349 Dark Bribe
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-8817 Infernity Doom Dragon
-7698 Colossal Fighter
-7734 Stardust Dragon
-8604 Hundred Eyes Dragon
-8262 Gungnir, Dragon of the Ice Barrier
-7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
 7552 Ally of Justice Catastor
-8196 Sea Dragon Lord Gishilnodon
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

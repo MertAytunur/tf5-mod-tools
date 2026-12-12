@@ -1,60 +1,64 @@
 # RCP340 - Sara 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at EWCQ10 by 𝑠𝜄𝑏𝜀𝑟𝜄𝛼 (https://formatlibrary.com/decks/55283, Format Library)
 
 [main]  # 40 cards
-9109 Naturia Stag Beetle
-8960 Naturia Bamboo Shoot
-8244 Naturia Cliff
-8244 Naturia Cliff
-8244 Naturia Cliff
-8242 Naturia Dragonfly
-8242 Naturia Dragonfly
-8399 Naturia Horneedle
-8721 Naturia Mantis
-8720 Naturia Stinkbug
-8567 Naturia Butterfly
-8400 Naturia Fruitfly
-8400 Naturia Fruitfly
-8400 Naturia Fruitfly
-8102 Naturia Rosewhip
-8102 Naturia Rosewhip
-8100 Naturia Antjaw
-8103 Naturia Cosmobeet
-7947 Naturia Vein
-7947 Naturia Vein
-7947 Naturia Vein
-8958 Naturia Mosquito
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+7376 Evil Hero Infernal Prodigy
+7258 Evil Hero Malicious Edge
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+6390 Cyber Dragon
+4803 Brain Control
+5505 Enemy Controller
+6672 E - Emergency Call
 4891 Heavy Storm
-4932 Gaia Power
-4932 Gaia Power
-9130 Leodrake's Mane
-9130 Leodrake's Mane
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4909 Mystical Space Typhoon
-7671 Miracle Fertilizer
-5537 Terraforming
-5537 Terraforming
-8982 Naturia Forest
-4910 Giant Trunade
-4901 Delinquent Duo
-8988 Miracle Synchro Fusion
-8988 Miracle Synchro Fusion
-9152 Exterio's Fang
-9152 Exterio's Fang
-5114 Torrential Tribute
+8197 One for One
+5328 Reinforcement of the Army
+5099 Soul Exchange
+7400 Dimensional Prison
+4343 Raigeki
 4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 12 cards
-8727 Naturia Exterio
-8727 Naturia Exterio
-8727 Naturia Exterio
-8578 Naturia Landoise
-8578 Naturia Landoise
-8578 Naturia Landoise
-8260 Naturia Barkion
-8260 Naturia Barkion
-8260 Naturia Barkion
-7969 Naturia Beast
-7969 Naturia Beast
-7969 Naturia Beast
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7696 Junk Warrior
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

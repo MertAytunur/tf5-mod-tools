@@ -1,51 +1,65 @@
 # RCP299 - Walter 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: X-Saber, place 9 at BEAK02 by Kapachi (https://formatlibrary.com/decks/18283, Format Library)
 
-[main]  # 40 cards
-9096 Karakuri Soldier mdl 236 "Nisamu"
-9096 Karakuri Soldier mdl 236 "Nisamu"
-9096 Karakuri Soldier mdl 236 "Nisamu"
-9100 Karakuri Bushi mdl 6318 "Muzanichiha"
-9100 Karakuri Bushi mdl 6318 "Muzanichiha"
-9100 Karakuri Bushi mdl 6318 "Muzanichiha"
-6111 Ninja Grandmaster Sasuke
-6111 Ninja Grandmaster Sasuke
-9098 Karakuri Strategist mdl 248 "Nishipachi"
-9098 Karakuri Strategist mdl 248 "Nishipachi"
-9098 Karakuri Strategist mdl 248 "Nishipachi"
-9099 Karakuri Ninja mdl 339 "Sazank"
-9099 Karakuri Ninja mdl 339 "Sazank"
-9099 Karakuri Ninja mdl 339 "Sazank"
+[main]  # 41 cards
+4915 Giant Rat
+4915 Giant Rat
+6558 Gorz the Emissary of Darkness
+6262 Rescue Cat
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
 4054 Sangan
-4416 Karakuri Spider
-9097 Karakuri Merchant mdl 177 "Inashichi"
-9097 Karakuri Merchant mdl 177 "Inashichi"
-9097 Karakuri Merchant mdl 177 "Inashichi"
-5505 Enemy Controller
-4678 Harpie's Feather Duster
-9124 Golden Gearbox
-9124 Golden Gearbox
-9124 Golden Gearbox
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
+8327 XX-Saber Ragigura
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+5127 Cold Wave
 4891 Heavy Storm
-9125 Karakuri Anatomy
-4909 Mystical Space Typhoon
-9123 Karakuri Showdown Castle
-9123 Karakuri Showdown Castle
-9123 Karakuri Showdown Castle
-5129 Limiter Removal
-9148 Karakuri Trick House
-9148 Karakuri Trick House
-9148 Karakuri Trick House
+4817 Mind Control
+5400 Bottomless Trap Hole
+4343 Raigeki
+7400 Dimensional Prison
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+4887 Mirror Force
+4861 Solemn Judgment
 5114 Torrential Tribute
-9149 Karakuri Klock
-9149 Karakuri Klock
-5857 Zero Gravity
-5857 Zero Gravity
-4989 Call of the Haunted
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 3 cards
-9120 Karakuri Shogun mdl 00 "Burei"
-9120 Karakuri Shogun mdl 00 "Burei"
-9120 Karakuri Shogun mdl 00 "Burei"
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7551 X-Saber Urbellum
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP352 - Alice 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Twilight, place 5 at IMNCS06 by Mamezuku Rai (https://formatlibrary.com/decks/89813, Format Library)
 
 [main]  # 40 cards
-6563 Uria, Lord of Searing Flames
-6563 Uria, Lord of Searing Flames
-6563 Uria, Lord of Searing Flames
+7423 Armageddon Knight
+8011 Blackwing - Gale the Whirlwind
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-6879 Snipe Hunter
-4054 Sangan
-4597 Morphing Jar
-4108 Mask of Darkness
-4108 Mask of Darkness
-4909 Mystical Space Typhoon
-3720 Fallen Paradise
-3720 Fallen Paradise
-4910 Giant Trunade
-5660 Tribe-Infecting Virus
-5234 Embodiment of Apophis
-5234 Embodiment of Apophis
-5234 Embodiment of Apophis
-8357 Imperial Custom
-8357 Imperial Custom
-8357 Imperial Custom
-4993 Mirror Wall
-4993 Mirror Wall
-4993 Mirror Wall
-5935 Zoma the Spirit
-5935 Zoma the Spirit
-5935 Zoma the Spirit
-5445 Needle Wall
-5445 Needle Wall
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-5113 Fairy Box
-5113 Fairy Box
-5113 Fairy Box
-4989 Call of the Haunted
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7570 Allure of Darkness
+4803 Brain Control
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5400 Bottomless Trap Hole
+4911 Painful Choice
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

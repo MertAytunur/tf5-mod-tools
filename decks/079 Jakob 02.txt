@@ -1,48 +1,64 @@
 # RCP079 - Jakob 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Plant Frog, place 3 at BEAK05 by LeoBacca (https://formatlibrary.com/decks/36066, Format Library)
 
 [main]  # 40 cards
-3670 Machine Emperor Grannel ∞
-3665 Machine Emperor Skiel ∞
-3660 Machine Emperor Wisel ∞
-3672 Grannel Attack
-3673 Grannel Guard
-3674 Grannel Carrier
-3671 Grannel Top
-3659 Grand Core
-3659 Grand Core
-3658 Sky Core
-3658 Sky Core
-3667 Skiel Attack
-3668 Skiel Guard
-3669 Skiel Carrier
-3666 Skiel Top
-3657 Wise Core
-3657 Wise Core
-3662 Wisel Attack
-3663 Wisel Guard
-3664 Wisel Carrier
-3661 Wisel Top
-8344 Solidarity
-8344 Solidarity
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7413 Cyber Valley
+6654 Dandylion
+6654 Dandylion
+7788 Dupe Frog
+7788 Dupe Frog
+6558 Gorz the Emissary of Darkness
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7893 Tytannial, Princess of Camellias
+7602 Unifrog
+4803 Brain Control
+5505 Enemy Controller
+5505 Enemy Controller
+5660 Tribe-Infecting Virus
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
 8197 One for One
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
+5099 Soul Exchange
+6619 Karma Cut
 4887 Mirror Force
-3695 Twin Vortex
-3695 Twin Vortex
-3695 Twin Vortex
-5400 Bottomless Trap Hole
-5660 Tribe-Infecting Virus
-3699 Divergence
-3699 Divergence
-4989 Call of the Haunted
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

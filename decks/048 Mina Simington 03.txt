@@ -1,63 +1,64 @@
 # RCP048 - Mina Simington 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn, place 2 at 10FDT by JC00K (https://formatlibrary.com/decks/39883, Format Library)
 
 [main]  # 40 cards
-8089 Tragoedia
-7419 The Dark Creator
-7419 The Dark Creator
-7420 Dark Nephthys
-7562 Darklord Zerato
-7562 Darklord Zerato
-7421 Dark Armed Dragon
-6558 Gorz the Emissary of Darkness
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6753 Destiny Hero - Dasher
-6753 Destiny Hero - Dasher
-7838 Sphere of Chaos
-4930 Mystic Tomato
-4930 Mystic Tomato
-7423 Armageddon Knight
-7423 Armageddon Knight
-6879 Snipe Hunter
-7561 Dark Grepher
-7561 Dark Grepher
-7351 Phantom of Chaos
-4678 Harpie's Feather Duster
-8740 Stygian Street Patrol
-8740 Stygian Street Patrol
-5248 Kycoo the Ghost Destroyer
-5248 Kycoo the Ghost Destroyer
-8709 Genex Ally Birdman
-8709 Genex Ally Birdman
-4054 Sangan
-5526 Spirit Reaper
+6939 Card Trooper
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7796 Aurkus, Lightsworn Druid
+7797 Ehren, Lightsworn Monk
+7594 Lumina, Lightsworn Summoner
 7178 Necro Gardna
-5822 D.D. Scout Plane
-5822 D.D. Scout Plane
-7716 Krebons
-7716 Krebons
-4921 Giant Germ
-4921 Giant Germ
-4921 Giant Germ
 7849 Plaguespreader Zombie
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+7599 Judgment Dragon
+7599 Judgment Dragon
+7574 Honest
+7574 Honest
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+7868 Charge of the Light Brigade
+4821 Card Destruction
+4891 Heavy Storm
+5236 Foolish Burial
+4887 Mirror Force
+6278 Threatening Roar
+6278 Threatening Roar
+4842 Monster Reborn
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-8261 Locomotion R-Genex
-8763 Genex Ally Axel
-7698 Colossal Fighter
-8974 Scrap Dragon
-7371 Dark End Dragon
-7738 Thought Ruler Archfiend
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+8085 Tempest Magician
 7736 Goyo Guardian
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7698 Colossal Fighter
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

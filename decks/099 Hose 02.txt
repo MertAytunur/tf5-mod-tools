@@ -1,63 +1,64 @@
 # RCP099 - Hose 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Evil Hero, place 17 at RBET04 by Zytalos (https://formatlibrary.com/decks/3688, Format Library)
 
 [main]  # 40 cards
 6558 Gorz the Emissary of Darkness
-9114 Delg the Dark Monarch
-5833 Chaos Sorcerer
-7659 Kuraz the Light Monarch
+7258 Evil Hero Malicious Edge
+7258 Evil Hero Malicious Edge
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-6239 Granmarg the Rock Monarch
-6239 Granmarg the Rock Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7117 Raiza the Storm Monarch
-5965 Zaborg the Thunder Monarch
+7516 Caius the Shadow Monarch
+6390 Cyber Dragon
+7706 Big Piece Golem
 6770 Neo-Spacian Grand Mole
-4597 Morphing Jar
-4064 Kuriboh
-6314 Winged Kuriboh
-6314 Winged Kuriboh
-6314 Winged Kuriboh
-6901 Instant Fusion
-6901 Instant Fusion
-6901 Instant Fusion
-4891 Heavy Storm
-6636 The Flute of Summoning Kuriboh
-6636 The Flute of Summoning Kuriboh
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
+8263 Snowman Eater
+8263 Snowman Eater
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+6733 Elemental Hero Ocean
+7376 Evil Hero Infernal Prodigy
+7376 Evil Hero Infernal Prodigy
+7381 Dark Calling
+7381 Dark Calling
+7381 Dark Calling
+6782 Future Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+5328 Reinforcement of the Army
 4803 Brain Control
-7381 Dark Calling
-7381 Dark Calling
-4910 Giant Trunade
-6432 Miracle Fusion
-6432 Miracle Fusion
-9008 Solemn Warning
-9008 Solemn Warning
-9008 Solemn Warning
-4861 Solemn Judgment
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+5432 Book of Moon
 5400 Bottomless Trap Hole
-5835 Black Luster Soldier - Envoy of the Beginning
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4812 Graceful Charity
+4988 Dust Tornado
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
 
 [extra]  # 15 cards
 7261 Evil Hero Dark Gaia
 7261 Evil Hero Dark Gaia
+7380 Evil Hero Malicious Fiend
+7380 Evil Hero Malicious Fiend
 8129 Elemental Hero Absolute Zero
 8129 Elemental Hero Absolute Zero
-8592 Elemental Hero Great Tornado
-8592 Elemental Hero Great Tornado
-8545 Elemental Hero The Shining
-8545 Elemental Hero The Shining
+8129 Elemental Hero Absolute Zero
 8122 Elemental Hero Gaia
 8122 Elemental Hero Gaia
-6535 Elemental Hero Steam Healer
-6535 Elemental Hero Steam Healer
-6657 Elemental Hero Mariner
-6657 Elemental Hero Mariner
-7736 Goyo Guardian
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7806 Elemental Hero Divine Neos
+7732 Multiple Piece Golem
+6990 Elemental Hero Grand Neos
+6731 Elemental Hero Terra Firma
 
 [side]  # 0 cards

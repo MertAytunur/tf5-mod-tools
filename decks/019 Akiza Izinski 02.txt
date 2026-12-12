@@ -1,55 +1,64 @@
 # RCP019 - Akiza Izinski 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gigavise, place 3 at BEAK11 by MagicalMullet (https://formatlibrary.com/decks/75618, Format Library)
 
 [main]  # 40 cards
-8159 Phoenixian Cluster Amaryllis
-8159 Phoenixian Cluster Amaryllis
-9062 Queen Angel of Roses
-9062 Queen Angel of Roses
-8792 Revival Rose
-8792 Revival Rose
-9060 Rose Witch
-9060 Rose Witch
-9060 Rose Witch
-8160 Hedge Guard
-8160 Hedge Guard
 7568 Lonefire Blossom
 7568 Lonefire Blossom
-7872 Wall of Ivy
-7872 Wall of Ivy
-7872 Wall of Ivy
-8161 Evil Thorn
-8161 Evil Thorn
-8161 Evil Thorn
-9095 Glow-Up Bulb
-5236 Foolish Burial
-5433 Mirage of Nightmare
-6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
-5537 Terraforming
-5537 Terraforming
+7427 Gigaplant
+7427 Gigaplant
+7893 Tytannial, Princess of Camellias
+7667 Nettles
+7873 Copy Plant
+7873 Copy Plant
+6654 Dandylion
+6654 Dandylion
+8435 Supervise
+8435 Supervise
+8435 Supervise
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7903 Mark of the Rose
+7903 Mark of the Rose
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+5675 My Body as a Shield
+4891 Heavy Storm
 4910 Giant Trunade
-7904 Black Garden
+5236 Foolish Burial
+4895 Upstart Goblin
+4895 Upstart Goblin
+4678 Harpie's Feather Duster
+5214 Offerings to the Doomed
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+4887 Mirror Force
 4861 Solemn Judgment
-5622 Rivalry of Warlords
-5622 Rivalry of Warlords
-8074 Wall of Thorns
-8074 Wall of Thorns
-8074 Wall of Thorns
-8849 Blossom Bombardment
-7929 Pollinosis
-7929 Pollinosis
-7929 Pollinosis
-7349 Dark Bribe
-7349 Dark Bribe
 
-[extra]  # 7 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8137 Power Tool Dragon
+8137 Power Tool Dragon
 7898 Black Rose Dragon
-8818 Splendid Rose
-8818 Splendid Rose
-8818 Splendid Rose
-7668 Queen of Thorns
-7668 Queen of Thorns
-7668 Queen of Thorns
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+8478 Black Brutdrago
+7549 Mist Wurm
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

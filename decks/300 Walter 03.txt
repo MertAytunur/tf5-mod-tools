@@ -30,7 +30,7 @@
 4803 Brain Control
 5432 Book of Moon
 5432 Book of Moon
-4913 Cyber Jar
+4842 Monster Reborn
 4909 Mystical Space Typhoon
 4910 Giant Trunade
 5127 Cold Wave

@@ -1,56 +1,64 @@
 # RCP310 - Nathan 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero Beat, place 4 at EWCQ12 by BANDI.91 (https://formatlibrary.com/decks/73097, Format Library)
 
 [main]  # 40 cards
-8110 Mist Valley Apex Avian
-9169 Windaar, Sage of Gusto
-6184 Roc from the Valley of Haze
-7957 Mist Valley Executor
-9166 Gusto Thunbolt
-9166 Gusto Thunbolt
-9168 Caam, Serenity of Gusto
-9168 Caam, Serenity of Gusto
-7816 Mist Condor
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-8109 Mist Valley Falcon
-8109 Mist Valley Falcon
-9164 Gusto Gulldo
-7531 Mist Valley Shaman
-7530 Mist Valley Thunderbird
-7530 Mist Valley Thunderbird
-9167 Winda, Priestess of Gusto
-7817 Mist Valley Windmaster
-7956 Mist Valley Baby Roc
-9165 Gusto Egul
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6390 Cyber Dragon
+7574 Honest
+7574 Honest
+6558 Gorz the Emissary of Darkness
+8186 Spined Gillman
+8186 Spined Gillman
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6733 Elemental Hero Ocean
+6782 Future Fusion
 4891 Heavy Storm
-9183 Contact with Gusto
-7399 Burden of the Mighty
-7399 Burden of the Mighty
 4909 Mystical Space Typhoon
-8378 Swallow's Nest
-8378 Swallow's Nest
-4803 Brain Control
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5669 Big Bang Shot
-6546 Mist Body
-9186 Blessings for Gusto
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+6672 E - Emergency Call
+6672 E - Emergency Call
+5328 Reinforcement of the Army
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4861 Solemn Judgment
+6279 Phoenix Wing Wind Blast
 5914 Compulsory Evacuation Device
-4898 Snatch Steal
 5114 Torrential Tribute
-6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4907 The Forceful Sentry
+7637 Hero Blast
+7637 Hero Blast
+8609 Starlight Road
+4988 Dust Tornado
 
-[extra]  # 8 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8122 Elemental Hero Gaia
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7552 Ally of Justice Catastor
+7737 Magical Android
+7737 Magical Android
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7734 Stardust Dragon
+7698 Colossal Fighter
 7549 Mist Wurm
-7549 Mist Wurm
-9181 Daigusto Eguls
-9181 Daigusto Eguls
-8121 Mist Valley Thunder Lord
-8121 Mist Valley Thunder Lord
-9180 Daigusto Gulldos
-9180 Daigusto Gulldos
 
 [side]  # 0 cards

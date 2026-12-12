@@ -1,48 +1,64 @@
 # RCP071 - Primo 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 2 at MILEF02 by Grucius (https://formatlibrary.com/decks/47894, Format Library)
 
 [main]  # 40 cards
-4930 Mystic Tomato
-4930 Mystic Tomato
-4930 Mystic Tomato
-4054 Sangan
-3676 Wisel Attack 3
-3677 Wisel Guard 3
-3675 Wisel Top 3
-3660 Machine Emperor Wisel ∞
-3660 Machine Emperor Wisel ∞
-3657 Wise Core
-3657 Wise Core
-3657 Wise Core
-3662 Wisel Attack
-3662 Wisel Attack
-3663 Wisel Guard
-3663 Wisel Guard
-3664 Wisel Carrier
-3664 Wisel Carrier
-3661 Wisel Top
-3661 Wisel Top
-4891 Heavy Storm
-5236 Foolish Burial
-5162 Creature Swap
-5433 Mirage of Nightmare
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7849 Plaguespreader Zombie
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6308 Machina Force
+6308 Machina Force
+6308 Machina Force
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8197 One for One
-3697 Labyrinth of Kline
+5432 Book of Moon
+5432 Book of Moon
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+7868 Charge of the Light Brigade
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4887 Mirror Force
 5114 Torrential Tribute
-3701 Convert Ghost
-3696 Spark Breaker
-3695 Twin Vortex
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-3698 Battle Return
-3699 Divergence
+7400 Dimensional Prison
+7400 Dimensional Prison
+5005 Ring of Destruction
 4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7736 Goyo Guardian
+7698 Colossal Fighter
+7552 Ally of Justice Catastor
+7549 Mist Wurm
+7987 Armory Arm
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
+8334 XX-Saber Gottoms
+7550 Flamvell Uruquizas
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7371 Dark End Dragon
 
 [side]  # 0 cards

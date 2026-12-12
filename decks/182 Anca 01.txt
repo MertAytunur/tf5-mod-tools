@@ -1,48 +1,48 @@
 # RCP182 - Anca 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Macro Stun, place 5 at EWCQ02 by Soflo123 (https://formatlibrary.com/decks/28478, Format Library)
+# Edison list: Macro Stun, place 5 at BCS13 by Soflo123 (https://formatlibrary.com/decks/28685, Format Library)
 
 [main]  # 40 cards
-6332 D.D. Survivor
-6332 D.D. Survivor
-6332 D.D. Survivor
 5932 D.D. Assailant
 5932 D.D. Assailant
 5932 D.D. Assailant
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
+4262 D.D. Warrior
+4262 D.D. Warrior
+5323 Exiled Force
+5323 Exiled Force
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6332 D.D. Survivor
+6390 Cyber Dragon
 6770 Neo-Spacian Grand Mole
-6390 Cyber Dragon
-6390 Cyber Dragon
-5323 Exiled Force
-5323 Exiled Force
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-8011 Blackwing - Gale the Whirlwind
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 6707 Dimensional Fissure
+5432 Book of Moon
+5432 Book of Moon
 4909 Mystical Space Typhoon
 5328 Reinforcement of the Army
 6682 Macro Cosmos
 6682 Macro Cosmos
-6682 Macro Cosmos
+8609 Starlight Road
+8609 Starlight Road
+8609 Starlight Road
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4343 Raigeki
 7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5799 Sakuretsu Armor
-5799 Sakuretsu Armor
-4898 Snatch Steal
-8609 Starlight Road
-8609 Starlight Road
-8609 Starlight Road
-4988 Dust Tornado
 4861 Solemn Judgment
 4887 Mirror Force
 5114 Torrential Tribute
+6078 Return from the Different Dimension
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7552 Ally of Justice Catastor

@@ -1,63 +1,64 @@
 # RCP386 - Ryusei 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at PBR06 by Roghnach (https://formatlibrary.com/decks/29618, Format Library)
 
-[main]  # 42 cards
+[main]  # 40 cards
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7602 Unifrog
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7687 Junk Synchron
+7413 Cyber Valley
 6558 Gorz the Emissary of Darkness
-6390 Cyber Dragon
-7838 Sphere of Chaos
-7838 Sphere of Chaos
-7837 Chaos-End Master
-7837 Chaos-End Master
-5318 Marauding Captain
-5318 Marauding Captain
-7703 Shield Warrior
-7687 Junk Synchron
-7687 Junk Synchron
-7687 Junk Synchron
-6000 Marshmallon
-7990 Shield Wing
-7990 Shield Wing
-7688 Speed Warrior
-7688 Speed Warrior
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
-7701 Quillbolt Hedgehog
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+5328 Reinforcement of the Army
+6672 E - Emergency Call
+8197 One for One
+4837 Polymerization
+4911 Painful Choice
+4803 Brain Control
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-5330 The Warrior Returning Alive
-5330 The Warrior Returning Alive
-4803 Brain Control
-5328 Reinforcement of the Army
-5127 Cold Wave
-5212 United We Stand
-5432 Book of Moon
-5432 Book of Moon
-4910 Giant Trunade
-5217 Lightning Vortex
-7694 Scrap-Iron Scarecrow
-7694 Scrap-Iron Scarecrow
-5114 Torrential Tribute
-7400 Dimensional Prison
-7400 Dimensional Prison
-4913 Cyber Jar
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 4887 Mirror Force
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
 
-[extra]  # 13 cards
-7698 Colossal Fighter
-7698 Colossal Fighter
-7734 Stardust Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
-7898 Black Rose Dragon
-7736 Goyo Guardian
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7696 Junk Warrior
+7737 Magical Android
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7696 Junk Warrior
-7696 Junk Warrior
-7696 Junk Warrior
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7549 Mist Wurm
 
 [side]  # 0 cards

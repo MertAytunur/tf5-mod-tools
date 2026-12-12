@@ -1,48 +1,64 @@
 # RCP078 - Jakob 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Plant Frog, place 5 at BEAK05 by Roghnach (https://formatlibrary.com/decks/36064, Format Library)
 
 [main]  # 40 cards
-6939 Card Trooper
-6181 Heavy Mech Support Platform
-6181 Heavy Mech Support Platform
-3670 Machine Emperor Grannel ∞
-3670 Machine Emperor Grannel ∞
-3672 Grannel Attack
-3672 Grannel Attack
-3673 Grannel Guard
-3673 Grannel Guard
-3674 Grannel Carrier
-3674 Grannel Carrier
-3671 Grannel Top
-3671 Grannel Top
-3659 Grand Core
-3659 Grand Core
-3659 Grand Core
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7602 Unifrog
+7893 Tytannial, Princess of Camellias
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+6654 Dandylion
+6654 Dandylion
 7413 Cyber Valley
-7413 Cyber Valley
-8344 Solidarity
-8344 Solidarity
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-4910 Giant Trunade
-4354 Swords of Revealing Light
+6558 Gorz the Emissary of Darkness
+5505 Enemy Controller
+5505 Enemy Controller
+4812 Graceful Charity
+4803 Brain Control
+5099 Soul Exchange
 8197 One for One
-3702 Infinity Force
-5114 Torrential Tribute
-3701 Convert Ghost
-3701 Convert Ghost
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6619 Karma Cut
 4887 Mirror Force
-3695 Twin Vortex
-3695 Twin Vortex
-5400 Bottomless Trap Hole
-4900 Confiscation
-3699 Divergence
-3699 Divergence
-4989 Call of the Haunted
-7636 Limit Reverse
-7636 Limit Reverse
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7549 Mist Wurm
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7301 Superalloy Beast Raptinus
 
 [side]  # 0 cards

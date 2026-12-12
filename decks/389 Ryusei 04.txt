@@ -1,63 +1,65 @@
 # RCP389 - Ryusei 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Frog, place 1 at EWCQMIN25 by Familiur (https://formatlibrary.com/decks/68190, Format Library)
 
-[main]  # 40 cards
-8536 Guardian Eatos
-8536 Guardian Eatos
-8536 Guardian Eatos
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
-8432 Evocator Chevalier
-8432 Evocator Chevalier
-7195 Elemental Hero Neos Alius
-7195 Elemental Hero Neos Alius
+[main]  # 41 cards
+8469 Swap Frog
+8469 Swap Frog
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+7602 Unifrog
+7687 Junk Synchron
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+7376 Evil Hero Infernal Prodigy
+7258 Evil Hero Malicious Edge
 7195 Elemental Hero Neos Alius
 6784 Elemental Hero Stratos
 6733 Elemental Hero Ocean
-6728 Elemental Hero Woodsman
-7058 Elemental Hero Voltic
-7058 Elemental Hero Voltic
-6672 E - Emergency Call
-6672 E - Emergency Call
-4909 Mystical Space Typhoon
-6707 Dimensional Fissure
-6707 Dimensional Fissure
-6707 Dimensional Fissure
-6458 Divine Sword - Phoenix Blade
-6458 Divine Sword - Phoenix Blade
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 5328 Reinforcement of the Army
-7445 Super Polymerization
-7445 Super Polymerization
-5432 Book of Moon
-5432 Book of Moon
-5432 Book of Moon
-8490 Gemini Spark
-8490 Gemini Spark
-8490 Gemini Spark
-7942 Parallel World Fusion
-7942 Parallel World Fusion
-4910 Giant Trunade
-4837 Polymerization
-4837 Polymerization
-4837 Polymerization
-5217 Lightning Vortex
-4960 Imperial Order
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+5099 Soul Exchange
+4891 Heavy Storm
+8197 One for One
+6672 E - Emergency Call
+4803 Brain Control
+5446 Trap Dustshoot
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+7400 Dimensional Prison
+5114 Torrential Tribute
 
 [extra]  # 15 cards
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7737 Magical Android
+7552 Ally of Justice Catastor
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7987 Armory Arm
+7550 Flamvell Uruquizas
 8129 Elemental Hero Absolute Zero
 8129 Elemental Hero Absolute Zero
 8129 Elemental Hero Absolute Zero
-8592 Elemental Hero Great Tornado
-8592 Elemental Hero Great Tornado
-8592 Elemental Hero Great Tornado
-8545 Elemental Hero The Shining
-8545 Elemental Hero The Shining
-8545 Elemental Hero The Shining
-6731 Elemental Hero Terra Firma
-6731 Elemental Hero Terra Firma
-6731 Elemental Hero Terra Firma
 8122 Elemental Hero Gaia
-8122 Elemental Hero Gaia
-8122 Elemental Hero Gaia
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

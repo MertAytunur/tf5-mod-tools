@@ -1,50 +1,64 @@
 # RCP325 - Mint 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell, place 3 at BEAK01 by Santoli (https://formatlibrary.com/decks/17134, Format Library)
 
-[main]  # 42 cards
-7578 Volcanic Queen
-7104 Volcanic Hammerer
-7104 Volcanic Hammerer
-7487 Royal Firestorm Guards
-7487 Royal Firestorm Guards
-7487 Royal Firestorm Guards
-7103 Volcanic Slicer
-7103 Volcanic Slicer
-7103 Volcanic Slicer
-7243 Volcanic Rocket
-7243 Volcanic Rocket
-7243 Volcanic Rocket
-5974 Solar Flare Dragon
-5974 Solar Flare Dragon
-5974 Solar Flare Dragon
-7415 Volcanic Counter
-7415 Volcanic Counter
-7415 Volcanic Counter
-7082 Volcanic Shell
-7082 Volcanic Shell
-7082 Volcanic Shell
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
+[main]  # 40 cards
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+6558 Gorz the Emissary of Darkness
+8639 Gravekeeper's Descendant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-6511 Pot of Avarice
-6511 Pot of Avarice
-4910 Giant Trunade
-4354 Swords of Revealing Light
-3772 Volcanic Wall
-3772 Volcanic Wall
-3772 Volcanic Wall
-7086 Blaze Accelerator
-6054 Level Limit - Area B
-5134 Gravity Bind
-5544 Raigeki Break
-5544 Raigeki Break
-5005 Ring of Destruction
-5005 Ring of Destruction
-5005 Ring of Destruction
-6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+5660 Tribe-Infecting Virus
+4988 Dust Tornado
+4887 Mirror Force
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

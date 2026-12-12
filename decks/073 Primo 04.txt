@@ -1,63 +1,65 @@
 # RCP073 - Primo 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 1 at EWCQTUR24 by pyronaid (https://formatlibrary.com/decks/47917, Format Library)
 
-[main]  # 40 cards
-4969 Morphing Jar #2
-4913 Cyber Jar
-4568 Needle Worm
-4568 Needle Worm
-4597 Morphing Jar
-4965 The Shallow Grave
-4965 The Shallow Grave
-4965 The Shallow Grave
-5231 Temple of the Kings
-5231 Temple of the Kings
-5236 Foolish Burial
-4844 Pot of Greed
-4897 Final Destiny
-6213 Monster Reincarnation
-5431 Book of Taiyou
-5431 Book of Taiyou
-5431 Book of Taiyou
-5432 Book of Moon
-4821 Card Destruction
-4895 Upstart Goblin
-4895 Upstart Goblin
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-6050 Soul Reversal
-6050 Soul Reversal
-5849 Reload
-5849 Reload
-5849 Reload
-6206 Serial Spell
-5210 Jar of Greed
-5210 Jar of Greed
-5210 Jar of Greed
-5448 Reckless Greed
+[main]  # 41 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+6308 Machina Force
+6308 Machina Force
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+4803 Brain Control
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+5860 Chaos Emperor Dragon - Envoy of the End
 6006 Legacy of Yata-Garasu
 6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-4691 Acid Trap Hole
+4887 Mirror Force
+5544 Raigeki Break
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+8334 XX-Saber Gottoms
 
-[side]  # 15 cards
-6541 Magical Mallet
-6541 Magical Mallet
-6541 Magical Mallet
-7389 Hand Destruction
-7389 Hand Destruction
-4895 Upstart Goblin
-5354 Spell Reproduction
-5354 Spell Reproduction
-5354 Spell Reproduction
-8824 Into the Void
-8824 Into the Void
-8824 Into the Void
-7474 All-Out Attacks
-7474 All-Out Attacks
-7474 All-Out Attacks
+[side]  # 0 cards

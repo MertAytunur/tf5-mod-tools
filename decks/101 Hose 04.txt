@@ -38,7 +38,7 @@
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
 7400 Dimensional Prison
-4678 Harpie's Feather Duster
+4842 Monster Reborn
 4887 Mirror Force
 6078 Return from the Different Dimension
 4861 Solemn Judgment

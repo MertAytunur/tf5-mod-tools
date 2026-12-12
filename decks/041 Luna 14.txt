@@ -1,63 +1,64 @@
 # RCP041 - Luna 14
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 2 at GLAD01 by Karujin (https://formatlibrary.com/decks/21359, Format Library)
 
 [main]  # 40 cards
-8811 Batteryman Fuel Cell
-8811 Batteryman Fuel Cell
-7603 Batteryman Charger
-7603 Batteryman Charger
-7603 Batteryman Charger
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+7796 Aurkus, Lightsworn Druid
+4678 Harpie's Feather Duster
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
 7574 Honest
 7574 Honest
-8946 Trident Warrior
-8946 Trident Warrior
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-6339 Batteryman AA
-6339 Batteryman AA
-6339 Batteryman AA
-8082 Rai-Mei
-8082 Rai-Mei
-6703 Batteryman D
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-4891 Heavy Storm
-4663 Megamorph
-4898 Snatch Steal
-6542 Inferno Reckless Summon
-6542 Inferno Reckless Summon
-7629 Short Circuit
-7629 Short Circuit
-7629 Short Circuit
-4803 Brain Control
-5212 United We Stand
-5212 United We Stand
-6348 Battery Charger
-6348 Battery Charger
-6348 Battery Charger
-4910 Giant Trunade
-4866 Royal Decree
-4866 Royal Decree
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8595 Shire, Lightsworn Spirit
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7868 Charge of the Light Brigade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+5993 Beckoning Light
+4989 Call of the Haunted
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-8917 Vylon Epsilon
-7864 Avenging Knight Parshath
-7738 Thought Ruler Archfiend
-7372 Light End Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8916 Vylon Sigma
-7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7372 Light End Dragon
 7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

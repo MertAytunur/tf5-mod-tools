@@ -1,56 +1,64 @@
 # RCP288 - Michael 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 5 at BCS03 by Mr. Maple (https://formatlibrary.com/decks/20277, Format Library)
 
-[main]  # 48 cards
-7358 Shutendoji
-5526 Spirit Reaper
-6075 Necroface
-5834 Gren Maju Da Eiza
-5834 Gren Maju Da Eiza
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-4597 Morphing Jar
-4568 Needle Worm
-4568 Needle Worm
-4568 Needle Worm
-5250 Bazoo the Soul-Eater
-5250 Bazoo the Soul-Eater
-5250 Bazoo the Soul-Eater
-7423 Armageddon Knight
-7423 Armageddon Knight
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-7517 Dimensional Alchemist
-7517 Dimensional Alchemist
-7517 Dimensional Alchemist
-4914 Banisher of the Light
-4914 Banisher of the Light
-4914 Banisher of the Light
-6000 Marshmallon
-5841 Chaos End
-5842 Chaos Greed
-5278 Miracle Dig
-4909 Mystical Space Typhoon
-6707 Dimensional Fissure
-6707 Dimensional Fissure
-5850 Soul Absorption
-5850 Soul Absorption
-4821 Card Destruction
-4910 Giant Trunade
-5433 Mirage of Nightmare
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+7796 Aurkus, Lightsworn Druid
+4898 Snatch Steal
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8595 Shire, Lightsworn Spirit
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7868 Charge of the Light Brigade
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
-6054 Level Limit - Area B
-6078 Return from the Different Dimension
-5134 Gravity Bind
-6283 D.D. Dynamite
-6682 Macro Cosmos
-6682 Macro Cosmos
-6682 Macro Cosmos
-7471 Escape from the Dark Dimension
-7471 Escape from the Dark Dimension
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+5993 Beckoning Light
+4989 Call of the Haunted
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

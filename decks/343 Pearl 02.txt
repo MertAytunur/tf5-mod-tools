@@ -1,51 +1,65 @@
 # RCP343 - Pearl 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ojama, place None at None by Lorenzo Gori (https://formatlibrary.com/decks/78659, Format Library)
 
-[main]  # 40 cards
+[main]  # 41 cards
+5812 Ojama Black
+5812 Ojama Black
+5761 Ojama Green
+5761 Ojama Green
+5811 Ojama Yellow
+5811 Ojama Yellow
 7574 Honest
 7574 Honest
-7050 Nova Summoner
-7050 Nova Summoner
-7050 Nova Summoner
-4924 Shining Angel
-4924 Shining Angel
-4924 Shining Angel
-6000 Marshmallon
-4014 Mushroom Man
-4204 Happy Lover
-4204 Happy Lover
-4204 Happy Lover
-4243 Haniwa
-4206 Petit Dragon
-6019 Gigobyte
-6018 Mokey Mokey
-6018 Mokey Mokey
-6018 Mokey Mokey
-6211 Mokey Mokey Smackdown
-6211 Mokey Mokey Smackdown
-8276 Coat of Justice
-8276 Coat of Justice
-6056 The Law of the Normal
+7687 Junk Synchron
+7687 Junk Synchron
+8265 Ojama Blue
+8265 Ojama Blue
+8265 Ojama Blue
+6262 Rescue Cat
+4054 Sangan
+6879 Snipe Hunter
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8089 Tragoedia
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4803 Brain Control
+4821 Card Destruction
+5162 Creature Swap
+4910 Giant Trunade
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+4909 Mystical Space Typhoon
+8266 Ojama Country
+8266 Ojama Country
+8266 Ojama Country
+6470 Ojamagic
+6470 Ojamagic
 7223 Symbols of Duty
-6511 Pot of Avarice
+4895 Upstart Goblin
 4901 Delinquent Duo
-6129 Dark Factory of Mass Production
-4837 Polymerization
-6446 D.D. Trap Hole
-8370 A Major Upset
-6072 Order to Smash
-6072 Order to Smash
-6912 Justi-Break
-6912 Justi-Break
-6066 Human-Wave Tactics
-6066 Human-Wave Tactics
-6066 Human-Wave Tactics
-6520 The League of Uniform Nomenclature
-6520 The League of Uniform Nomenclature
+4989 Call of the Haunted
 
-[extra]  # 3 cards
-6205 Mokey Mokey King
-6205 Mokey Mokey King
-6205 Mokey Mokey King
+[extra]  # 15 cards
+7179 Ojama Knight
+7179 Ojama Knight
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7696 Junk Warrior
+7696 Junk Warrior
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

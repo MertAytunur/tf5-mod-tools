@@ -1,55 +1,64 @@
 # RCP018 - Akiza Izinski 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 5 at RBET01 by Karpath (https://formatlibrary.com/decks/1189, Format Library)
 
 [main]  # 40 cards
-7427 Gigaplant
-7427 Gigaplant
-8623 Witch of the Black Rose
-8623 Witch of the Black Rose
-7143 Botanical Lion
-7143 Botanical Lion
-8792 Revival Rose
-5485 Lord Poison
-5485 Lord Poison
-8160 Hedge Guard
-6654 Dandylion
-6654 Dandylion
-8014 Twilight Rose Knight
-8014 Twilight Rose Knight
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
 7568 Lonefire Blossom
 7568 Lonefire Blossom
-8157 Dark Verger
-8157 Dark Verger
-8161 Evil Thorn
-8161 Evil Thorn
-8161 Evil Thorn
-9095 Glow-Up Bulb
+6654 Dandylion
+6654 Dandylion
+7415 Volcanic Counter
+7415 Volcanic Counter
+7415 Volcanic Counter
+7849 Plaguespreader Zombie
+7178 Necro Gardna
+4597 Morphing Jar
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6558 Gorz the Emissary of Darkness
+6939 Card Trooper
+4054 Sangan
+4891 Heavy Storm
 4860 Change of Heart
-8435 Supervise
-7671 Miracle Fertilizer
-7671 Miracle Fertilizer
-8053 Super Solar Nutrient
-8053 Super Solar Nutrient
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4821 Card Destruction
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+6941 Burial from a Different Dimension
+7519 D.D.R. - Different Dimension Reincarnation
 7903 Mark of the Rose
-7903 Mark of the Rose
-4910 Giant Trunade
-8201 Wonder Clover
-8219 Wicked Rebirth
-8218 Overdoom Line
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5446 Trap Dustshoot
 5114 Torrential Tribute
-9146 Star Siphon
-8074 Wall of Thorns
-8074 Wall of Thorns
-8849 Blossom Bombardment
-4989 Call of the Haunted
 
-[extra]  # 7 cards
+[extra]  # 15 cards
+7987 Armory Arm
+7737 Magical Android
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
 7898 Black Rose Dragon
-8818 Splendid Rose
-8818 Splendid Rose
-7668 Queen of Thorns
-7668 Queen of Thorns
-7668 Queen of Thorns
-8818 Splendid Rose
+7551 X-Saber Urbellum
+8090 Ancient Fairy Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

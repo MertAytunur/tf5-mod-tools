@@ -1,57 +1,55 @@
 # RCP106 - Dean 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gladiator Beast, place 1 at EWCQCR26 by Melvin Guadamuz Carmona (https://formatlibrary.com/decks/83185, Format Library)
+# Edison list: Gladiator Beast, place 1 at YRS30 by Murray Gundam (https://formatlibrary.com/decks/2442, Format Library)
 
-[main]  # 43 cards
+[main]  # 42 cards
 7491 Elemental Hero Prisma
 7491 Elemental Hero Prisma
 6784 Elemental Hero Stratos
 7285 Gladiator Beast Bestiari
 7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
 7722 Gladiator Beast Equeste
-7722 Gladiator Beast Equeste
+7287 Gladiator Beast Hoplomus
 7286 Gladiator Beast Laquari
 7286 Gladiator Beast Laquari
 7284 Gladiator Beast Murmillo
 8083 Gladiator Beast Retiari
-8025 Gladiator Beast Samnite
-8025 Gladiator Beast Samnite
 7289 Gladiator Beast Secutor
-6558 Gorz the Emissary of Darkness
-6262 Rescue Cat
+4597 Morphing Jar
 7482 Test Tiger
 7482 Test Tiger
 7482 Test Tiger
 5432 Book of Moon
 5432 Book of Moon
 5432 Book of Moon
-4891 Heavy Storm
+5127 Cold Wave
+5505 Enemy Controller
+5505 Enemy Controller
 4909 Mystical Space Typhoon
 5328 Reinforcement of the Army
-5355 Shrink
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4989 Call of the Haunted
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
 7400 Dimensional Prison
-4812 Graceful Charity
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+4988 Dust Tornado
+5005 Ring of Destruction
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
-4887 Mirror Force
 4861 Solemn Judgment
 8609 Starlight Road
-5114 Torrential Tribute
+8609 Starlight Road
 5446 Trap Dustshoot
-8223 Trap Stun
-8223 Trap Stun
-8223 Trap Stun
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
-8129 Elemental Hero Absolute Zero
-8122 Elemental Hero Gaia
+7403 Chimeratech Fortress Dragon
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
@@ -59,9 +57,10 @@
 7303 Gladiator Beast Heraklinos
 7303 Gladiator Beast Heraklinos
 7898 Black Rose Dragon
-7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
 7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
 7734 Stardust Dragon
 
 [side]  # 0 cards

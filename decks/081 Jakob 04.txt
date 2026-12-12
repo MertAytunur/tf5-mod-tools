@@ -1,63 +1,64 @@
 # RCP081 - Jakob 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Plant Frog, place 1 at EWCQMIL24 by LeoBacca (https://formatlibrary.com/decks/36607, Format Library)
 
 [main]  # 40 cards
-5880 Dark Magician of Chaos
-4095 Catapult Turtle
-4095 Catapult Turtle
-4095 Catapult Turtle
-5657 Magical Scientist
-5657 Magical Scientist
-5657 Magical Scientist
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7413 Cyber Valley
+6654 Dandylion
+6654 Dandylion
+7788 Dupe Frog
+7788 Dupe Frog
+6558 Gorz the Emissary of Darkness
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7893 Tytannial, Princess of Camellias
+7602 Unifrog
+4803 Brain Control
+5505 Enemy Controller
+5505 Enemy Controller
 4844 Pot of Greed
-4844 Pot of Greed
-4844 Pot of Greed
-4842 Monster Reborn
-4842 Monster Reborn
-4842 Monster Reborn
-5632 Fiend's Sanctuary
-5632 Fiend's Sanctuary
-5632 Fiend's Sanctuary
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
-4678 Harpie's Feather Duster
-4678 Harpie's Feather Duster
-4678 Harpie's Feather Duster
-4966 Premature Burial
-4966 Premature Burial
-4966 Premature Burial
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-5530 Reasoning
-5530 Reasoning
-5530 Reasoning
-5980 Monster Gate
-5980 Monster Gate
-5980 Monster Gate
-4885 Last Will
-4885 Last Will
-4885 Last Will
-6206 Serial Spell
-6206 Serial Spell
-6206 Serial Spell
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8197 One for One
+5099 Soul Exchange
+6619 Karma Cut
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
 
 [extra]  # 15 cards
-4448 Aqua Dragon
-4448 Aqua Dragon
-4448 Aqua Dragon
-9195 Ignition Beast Volcannon
-9195 Ignition Beast Volcannon
-9195 Ignition Beast Volcannon
-4570 Great Mammoth of Goldfine
-4570 Great Mammoth of Goldfine
-4570 Great Mammoth of Goldfine
-7845 Koalo-Koala
-7845 Koalo-Koala
-7845 Koalo-Koala
-4473 Crimson Sunbird
-4473 Crimson Sunbird
-4473 Crimson Sunbird
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

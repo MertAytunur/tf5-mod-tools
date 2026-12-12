@@ -1,57 +1,64 @@
 # RCP178 - Maki 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Frog, place 5 at PBR53 by FloatstoneMafia (https://formatlibrary.com/decks/74816, Format Library)
 
 [main]  # 40 cards
-5895 Levia-Dragon - Daedalus
-8317 Divine Dragon Aquabizarre
-8317 Divine Dragon Aquabizarre
-8316 Armed Sea Hunter
-8316 Armed Sea Hunter
-5927 Abyss Soldier
-5927 Abyss Soldier
-8643 Codarus
-8643 Codarus
-7369 Gemini Lancer
-7369 Gemini Lancer
-5253 Aqua Spirit
-5253 Aqua Spirit
-8188 Mermaid Archer
-8188 Mermaid Archer
-8186 Spined Gillman
-8186 Spined Gillman
-8187 Deep Sea Diva
-8187 Deep Sea Diva
-7812 Reese the Ice Mistress
-7812 Reese the Ice Mistress
-8346 Water Hazard
-8346 Water Hazard
-4340 Umi
-4340 Umi
-4891 Heavy Storm
-4901 Delinquent Duo
-5908 Salvage
-5908 Salvage
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6980 D.D. Crow
+6980 D.D. Crow
+6654 Dandylion
+5414 Dark Dust Spirit
+6424 Des Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8318 Fishborg Blaster
+7943 Flip Flop Frog
+6558 Gorz the Emissary of Darkness
+4054 Sangan
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
 4803 Brain Control
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-6440 Spiritual Water Art - Aoi
-6440 Spiritual Water Art - Aoi
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8197 One for One
+6511 Pot of Avarice
+6511 Pot of Avarice
+5908 Salvage
+5908 Salvage
 4887 Mirror Force
-8687 Forgotten Temple of the Deep
-8687 Forgotten Temple of the Deep
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6278 Threatening Roar
+4901 Delinquent Duo
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 9 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-8196 Sea Dragon Lord Gishilnodon
-8196 Sea Dragon Lord Gishilnodon
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7696 Junk Warrior
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

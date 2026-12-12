@@ -1,63 +1,64 @@
 # RCP317 - Daisy 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Control, place 1 at IMNCS04 by sayf1010 (https://formatlibrary.com/decks/79564, Format Library)
 
 [main]  # 40 cards
-9042 Malefic Truth Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-4007 Blue-Eyes White Dragon
-4007 Blue-Eyes White Dragon
-8865 Malefic Stardust Dragon
-8865 Malefic Stardust Dragon
-8865 Malefic Stardust Dragon
-8864 Malefic Blue-Eyes White Dragon
-8864 Malefic Blue-Eyes White Dragon
-5768 Great Maju Garzett
-5768 Great Maju Garzett
-7567 Prime Material Dragon
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
-8947 Delta Flyer
-7094 Exploder Dragon
-8784 Dread Dragon
-8784 Dread Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6654 Dandylion
+6424 Des Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8318 Fishborg Blaster
+7943 Flip Flop Frog
+6558 Gorz the Emissary of Darkness
+7687 Junk Synchron
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+4803 Brain Control
+5236 Foolish Burial
 4891 Heavy Storm
-4966 Premature Burial
-6759 Mausoleum of the Emperor
-7519 D.D.R. - Different Dimension Reincarnation
-7519 D.D.R. - Different Dimension Reincarnation
-5537 Terraforming
-5537 Terraforming
-5537 Terraforming
-6433 Dragon's Mirror
-6433 Dragon's Mirror
-4910 Giant Trunade
-6782 Future Fusion
-6782 Future Fusion
-6782 Future Fusion
-9049 Dragon Ravine
-9049 Dragon Ravine
-9049 Dragon Ravine
-4866 Royal Decree
-4866 Royal Decree
-4866 Royal Decree
+8197 One for One
+6511 Pot of Avarice
+6511 Pot of Avarice
+5908 Salvage
+5908 Salvage
+4895 Upstart Goblin
+4895 Upstart Goblin
+4907 The Forceful Sentry
+4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-5502 Five-Headed Dragon
-5502 Five-Headed Dragon
-8195 Trident Dragion
-8195 Trident Dragion
-8732 Trishula, Dragon of the Ice barrier
-8974 Scrap Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
-7372 Light End Dragon
-7735 Red Dragon Archfiend
-8192 Exploder Dragonwing
-8090 Ancient Fairy Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7987 Armory Arm
+7548 Brionac, Dragon of the Ice Barrier
 7898 Black Rose Dragon
-7899 Iron Chain Dragon
+7403 Chimeratech Fortress Dragon
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7738 Thought Ruler Archfiend
+7549 Mist Wurm
+7696 Junk Warrior
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

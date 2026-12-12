@@ -1,48 +1,66 @@
 # RCP162 - Rie 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 9 at DDEV08 by sophachord (https://formatlibrary.com/decks/60924, Format Library)
 
-[main]  # 40 cards
-8089 Tragoedia
-9177 Steelswarm Caucastag
-9176 Steelswarm Girastag
-9176 Steelswarm Girastag
-6558 Gorz the Emissary of Darkness
-9175 Steelswarm Moth
-9175 Steelswarm Moth
-9174 Steelswarm Mantis
-9174 Steelswarm Mantis
-9172 Steelswarm Gatekeeper
-9173 Steelswarm Caller
-9173 Steelswarm Caller
-7423 Armageddon Knight
-7423 Armageddon Knight
-7561 Dark Grepher
-7561 Dark Grepher
+[main]  # 42 cards
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+6654 Dandylion
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7427 Gigaplant
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+7849 Plaguespreader Zombie
 6939 Card Trooper
-9171 Steelswarm Scout
-9171 Steelswarm Scout
-9170 Steelswarm Cell
-9170 Steelswarm Cell
-7151 Recurring Nightmare
-7151 Recurring Nightmare
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7868 Charge of the Light Brigade
+5217 Lightning Vortex
+5217 Lightning Vortex
+4913 Cyber Jar
 4891 Heavy Storm
 5236 Foolish Burial
-4909 Mystical Space Typhoon
-9184 First Step Towards Infestation
-9184 First Step Towards Infestation
-4803 Brain Control
-5328 Reinforcement of the Army
-4910 Giant Trunade
-4354 Swords of Revealing Light
-7570 Allure of Darkness
-5114 Torrential Tribute
-9187 Infestation Wave
-9187 Infestation Wave
-4887 Mirror Force
-5400 Bottomless Trap Hole
-4913 Cyber Jar
+7903 Mark of the Rose
+7519 D.D.R. - Different Dimension Reincarnation
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
 4989 Call of the Haunted
+4887 Mirror Force
+5114 Torrential Tribute
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6582 Damage Condenser
+6582 Damage Condenser
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7617 Gladiator Beast Gyzarus
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+8085 Tempest Magician
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

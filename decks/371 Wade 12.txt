@@ -1,61 +1,64 @@
 # RCP371 - Wade 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero, place 2 at BCS09 by RonniTsunami (https://formatlibrary.com/decks/25385, Format Library)
 
 [main]  # 40 cards
-7964 Ally of Justice Thunder Armor
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7963 Ally of Justice Enemy Catcher
-7963 Ally of Justice Enemy Catcher
-7960 Ally Mind
-7960 Ally Mind
-7960 Ally Mind
-8407 Ally of Justice Omni-Weapon
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-8112 Ally of Justice Unlimiter
-8112 Ally of Justice Unlimiter
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7096 Destiny Hero - Plasma
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7423 Armageddon Knight
+7687 Junk Synchron
+7849 Plaguespreader Zombie
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+7421 Dark Armed Dragon
+5833 Chaos Sorcerer
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+6782 Future Fusion
 4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
-7454 Fires of Doomsday
 4803 Brain Control
+4817 Mind Control
+6950 Destiny Draw
+4818 Scapegoat
+5328 Reinforcement of the Army
+6672 E - Emergency Call
 5432 Book of Moon
-4812 Graceful Charity
-4910 Giant Trunade
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
-5114 Torrential Tribute
-4887 Mirror Force
-5919 DNA Transplant
-5919 DNA Transplant
-5919 DNA Transplant
+5835 Black Luster Soldier - Envoy of the Beginning
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+8086 Treacherous Trap Hole
 
-[extra]  # 13 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
 7736 Goyo Guardian
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7737 Magical Android
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

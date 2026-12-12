@@ -1,64 +1,64 @@
 # RCP020 - Akiza Izinski 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gigavise, place 1 at BEAK12 by sassp (https://formatlibrary.com/decks/84319, Format Library)
+# Edison list: Gigavise, place 1 at IMNCS01 by Chessprime1 (https://formatlibrary.com/decks/62349, Format Library)
 
 [main]  # 40 cards
-7873 Copy Plant
-6654 Dandylion
-6654 Dandylion
 7427 Gigaplant
 7427 Gigaplant
-7568 Lonefire Blossom
-7568 Lonefire Blossom
-7667 Nettles
 7893 Tytannial, Princess of Camellias
-7519 D.D.R. - Different Dimension Reincarnation
-7519 D.D.R. - Different Dimension Reincarnation
-7493 Hidden Armory
-7493 Hidden Armory
-7493 Hidden Armory
-7903 Mark of the Rose
-7903 Mark of the Rose
-7671 Miracle Fertilizer
-7671 Miracle Fertilizer
-7671 Miracle Fertilizer
-8053 Super Solar Nutrient
-8053 Super Solar Nutrient
-8053 Super Solar Nutrient
-8435 Supervise
-8435 Supervise
-8435 Supervise
-4895 Upstart Goblin
-4895 Upstart Goblin
-4860 Change of Heart
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7873 Copy Plant
+7667 Nettles
+6654 Dandylion
 5236 Foolish Burial
-4910 Giant Trunade
+4054 Sangan
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+4895 Upstart Goblin
+4895 Upstart Goblin
+4342 Dark Hole
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7903 Mark of the Rose
+7903 Mark of the Rose
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+8435 Supervise
+8435 Supervise
+8435 Supervise
 4891 Heavy Storm
+4910 Giant Trunade
+8223 Trap Stun
+8223 Trap Stun
 4861 Solemn Judgment
 4887 Mirror Force
-5448 Reckless Greed
-5448 Reckless Greed
-5448 Reckless Greed
+5114 Torrential Tribute
 6279 Phoenix Wing Wind Blast
-4597 Morphing Jar
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 
 [extra]  # 15 cards
-7617 Gladiator Beast Gyzarus
 7552 Ally of Justice Catastor
 7987 Armory Arm
-8478 Black Brutdrago
-7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
+7898 Black Rose Dragon
 7736 Goyo Guardian
-7549 Mist Wurm
 8137 Power Tool Dragon
 8137 Power Tool Dragon
 7735 Red Dragon Archfiend
+7698 Colossal Fighter
+8478 Black Brutdrago
 7734 Stardust Dragon
 7734 Stardust Dragon
+7549 Mist Wurm
 8334 XX-Saber Gottoms
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

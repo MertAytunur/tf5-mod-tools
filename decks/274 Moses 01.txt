@@ -1,48 +1,64 @@
 # RCP274 - Moses 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Zombie, place 2 at EWCQ05 by Fitz (https://formatlibrary.com/decks/37371, Format Library)
 
 [main]  # 40 cards
-7184 Vennominaga the Deity of Poisonous Snakes
-7184 Vennominaga the Deity of Poisonous Snakes
-7522 Evil Dragon Ananta
-7522 Evil Dragon Ananta
-7183 Vennominon the King of Poisonous Snakes
-7183 Vennominon the King of Poisonous Snakes
-7181 Venom Boa
-7181 Venom Boa
-7194 Venom Cobra
-7194 Venom Cobra
-7182 Venom Serpent
-7182 Venom Serpent
-8698 Lion Alligator
-8698 Lion Alligator
-8471 Oshaleon
-8471 Oshaleon
-7180 Venom Snake
-7180 Venom Snake
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+7215 Zombie Master
+4930 Mystic Tomato
+8011 Blackwing - Gale the Whirlwind
+6939 Card Trooper
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
+7570 Allure of Darkness
+6901 Instant Fusion
+6901 Instant Fusion
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-7166 Snake Rain
-7166 Snake Rain
-5537 Terraforming
-5537 Terraforming
-4812 Graceful Charity
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-7189 Venom Shot
-7189 Venom Shot
-7164 Venom Swamp
-7164 Venom Swamp
-7169 Rise of the Snake Deity
-7169 Rise of the Snake Deity
-7168 Snake Deity's Command
-7168 Snake Deity's Command
-6582 Damage Condenser
-6582 Damage Condenser
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
-7227 Venom Burn
-7227 Venom Burn
+4817 Mind Control
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4989 Call of the Haunted
+6078 Return from the Different Dimension
+4988 Dust Tornado
+4898 Snatch Steal
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+4049 Karbonala Warrior
+5528 Reaper on the Nightmare
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7371 Dark End Dragon
 
 [side]  # 0 cards

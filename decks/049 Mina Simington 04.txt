@@ -42,7 +42,7 @@
 7248 Trade-In
 4895 Upstart Goblin
 4895 Upstart Goblin
-4842 Monster Reborn
+4343 Raigeki
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon

@@ -1,64 +1,64 @@
 # RCP400 - Dueluka 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Lightsworn, place 2 at 10FDT by JC00K (https://formatlibrary.com/decks/39883, Format Library)
+# Edison list: Lightsworn, place 2 at BCS02 by Xico (https://formatlibrary.com/decks/20657, Format Library)
 
 [main]  # 40 cards
-6939 Card Trooper
-7596 Wulf, Lightsworn Beast
-7596 Wulf, Lightsworn Beast
-7596 Wulf, Lightsworn Beast
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7796 Aurkus, Lightsworn Druid
-7797 Ehren, Lightsworn Monk
-7594 Lumina, Lightsworn Summoner
-7178 Necro Gardna
-7849 Plaguespreader Zombie
-8089 Tragoedia
-6558 Gorz the Emissary of Darkness
 7599 Judgment Dragon
 7599 Judgment Dragon
-7574 Honest
-7574 Honest
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
 7593 Garoth, Lightsworn Warrior
 7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7797 Ehren, Lightsworn Monk
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7594 Lumina, Lightsworn Summoner
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+6939 Card Trooper
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7574 Honest
+7574 Honest
+6558 Gorz the Emissary of Darkness
+8089 Tragoedia
 7625 Solar Recharge
 7625 Solar Recharge
 7625 Solar Recharge
-6511 Pot of Avarice
-6511 Pot of Avarice
-6511 Pot of Avarice
 7868 Charge of the Light Brigade
-4821 Card Destruction
+5127 Cold Wave
 4891 Heavy Storm
+6161 Gold Sarcophagus
 5236 Foolish Burial
-4887 Mirror Force
-6278 Threatening Roar
-6278 Threatening Roar
+6213 Monster Reincarnation
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5993 Beckoning Light
+7400 Dimensional Prison
 4911 Painful Choice
 5446 Trap Dustshoot
 
 [extra]  # 15 cards
-7403 Chimeratech Fortress Dragon
 7987 Armory Arm
 7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
 7737 Magical Android
-8085 Tempest Magician
 7736 Goyo Guardian
 7548 Brionac, Dragon of the Ice Barrier
+8085 Tempest Magician
+7550 Flamvell Uruquizas
 7898 Black Rose Dragon
-7551 X-Saber Urbellum
-7734 Stardust Dragon
 7698 Colossal Fighter
-7864 Avenging Knight Parshath
+7734 Stardust Dragon
 7738 Thought Ruler Archfiend
 7735 Red Dragon Archfiend
 7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP123 - Bivin 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Turbo, place 1 at IMNWB25 by televisual (https://formatlibrary.com/decks/68910, Format Library)
 
 [main]  # 40 cards
-4716 Crab Turtle
-4524 Boulder Tortoise
-4526 Turtle Bird
-4455 30,000-Year White Turtle
-4599 Giant Turtle Who Feeds on Flames
-4095 Catapult Turtle
-8960 Naturia Bamboo Shoot
-5146 Island Turtle
-4199 Turtle Tiger
-6039 Grave Protector
-5934 Gora Turtle of Illusion
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-4917 UFO Turtle
-4509 Turtle Raccoon
-4183 Monsturtle
-5411 Gora Turtle
-5957 The Kick Man
-5885 Don Turtle
-7075 Crystal Beast Emerald Tortoise
-8808 Testudo erat Numen
-4698 Turtle Oath
-5099 Soul Exchange
+7423 Armageddon Knight
+7423 Armageddon Knight
+8011 Blackwing - Gale the Whirlwind
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7421 Dark Armed Dragon
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+6558 Gorz the Emissary of Darkness
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6939 Card Trooper
+7570 Allure of Darkness
 4803 Brain Control
-5315 Double Snare
-4315 Steel Shell
-6130 Hammer Shot
-6130 Hammer Shot
-5669 Big Bang Shot
-5669 Big Bang Shot
-6446 D.D. Trap Hole
-4836 Trap Hole
-6712 Forced Back
-5210 Jar of Greed
-5446 Trap Dustshoot
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+5236 Foolish Burial
+5328 Reinforcement of the Army
 5400 Bottomless Trap Hole
-4342 Dark Hole
-5624 Adhesion Trap Hole
-4691 Acid Trap Hole
+5660 Tribe-Infecting Virus
+6709 Icarus Attack
+6284 Deck Devastation Virus
+7400 Dimensional Prison
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

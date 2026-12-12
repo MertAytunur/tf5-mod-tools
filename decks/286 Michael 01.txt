@@ -1,60 +1,64 @@
 # RCP286 - Michael 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 9 at BEAK11 by GBO (https://formatlibrary.com/decks/75588, Format Library)
 
 [main]  # 40 cards
-8537 Darkness Neosphere
-8537 Darkness Neosphere
-5222 Dark Necrofear
-5222 Dark Necrofear
-9114 Delg the Dark Monarch
-9114 Delg the Dark Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6417 Cyber Archfiend
-6417 Cyber Archfiend
-7110 Archfiend General
-7110 Archfiend General
-5777 Terrorking Archfiend
-6879 Snipe Hunter
-8094 Fabled Gallabas
-8094 Fabled Gallabas
-4054 Sangan
-5772 Vilepawn Archfiend
-5772 Vilepawn Archfiend
-7894 Fabled Raven
-7894 Fabled Raven
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
-5791 Pandemonium
-5791 Pandemonium
+8283 Archlord Kristya
+8283 Archlord Kristya
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7595 Ryko, Lightsworn Hunter
+5251 Soul of Purity and Light
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7868 Charge of the Light Brigade
+5127 Cold Wave
+5236 Foolish Burial
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
-7570 Allure of Darkness
-5217 Lightning Vortex
-5005 Ring of Destruction
-5287 Rope of Life
-5287 Rope of Life
-4861 Solemn Judgment
-5544 Raigeki Break
-5544 Raigeki Break
-7229 Destructive Draw
-7229 Destructive Draw
-6438 Fire Darts
-6438 Fire Darts
+4891 Heavy Storm
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
+5993 Beckoning Light
+5993 Beckoning Light
+6278 Threatening Roar
+5660 Tribe-Infecting Virus
 
-[extra]  # 12 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7371 Dark End Dragon
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-7551 X-Saber Urbellum
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
 7550 Flamvell Uruquizas
-8415 Fabled Ragin
-8415 Fabled Ragin
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP399 - Dueluka 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn, place 3 at PBR57 by WagaMuffin (https://formatlibrary.com/decks/83424, Format Library)
 
 [main]  # 40 cards
-7352 Nurse Reficule the Fallen One
-7352 Nurse Reficule the Fallen One
-7352 Nurse Reficule the Fallen One
-4054 Sangan
-5882 Stealth Bird
-5882 Stealth Bird
-6000 Marshmallon
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-5520 A Cat of Ill Omen
-4108 Mask of Darkness
-4108 Mask of Darkness
-8292 Kuribon
-8292 Kuribon
-8292 Kuribon
-8351 Ancient Leaf
-8351 Ancient Leaf
-4909 Mystical Space Typhoon
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-4354 Swords of Revealing Light
-5151 Rain of Mercy
-5151 Rain of Mercy
-5151 Rain of Mercy
-6054 Level Limit - Area B
-4861 Solemn Judgment
-4861 Solemn Judgment
-4861 Solemn Judgment
-7234 Gift Card
-7234 Gift Card
-7234 Gift Card
-4694 Bad Reaction to Simochi
-4694 Bad Reaction to Simochi
-4694 Bad Reaction to Simochi
+7796 Aurkus, Lightsworn Druid
+6939 Card Trooper
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+5833 Chaos Sorcerer
+7421 Dark Armed Dragon
+7797 Ehren, Lightsworn Monk
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+8595 Shire, Lightsworn Spirit
+8089 Tragoedia
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+4803 Brain Control
+7868 Charge of the Light Brigade
+5236 Foolish Burial
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5993 Beckoning Light
 4887 Mirror Force
-4692 Widespread Ruin
-5799 Sakuretsu Armor
-5799 Sakuretsu Armor
+6078 Return from the Different Dimension
+6278 Threatening Roar
 4844 Pot of Greed
+5114 Torrential Tribute
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7372 Light End Dragon
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

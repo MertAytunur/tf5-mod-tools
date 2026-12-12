@@ -1,61 +1,65 @@
 # RCP231 - Odelia 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie TeleDAD, place 5 at RBET05 by Konbanwa (https://formatlibrary.com/decks/5744, Format Library)
 
-[main]  # 40 cards
-7839 Genex Neutron
-7839 Genex Neutron
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-4582 Giant Scorpion of the Tundra
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-4054 Sangan
-7718 Psychic Commander
-7718 Psychic Commander
-7718 Psychic Commander
-8098 Jurrac Monoloph
-8098 Jurrac Monoloph
+[main]  # 41 cards
+7423 Armageddon Knight
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+7561 Dark Grepher
+7561 Dark Grepher
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
 7716 Krebons
 7716 Krebons
 7716 Krebons
-7742 Battle Tuned
-7742 Battle Tuned
-7742 Battle Tuned
-5162 Creature Swap
-4667 Crush Card Virus
-4663 Megamorph
-7747 Emergency Teleport
-4909 Mystical Space Typhoon
-4818 Scapegoat
-4817 Mind Control
+7359 Mezuki
+4930 Mystic Tomato
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
 4803 Brain Control
-4354 Swords of Revealing Light
-9008 Solemn Warning
-9008 Solemn Warning
+7747 Emergency Teleport
+4891 Heavy Storm
+4817 Mind Control
+4900 Confiscation
+5328 Reinforcement of the Army
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
+4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
 4861 Solemn Judgment
-8583 Tuner's Barrier
-8583 Tuner's Barrier
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 13 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7698 Colossal Fighter
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7835 X-Saber Wayne
-7835 X-Saber Wayne
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,61 +1,64 @@
 # RCP358 - Wade 11
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Diva Hero, place 2 at RBET01 by SilchasRuin (https://formatlibrary.com/decks/1221, Format Library)
 
 [main]  # 40 cards
-7964 Ally of Justice Thunder Armor
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7540 Ally of Justice Clausolas
-7963 Ally of Justice Enemy Catcher
-7963 Ally of Justice Enemy Catcher
-7960 Ally Mind
-7960 Ally Mind
-7960 Ally Mind
-8407 Ally of Justice Omni-Weapon
-7827 Ally of Justice Unknown Crusher
-7827 Ally of Justice Unknown Crusher
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-8112 Ally of Justice Unlimiter
-8112 Ally of Justice Unlimiter
-7825 Ally Salvo
-7825 Ally Salvo
-7825 Ally Salvo
-4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
-7454 Fires of Doomsday
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8263 Snowman Eater
+8263 Snowman Eater
+8186 Spined Gillman
+6603 Treeborn Frog
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7376 Evil Hero Infernal Prodigy
+7376 Evil Hero Infernal Prodigy
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+4054 Sangan
+6558 Gorz the Emissary of Darkness
+5328 Reinforcement of the Army
+6672 E - Emergency Call
+4895 Upstart Goblin
+4895 Upstart Goblin
+4911 Painful Choice
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+6782 Future Fusion
+7570 Allure of Darkness
 4803 Brain Control
 5432 Book of Moon
-5005 Ring of Destruction
-4910 Giant Trunade
-8668 Machine Assembly Line
-8668 Machine Assembly Line
-5129 Limiter Removal
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5544 Raigeki Break
 5114 Torrential Tribute
 4887 Mirror Force
-5919 DNA Transplant
-5919 DNA Transplant
-5919 DNA Transplant
+4861 Solemn Judgment
+5446 Trap Dustshoot
 
-[extra]  # 13 cards
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-8417 Ally of Justice Decisive Armor
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7973 Ally of Justice Field Marshal
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
-7836 Ally of Justice Light Gazer
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+7403 Chimeratech Fortress Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
 7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+8196 Sea Dragon Lord Gishilnodon
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7987 Armory Arm
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP315 - Daisy 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Control, place 2 at PBR59 by Bakubrodie (https://formatlibrary.com/decks/87773, Format Library)
 
 [main]  # 40 cards
-9046 Dragunity Arma - Laevateinn
-9047 Dragunity Arma - Mistilteinn
-8719 Dragunity Angusticlavii
-8560 Dragunity Primus Pilus
-8388 Dragunity Dux
-8388 Dragunity Dux
-8559 Dragunity Militum
-8559 Dragunity Militum
-8559 Dragunity Militum
-8718 Dragunity Pilum
-8718 Dragunity Pilum
-8391 Dragunity Darkspear
-8391 Dragunity Darkspear
-8389 Dragunity Legionnaire
-9048 Dragunity Aklys
-9048 Dragunity Aklys
-8562 Dragunity Javelin
-8717 Dragunity Partisan
-8392 Dragunity Phalanx
-8716 Dragunity Corsesca
-8390 Dragunity Tribus
-8561 Dragunity Brandistock
-5345 Stamping Destruction
-5345 Stamping Destruction
-5345 Stamping Destruction
-4935 Rising Air Current
-4935 Rising Air Current
-4821 Card Destruction
-5537 Terraforming
-5537 Terraforming
-5660 Tribe-Infecting Virus
-9050 Dragon Mastery
-9050 Dragon Mastery
-9049 Dragon Ravine
-9049 Dragon Ravine
-6709 Icarus Attack
-6709 Icarus Attack
-6709 Icarus Attack
-5348 Burst Breath
-5348 Burst Breath
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+7602 Unifrog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+6424 Des Frog
+7943 Flip Flop Frog
+8318 Fishborg Blaster
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+8617 Battle Fader
+5908 Salvage
+5908 Salvage
+5908 Salvage
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+8197 One for One
+4343 Raigeki
+4891 Heavy Storm
+4803 Brain Control
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-8731 Dragunity Knight - Barcha
-8731 Dragunity Knight - Barcha
-8731 Dragunity Knight - Barcha
-8576 Dragunity Knight - Trident
-8576 Dragunity Knight - Trident
-8576 Dragunity Knight - Trident
-8427 Dragunity Knight - Gae Dearg
-8427 Dragunity Knight - Gae Dearg
-8427 Dragunity Knight - Gae Dearg
-8414 Dragunity Knight - Gae Bulg
-8414 Dragunity Knight - Gae Bulg
-8414 Dragunity Knight - Gae Bulg
-8548 Dragunity Knight - Vajrayana
-8548 Dragunity Knight - Vajrayana
-8548 Dragunity Knight - Vajrayana
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7696 Junk Warrior
+7737 Magical Android
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7549 Mist Wurm
 
 [side]  # 0 cards

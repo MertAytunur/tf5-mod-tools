@@ -31,7 +31,7 @@
 4817 Mind Control
 6432 Miracle Fusion
 6432 Miracle Fusion
-4481 Sinister Serpent
+4842 Monster Reborn
 5328 Reinforcement of the Army
 8058 Assault Mode Activate
 4887 Mirror Force

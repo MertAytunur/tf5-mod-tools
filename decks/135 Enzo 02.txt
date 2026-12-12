@@ -1,48 +1,64 @@
 # RCP135 - Enzo 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Cat Control, place 5 at ETEFC03 by Skynoon (https://formatlibrary.com/decks/39636, Format Library)
 
 [main]  # 40 cards
-6640 Exxod, Master of The Guard
-6640 Exxod, Master of The Guard
-6322 Criosphinx
-6322 Criosphinx
-6321 Hieracosphinx
-5422 Guardian Sphinx
-5422 Guardian Sphinx
-5422 Guardian Sphinx
-5703 Arsenal Summoner
-5703 Arsenal Summoner
-5703 Arsenal Summoner
-6330 Guardian Statue
-6330 Guardian Statue
-6254 Golem Sentry
-6254 Golem Sentry
-5427 Des Lacooda
-5427 Des Lacooda
-4597 Morphing Jar
-6331 Medusa Worm
-6331 Medusa Worm
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+6262 Rescue Cat
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+5526 Spirit Reaper
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+5127 Cold Wave
 4891 Heavy Storm
+5217 Lightning Vortex
+4817 Mind Control
 4909 Mystical Space Typhoon
-6642 Canyon
-6642 Canyon
-5432 Book of Moon
-5432 Book of Moon
-4678 Harpie's Feather Duster
-4910 Giant Trunade
-5232 Judgment of Anubis
-5441 Curse of Royal
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
-5737 Staunch Defender
-5737 Staunch Defender
-5737 Staunch Defender
-5439 Ordeal of a Traveler
-5439 Ordeal of a Traveler
-9140 D2 Shield
-9140 D2 Shield
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+5005 Ring of Destruction
+4887 Mirror Force
+5114 Torrential Tribute
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8038 Arcanite Magician
+7987 Armory Arm
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

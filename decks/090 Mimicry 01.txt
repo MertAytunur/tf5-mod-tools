@@ -1,32 +1,22 @@
 # RCP090 - Mimicry 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gadget, place 2 at SJCED10 by Renaldo Lainez (https://formatlibrary.com/decks/2982, Format Library)
+# Edison list: Gadget, place None at None by danielomaster (https://formatlibrary.com/decks/35510, Format Library)
 
 [main]  # 40 cards
 8011 Blackwing - Gale the Whirlwind
-6390 Cyber Dragon
-6390 Cyber Dragon
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-6558 Gorz the Emissary of Darkness
-6151 Green Gadget
 6151 Green Gadget
 6151 Green Gadget
 7849 Plaguespreader Zombie
 6155 Red Gadget
 6155 Red Gadget
-6155 Red Gadget
 8089 Tragoedia
 6156 Yellow Gadget
 6156 Yellow Gadget
-6156 Yellow Gadget
-4835 Fissure
-4835 Fissure
 4835 Fissure
 6130 Hammer Shot
 6130 Hammer Shot
-4891 Heavy Storm
 5217 Lightning Vortex
 5129 Limiter Removal
 4909 Mystical Space Typhoon
@@ -36,13 +26,23 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
-4812 Graceful Charity
+4842 Monster Reborn
 4887 Mirror Force
-6279 Phoenix Wing Wind Blast
 5399 Royal Oppression
-5399 Royal Oppression
+8609 Starlight Road
 5114 Torrential Tribute
+4851 Ultimate Offering
+4851 Ultimate Offering
+4861 Solemn Judgment
+7349 Dark Bribe
+4803 Brain Control
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6155 Red Gadget
+6151 Green Gadget
+6156 Yellow Gadget
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon

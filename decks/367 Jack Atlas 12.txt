@@ -1,57 +1,64 @@
 # RCP367 - Jack Atlas 12
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 1 at DDEV04 by Fitz (https://formatlibrary.com/decks/27768, Format Library)
 
 [main]  # 40 cards
-7991 Vice Dragon
-7991 Vice Dragon
-7706 Big Piece Golem
-7706 Big Piece Golem
-9012 Dust Lord Ash Gash
-9012 Dust Lord Ash Gash
-8008 Trap Eater
-7871 Mad Archfiend
-7871 Mad Archfiend
-7871 Mad Archfiend
-7705 Medium Piece Golem
-7705 Medium Piece Golem
-7704 Small Piece Golem
-7708 Dark Resonator
-7708 Dark Resonator
-7708 Dark Resonator
-6044 King of the Swamp
-6044 King of the Swamp
-8989 Pestilence
-4891 Heavy Storm
-5660 Tribe-Infecting Virus
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7567 Prime Material Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7094 Exploder Dragon
+6939 Card Trooper
+5526 Spirit Reaper
+8263 Snowman Eater
+8263 Snowman Eater
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6558 Gorz the Emissary of Darkness
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
 4803 Brain Control
-9136 Cursed Bill
-4910 Giant Trunade
-9134 Darkworld Shackles
-4837 Polymerization
-4837 Polymerization
-8990 Cursed Armaments
-3656 Powerful Rebirth
-3656 Powerful Rebirth
-8216 Crimson Fire
-7758 Synchro Deflector
-7757 Spacegate
-8217 Tuner Capture
-8063 Nightmare Archfiends
-8062 Half or Nothing
-7924 Lineage of Destruction
-7922 Prideful Roar
-7923 Revival Gift
+4891 Heavy Storm
+4909 Mystical Space Typhoon
 4989 Call of the Haunted
+5446 Trap Dustshoot
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4988 Dust Tornado
+5660 Tribe-Infecting Virus
+8609 Starlight Road
 
-[extra]  # 9 cards
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
-7732 Multiple Piece Golem
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+8192 Exploder Dragonwing
+7734 Stardust Dragon
+7698 Colossal Fighter
 7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-9040 Dark Highlander
-9040 Dark Highlander
-9040 Dark Highlander
+8195 Trident Dragion
 
 [side]  # 0 cards

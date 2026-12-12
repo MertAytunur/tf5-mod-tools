@@ -1,63 +1,64 @@
 # RCP368 - Jack Atlas 13
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 8 at SDS01 by GelsenHandy (https://formatlibrary.com/decks/34076, Format Library)
 
 [main]  # 40 cards
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-8783 Archfiend Interceptor
-8783 Archfiend Interceptor
-8783 Archfiend Interceptor
-7871 Mad Archfiend
-7871 Mad Archfiend
-7871 Mad Archfiend
-9086 Lancer Archfiend
-9086 Lancer Archfiend
-9086 Lancer Archfiend
-7708 Dark Resonator
-7708 Dark Resonator
-7708 Dark Resonator
-8786 Flare Resonator
-8786 Flare Resonator
-8010 Dark Tinker
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+8176 Koa'ki Meiru Drago
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7567 Prime Material Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6939 Card Trooper
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+5526 Spirit Reaper
+7849 Plaguespreader Zombie
+6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4895 Upstart Goblin
+4895 Upstart Goblin
+5835 Black Luster Soldier - Envoy of the Beginning
+6901 Instant Fusion
 4891 Heavy Storm
-4907 The Forceful Sentry
-4817 Mind Control
+4909 Mystical Space Typhoon
 4803 Brain Control
-4310 Axe of Despair
-4310 Axe of Despair
-4910 Giant Trunade
-5786 Falling Down
-5786 Falling Down
-5786 Falling Down
-3656 Powerful Rebirth
-3656 Powerful Rebirth
-3656 Powerful Rebirth
-5622 Rivalry of Warlords
-5622 Rivalry of Warlords
-5622 Rivalry of Warlords
-5114 Torrential Tribute
+4817 Mind Control
+7400 Dimensional Prison
 4887 Mirror Force
-5796 Archfiend's Roar
-5796 Archfiend's Roar
-5796 Archfiend's Roar
+5446 Trap Dustshoot
 4989 Call of the Haunted
+4861 Solemn Judgment
+4988 Dust Tornado
+6078 Return from the Different Dimension
+5914 Compulsory Evacuation Device
 
 [extra]  # 15 cards
-7371 Dark End Dragon
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-9040 Dark Highlander
-9040 Dark Highlander
-9040 Dark Highlander
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
+7987 Armory Arm
+7552 Ally of Justice Catastor
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7371 Dark End Dragon
+8195 Trident Dragion
+7403 Chimeratech Fortress Dragon
+4174 Darkfire Dragon
+5502 Five-Headed Dragon
 
 [side]  # 0 cards

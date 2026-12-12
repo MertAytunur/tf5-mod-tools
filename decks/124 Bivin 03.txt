@@ -1,48 +1,67 @@
 # RCP124 - Bivin 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Turbo, place 1 at PBR54 by romano (https://formatlibrary.com/decks/77372, Format Library)
 
-[main]  # 40 cards
-8269 Skull Flame
-4095 Catapult Turtle
-4095 Catapult Turtle
-4095 Catapult Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-4917 UFO Turtle
-5411 Gora Turtle
-5411 Gora Turtle
-5411 Gora Turtle
-8270 Burning Skull Head
-8270 Burning Skull Head
-8270 Burning Skull Head
-4922 Nimble Momonga
-4922 Nimble Momonga
-4922 Nimble Momonga
-8808 Testudo erat Numen
-8808 Testudo erat Numen
-8808 Testudo erat Numen
-5162 Creature Swap
-4812 Graceful Charity
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5119 Jam Breeding Machine
+[main]  # 43 cards
+7423 Armageddon Knight
+7423 Armageddon Knight
+8011 Blackwing - Gale the Whirlwind
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+7421 Dark Armed Dragon
+7561 Dark Grepher
+7561 Dark Grepher
+6558 Gorz the Emissary of Darkness
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+7570 Allure of Darkness
+5432 Book of Moon
 4803 Brain Control
-4938 Messenger of Peace
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-5134 Gravity Bind
-5210 Jar of Greed
+6941 Burial from a Different Dimension
+7868 Charge of the Light Brigade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+7400 Dimensional Prison
+4898 Snatch Steal
 4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
 5446 Trap Dustshoot
-9140 D2 Shield
-9140 D2 Shield
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5990 Wall of Revealing Light
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

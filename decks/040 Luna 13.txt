@@ -1,63 +1,64 @@
 # RCP040 - Luna 13
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 1 at DDS02 by Keegan (https://formatlibrary.com/decks/2790, Format Library)
 
 [main]  # 40 cards
-8811 Batteryman Fuel Cell
-8811 Batteryman Fuel Cell
-7603 Batteryman Charger
-7603 Batteryman Charger
-7603 Batteryman Charger
+8283 Archlord Kristya
+8283 Archlord Kristya
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+5824 Freed the Brave Wanderer
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
 7574 Honest
 7574 Honest
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-8168 Morphtronic Scopen
-8168 Morphtronic Scopen
-6339 Batteryman AA
-6339 Batteryman AA
-6339 Batteryman AA
-8082 Rai-Mei
-8082 Rai-Mei
-6703 Batteryman D
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-7605 Batteryman Micro-Cell
-8829 Wattcube
-8829 Wattcube
-4891 Heavy Storm
-4663 Megamorph
-5660 Tribe-Infecting Virus
-6542 Inferno Reckless Summon
-6542 Inferno Reckless Summon
-6542 Inferno Reckless Summon
-7629 Short Circuit
-7629 Short Circuit
-7629 Short Circuit
+7050 Nova Summoner
+7050 Nova Summoner
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-5212 United We Stand
-5212 United We Stand
-6348 Battery Charger
-6348 Battery Charger
-6348 Battery Charger
-4910 Giant Trunade
-4866 Royal Decree
-4866 Royal Decree
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+4343 Raigeki
+4989 Call of the Haunted
+4887 Mirror Force
+6078 Return from the Different Dimension
+5399 Royal Oppression
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-8917 Vylon Epsilon
-7864 Avenging Knight Parshath
-7738 Thought Ruler Archfiend
-7372 Light End Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8137 Power Tool Dragon
-8916 Vylon Sigma
-7697 Gaia Knight, the Force of Earth
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
 7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

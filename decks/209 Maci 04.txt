@@ -1,54 +1,64 @@
 # RCP209 - Maci 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Control, place 1 at PBR28 by aalvarado (https://formatlibrary.com/decks/43380, Format Library)
 
 [main]  # 40 cards
-6735 Expressroid
-6735 Expressroid
-6735 Expressroid
-6738 Submarineroid
-6738 Submarineroid
-6738 Submarineroid
-6386 Steamroid
-6386 Steamroid
-6386 Steamroid
-6741 Stealthroid
-6743 Truckroid
-6743 Truckroid
-6743 Truckroid
-6387 Drillroid
-6387 Drillroid
-6387 Drillroid
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 6939 Card Trooper
-3762 Kiteroid
-3762 Kiteroid
+6390 Cyber Dragon
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+5961 Legendary Jujitsu Master
+6308 Machina Force
+6308 Machina Force
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+4803 Brain Control
+7868 Charge of the Light Brigade
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-6748 Vehicroid Connection Zone
-6748 Vehicroid Connection Zone
-6748 Vehicroid Connection Zone
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-6782 Future Fusion
-6782 Future Fusion
-6782 Future Fusion
-5129 Limiter Removal
-5129 Limiter Removal
-5114 Torrential Tribute
-4887 Mirror Force
-7466 Chain Material
-7466 Chain Material
-7466 Chain Material
+6511 Pot of Avarice
+6511 Pot of Avarice
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
 4342 Dark Hole
-4989 Call of the Haunted
+4887 Mirror Force
+5544 Raigeki Break
+4861 Solemn Judgment
+8609 Starlight Road
+5446 Trap Dustshoot
 
-[extra]  # 6 cards
-6835 Super Vehicroid - Stealth Union
-6835 Super Vehicroid - Stealth Union
-6835 Super Vehicroid - Stealth Union
-6739 Super Vehicroid Jumbo Drill
-6739 Super Vehicroid Jumbo Drill
-6739 Super Vehicroid Jumbo Drill
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

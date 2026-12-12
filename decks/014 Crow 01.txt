@@ -1,6 +1,6 @@
 # RCP014 - Crow 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Blackwing, place 1 at EWCQ12 by M - Final Boss (https://formatlibrary.com/decks/73069, Format Library)
+# Edison list: Blackwing, place 1 at PBR47 by daje_roma (https://formatlibrary.com/decks/66628, Format Library)
 
 [main]  # 40 cards
 8162 Blackwing - Blizzard the Far North
@@ -20,45 +20,45 @@
 8013 Blackwing - Sirocco the Dawn
 8013 Blackwing - Sirocco the Dawn
 8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
 7421 Dark Armed Dragon
 7570 Allure of Darkness
 8203 Black Whirlwind
 8203 Black Whirlwind
 4803 Brain Control
-4909 Mystical Space Typhoon
 4891 Heavy Storm
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
+4909 Mystical Space Typhoon
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-6709 Icarus Attack
-6709 Icarus Attack
-6709 Icarus Attack
-5114 Torrential Tribute
-4887 Mirror Force
 7400 Dimensional Prison
-4342 Dark Hole
+4667 Crush Card Virus
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 4861 Solemn Judgment
-4863 Seven Tools of the Bandit
-4863 Seven Tools of the Bandit
+4887 Mirror Force
+5114 Torrential Tribute
 5399 Royal Oppression
+8609 Starlight Road
 5446 Trap Dustshoot
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7552 Ally of Justice Catastor
-7737 Magical Android
-7548 Brionac, Dragon of the Ice Barrier
-7736 Goyo Guardian
-8193 Blackwing Armed Wing
-8193 Blackwing Armed Wing
+7549 Mist Wurm
+8476 Blackwing - Silverwind the Ascendant
+7698 Colossal Fighter
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7734 Stardust Dragon
 7898 Black Rose Dragon
 8036 Blackwing Armor Master
-8036 Blackwing Armor Master
-7698 Colossal Fighter
-7734 Stardust Dragon
-7738 Thought Ruler Archfiend
-7371 Dark End Dragon
-8476 Blackwing - Silverwind the Ascendant
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7552 Ally of Justice Catastor
 
 [side]  # 0 cards

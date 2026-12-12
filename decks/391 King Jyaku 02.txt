@@ -1,6 +1,6 @@
 # RCP391 - King Jyaku 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Dragon Beat, place 3 at BCS03 by NutterCucker (https://formatlibrary.com/decks/20313, Format Library)
+# Edison list: Dragon Beat, place 2 at DDEV03 by Xico (https://formatlibrary.com/decks/19381, Format Library)
 
 [main]  # 40 cards
 7557 Red-Eyes Darkness Metal Dragon
@@ -23,22 +23,22 @@
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
-6821 Light and Darkness Dragon
 6782 Future Fusion
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
+5905 Smashing Ground
 4803 Brain Control
 4891 Heavy Storm
 5432 Book of Moon
 5432 Book of Moon
 4909 Mystical Space Typhoon
 5675 My Body as a Shield
-5905 Smashing Ground
 7400 Dimensional Prison
-4966 Premature Burial
+5005 Ring of Destruction
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 8609 Starlight Road
+4988 Dust Tornado
 4989 Call of the Haunted
 4861 Solemn Judgment
 5446 Trap Dustshoot
@@ -48,17 +48,17 @@
 7403 Chimeratech Fortress Dragon
 5502 Five-Headed Dragon
 5502 Five-Headed Dragon
+7987 Armory Arm
 7552 Ally of Justice Catastor
-7734 Stardust Dragon
-7898 Black Rose Dragon
 7737 Magical Android
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
 7899 Iron Chain Dragon
 7736 Goyo Guardian
-7698 Colossal Fighter
-7734 Stardust Dragon
 8090 Ancient Fairy Dragon
-7550 Flamvell Uruquizas
-7987 Armory Arm
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
 
 [side]  # 0 cards

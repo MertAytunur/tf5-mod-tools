@@ -1,63 +1,64 @@
 # RCP158 - Masha 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 3 at YRS30 by Keegan (https://formatlibrary.com/decks/2455, Format Library)
 
 [main]  # 40 cards
-6100 Horus the Black Flame Dragon LV8
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7210 Frost and Flame Dragon
-7210 Frost and Flame Dragon
-6099 Horus the Black Flame Dragon LV6
-6099 Horus the Black Flame Dragon LV6
-7486 Skreech
-7486 Skreech
-7017 Blizzard Dragon
-7017 Blizzard Dragon
-6098 Horus the Black Flame Dragon LV4
-6098 Horus the Black Flame Dragon LV4
-8263 Snowman Eater
-8263 Snowman Eater
+8005 Debris Dragon
 7094 Exploder Dragon
-7094 Exploder Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+6821 Light and Darkness Dragon
 6118 Masked Dragon
 6118 Masked Dragon
-7689 Magna Drago
-7689 Magna Drago
-4891 Heavy Storm
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
-5355 Shrink
-5660 Tribe-Infecting Virus
-5345 Stamping Destruction
-5345 Stamping Destruction
+6118 Masked Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8143 Totem Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+7343 White Night Dragon
+5377 Yamata Dragon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-6433 Dragon's Mirror
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
 6782 Future Fusion
-6133 Level Up!
-6078 Return from the Different Dimension
-4866 Royal Decree
-4866 Royal Decree
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+4842 Monster Reborn
+4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 5502 Five-Headed Dragon
 5502 Five-Headed Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
 8195 Trident Dragion
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-8974 Scrap Dragon
-8974 Scrap Dragon
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-8262 Gungnir, Dragon of the Ice Barrier
-7899 Iron Chain Dragon
-7899 Iron Chain Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
 
 [side]  # 0 cards

@@ -1,48 +1,64 @@
 # RCP177 - Lily 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Frog Monarch, place 1 at IMNCS06 by Ez2Slayu (https://formatlibrary.com/decks/89756, Format Library)
 
 [main]  # 40 cards
-4028 Summoned Skull
-4028 Summoned Skull
-4028 Summoned Skull
-7192 Renge, Gatekeeper of Dark World
-7192 Renge, Gatekeeper of Dark World
-7192 Renge, Gatekeeper of Dark World
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5762 Archfiend Soldier
-5004 Vorse Raider
-5004 Vorse Raider
-5004 Vorse Raider
-4027 Exodia the Forbidden One
-5760 D.D. Trainer
-5760 D.D. Trainer
-5760 D.D. Trainer
-4024 Left Leg of the Forbidden One
-4026 Left Arm of the Forbidden One
-4023 Right Leg of the Forbidden One
-4025 Right Arm of the Forbidden One
-7488 Veil of Darkness
-7488 Veil of Darkness
-7453 Dark Eruption
-7389 Hand Destruction
-7389 Hand Destruction
-7389 Hand Destruction
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-7570 Allure of Darkness
-6129 Dark Factory of Mass Production
-5849 Reload
-5849 Reload
-5849 Reload
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+6558 Gorz the Emissary of Darkness
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+6603 Treeborn Frog
+4803 Brain Control
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4895 Upstart Goblin
+4895 Upstart Goblin
+4898 Snatch Steal
+7473 Drastic Drop Off
+7473 Drastic Drop Off
+7473 Drastic Drop Off
+5404 Drop Off
+5404 Drop Off
+5404 Drop Off
+6147 Mind Crush
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

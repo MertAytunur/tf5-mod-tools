@@ -1,59 +1,66 @@
 # RCP287 - Michael 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 9 at EWCQ14 by James_A (https://formatlibrary.com/decks/85015, Format Library)
 
-[main]  # 40 cards
-8537 Darkness Neosphere
-5222 Dark Necrofear
-5222 Dark Necrofear
-6476 Infernal Incinerator
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6417 Cyber Archfiend
-6417 Cyber Archfiend
-6417 Cyber Archfiend
-7110 Archfiend General
-7110 Archfiend General
-6879 Snipe Hunter
-8094 Fabled Gallabas
-8094 Fabled Gallabas
-4054 Sangan
-5772 Vilepawn Archfiend
-5772 Vilepawn Archfiend
-7894 Fabled Raven
-7894 Fabled Raven
+[main]  # 42 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+8595 Shire, Lightsworn Spirit
+7599 Judgment Dragon
+7599 Judgment Dragon
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7594 Lumina, Lightsworn Summoner
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7593 Garoth, Lightsworn Warrior
+7796 Aurkus, Lightsworn Druid
+7797 Ehren, Lightsworn Monk
+6939 Card Trooper
+7246 Herald of Creation
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+5236 Foolish Burial
 4891 Heavy Storm
-4909 Mystical Space Typhoon
-5791 Pandemonium
-5791 Pandemonium
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-7570 Allure of Darkness
-4667 Crush Card Virus
-5287 Rope of Life
-5287 Rope of Life
-4861 Solemn Judgment
+5127 Cold Wave
+7868 Charge of the Light Brigade
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+6213 Monster Reincarnation
+5993 Beckoning Light
+5993 Beckoning Light
 5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-4887 Mirror Force
-7229 Destructive Draw
-7229 Destructive Draw
-7229 Destructive Draw
-6438 Fire Darts
-6438 Fire Darts
+6278 Threatening Roar
+5005 Ring of Destruction
 
-[extra]  # 11 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7371 Dark End Dragon
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-7551 X-Saber Urbellum
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7737 Magical Android
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+8085 Tempest Magician
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
-8415 Fabled Ragin
-8415 Fabled Ragin
+8333 Ancient Sacred Wyvern
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7864 Avenging Knight Parshath
+7549 Mist Wurm
 
 [side]  # 0 cards

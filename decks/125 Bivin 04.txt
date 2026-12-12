@@ -1,48 +1,64 @@
 # RCP125 - Bivin 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vayu Turbo, place 1 at PBR60 by Chessprime1 (https://formatlibrary.com/decks/89175, Format Library)
 
 [main]  # 40 cards
-8269 Skull Flame
-4095 Catapult Turtle
-7203 King Pyron
-7203 King Pyron
-4917 UFO Turtle
-4917 UFO Turtle
-4917 UFO Turtle
-5411 Gora Turtle
-5411 Gora Turtle
-5411 Gora Turtle
-8270 Burning Skull Head
-8270 Burning Skull Head
-8270 Burning Skull Head
-4922 Nimble Momonga
-4922 Nimble Momonga
-4922 Nimble Momonga
-8808 Testudo erat Numen
-8808 Testudo erat Numen
-8808 Testudo erat Numen
-5162 Creature Swap
-5162 Creature Swap
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+6939 Card Trooper
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
+7421 Dark Armed Dragon
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+8011 Blackwing - Gale the Whirlwind
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+5328 Reinforcement of the Army
+5236 Foolish Burial
+7570 Allure of Darkness
 4803 Brain Control
-4938 Messenger of Peace
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
-4836 Trap Hole
-4836 Trap Hole
-5134 Gravity Bind
-4887 Mirror Force
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6941 Burial from a Different Dimension
+6078 Return from the Different Dimension
+7400 Dimensional Prison
+7400 Dimensional Prison
+4481 Sinister Serpent
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
 5446 Trap Dustshoot
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5005 Ring of Destruction
-5005 Ring of Destruction
-5005 Ring of Destruction
-5990 Wall of Revealing Light
+4861 Solemn Judgment
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8476 Blackwing - Silverwind the Ascendant
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
 
 [side]  # 0 cards

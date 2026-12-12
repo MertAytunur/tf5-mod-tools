@@ -1,48 +1,65 @@
 # RCP164 - Rie 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Amaryllis, place 3 at UTWT23 by straightouttacompton69 (https://formatlibrary.com/decks/27495, Format Library)
 
-[main]  # 40 cards
-8089 Tragoedia
-9176 Steelswarm Girastag
-9176 Steelswarm Girastag
-9176 Steelswarm Girastag
-6558 Gorz the Emissary of Darkness
-9175 Steelswarm Moth
-9175 Steelswarm Moth
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-9174 Steelswarm Mantis
-9174 Steelswarm Mantis
-7423 Armageddon Knight
-7423 Armageddon Knight
-7561 Dark Grepher
-7561 Dark Grepher
+[main]  # 41 cards
+7143 Botanical Lion
 6939 Card Trooper
-9171 Steelswarm Scout
-9171 Steelswarm Scout
-9170 Steelswarm Cell
-9170 Steelswarm Cell
-9170 Steelswarm Cell
-7151 Recurring Nightmare
-7151 Recurring Nightmare
-4891 Heavy Storm
-5236 Foolish Burial
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
-9184 First Step Towards Infestation
+6654 Dandylion
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+5485 Lord Poison
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4597 Morphing Jar
+7178 Necro Gardna
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
 4803 Brain Control
-5328 Reinforcement of the Army
-4910 Giant Trunade
-7570 Allure of Darkness
-5114 Torrential Tribute
-9187 Infestation Wave
-9187 Infestation Wave
-5400 Bottomless Trap Hole
-4667 Crush Card Virus
+7868 Charge of the Light Brigade
+7519 D.D.R. - Different Dimension Reincarnation
+5236 Foolish Burial
+4891 Heavy Storm
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+7903 Mark of the Rose
+4911 Painful Choice
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
 4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7668 Queen of Thorns
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP098 - Hose 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Evil Hero, place 7 at RBET06 by dave (https://formatlibrary.com/decks/25230, Format Library)
 
 [main]  # 40 cards
 6558 Gorz the Emissary of Darkness
-5833 Chaos Sorcerer
-7659 Kuraz the Light Monarch
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-6239 Granmarg the Rock Monarch
-6239 Granmarg the Rock Monarch
-6114 Mobius the Frost Monarch
-6114 Mobius the Frost Monarch
-7117 Raiza the Storm Monarch
-7117 Raiza the Storm Monarch
-5965 Zaborg the Thunder Monarch
+7258 Evil Hero Malicious Edge
+7258 Evil Hero Malicious Edge
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+8263 Snowman Eater
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7706 Big Piece Golem
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
 6770 Neo-Spacian Grand Mole
-4597 Morphing Jar
-4064 Kuriboh
-4064 Kuriboh
-6314 Winged Kuriboh
-6314 Winged Kuriboh
-6901 Instant Fusion
-6901 Instant Fusion
-5505 Enemy Controller
-4844 Pot of Greed
-4891 Heavy Storm
-6636 The Flute of Summoning Kuriboh
-6636 The Flute of Summoning Kuriboh
-5099 Soul Exchange
-5099 Soul Exchange
-4909 Mystical Space Typhoon
+7405 Fossil Dyna Pachycephalo
+5328 Reinforcement of the Army
+6672 E - Emergency Call
+6672 E - Emergency Call
+5432 Book of Moon
 4803 Brain Control
 7381 Dark Calling
 7381 Dark Calling
-5632 Fiend's Sanctuary
-5632 Fiend's Sanctuary
+7381 Dark Calling
+6782 Future Fusion
+4891 Heavy Storm
 6432 Miracle Fusion
 6432 Miracle Fusion
-9008 Solemn Warning
-9008 Solemn Warning
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5544 Raigeki Break
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4844 Pot of Greed
+4887 Mirror Force
+6078 Return from the Different Dimension
 4861 Solemn Judgment
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-7261 Evil Hero Dark Gaia
-7261 Evil Hero Dark Gaia
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 8129 Elemental Hero Absolute Zero
 8129 Elemental Hero Absolute Zero
-8592 Elemental Hero Great Tornado
-8592 Elemental Hero Great Tornado
-8545 Elemental Hero The Shining
-8545 Elemental Hero The Shining
+8129 Elemental Hero Absolute Zero
 8122 Elemental Hero Gaia
 8122 Elemental Hero Gaia
-6535 Elemental Hero Steam Healer
-6535 Elemental Hero Steam Healer
-6657 Elemental Hero Mariner
-6657 Elemental Hero Mariner
-7736 Goyo Guardian
+7177 Elemental Hero Magma Neos
+6731 Elemental Hero Terra Firma
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7380 Evil Hero Malicious Fiend
+7380 Evil Hero Malicious Fiend
+7732 Multiple Piece Golem
+7734 Stardust Dragon
 
 [side]  # 0 cards

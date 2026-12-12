@@ -1,48 +1,64 @@
 # RCP043 - Carly Carmine 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Turbo, place 2 at DSENQ02 by Cats (https://formatlibrary.com/decks/53753, Format Library)
 
 [main]  # 40 cards
-3625 Fortune Fairy Chee
-3624 Fortune Fairy Ann
-3623 Fortune Fairy Swee
-3623 Fortune Fairy Swee
-3623 Fortune Fairy Swee
-3622 Fortune Fairy Hu
-3622 Fortune Fairy Hu
-3622 Fortune Fairy Hu
-6413 Jerry Beans Man
-6413 Jerry Beans Man
-6413 Jerry Beans Man
-5643 Sonic Duck
-5643 Sonic Duck
-5643 Sonic Duck
-3621 Fortune Fairy En
-3621 Fortune Fairy En
-3621 Fortune Fairy En
-3620 Fortune Fairy Hikari
-3620 Fortune Fairy Hikari
-3620 Fortune Fairy Hikari
-3626 Unacceptable Result
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+7535 Flamvell Guard
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+8176 Koa'ki Meiru Drago
+7567 Prime Material Dragon
+7401 Vortex Trooper
+8089 Tragoedia
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+4821 Card Destruction
+6901 Instant Fusion
+6901 Instant Fusion
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+4895 Upstart Goblin
+5433 Mirage of Nightmare
+6782 Future Fusion
+6511 Pot of Avarice
 4891 Heavy Storm
-3628 Miracle Stone
-3628 Miracle Stone
-3628 Miracle Stone
-3627 Luck Loan
-3627 Luck Loan
 4910 Giant Trunade
-4898 Snatch Steal
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-6055 Enchanting Fitting Room
-6055 Enchanting Fitting Room
-5849 Reload
-5849 Reload
-6912 Justi-Break
-6912 Justi-Break
-6912 Justi-Break
-4887 Mirror Force
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7898 Black Rose Dragon
+8333 Ancient Sacred Wyvern
+7734 Stardust Dragon
+8195 Trident Dragion
+4300 Dragoness the Wicked Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+6657 Elemental Hero Mariner
+7179 Ojama Knight
+5502 Five-Headed Dragon
 
 [side]  # 0 cards

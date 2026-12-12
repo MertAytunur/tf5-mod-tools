@@ -1,24 +1,23 @@
 # RCP108 - Dean 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gladiator Beast, place 1 at PBR56 by simpson7882 (https://formatlibrary.com/decks/81930, Format Library)
+# Edison list: Gladiator Beast, place 1 at PBR49 by simpson7882 (https://formatlibrary.com/decks/68937, Format Library)
 
-[main]  # 42 cards
+[main]  # 41 cards
 6558 Gorz the Emissary of Darkness
-7491 Elemental Hero Prisma
-7491 Elemental Hero Prisma
 6784 Elemental Hero Stratos
-7285 Gladiator Beast Bestiari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
 7432 Gladiator Beast Darius
 7722 Gladiator Beast Equeste
 7722 Gladiator Beast Equeste
-7286 Gladiator Beast Laquari
-7286 Gladiator Beast Laquari
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7285 Gladiator Beast Bestiari
+6262 Rescue Cat
 7284 Gladiator Beast Murmillo
 8083 Gladiator Beast Retiari
 8025 Gladiator Beast Samnite
-8025 Gladiator Beast Samnite
 7289 Gladiator Beast Secutor
-6262 Rescue Cat
 7482 Test Tiger
 7482 Test Tiger
 7482 Test Tiger
@@ -28,39 +27,39 @@
 4891 Heavy Storm
 5328 Reinforcement of the Army
 5905 Smashing Ground
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
+8223 Trap Stun
+8223 Trap Stun
+8223 Trap Stun
+7400 Dimensional Prison
+4911 Painful Choice
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-7400 Dimensional Prison
-7400 Dimensional Prison
-4842 Monster Reborn
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
-4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4861 Solemn Judgment
-5114 Torrential Tribute
-8223 Trap Stun
-8223 Trap Stun
-8223 Trap Stun
 5446 Trap Dustshoot
+8609 Starlight Road
+4989 Call of the Haunted
+4887 Mirror Force
+5114 Torrential Tribute
 
 [extra]  # 15 cards
-7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7303 Gladiator Beast Heraklinos
 7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7738 Thought Ruler Archfiend
 7734 Stardust Dragon
 7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
 7898 Black Rose Dragon
-7738 Thought Ruler Archfiend
 7552 Ally of Justice Catastor
+7549 Mist Wurm
 
 [side]  # 0 cards

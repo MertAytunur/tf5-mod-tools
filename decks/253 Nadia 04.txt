@@ -1,63 +1,64 @@
 # RCP253 - Nadia 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Jinzo Machina, place 2 at ELCQ26C by Leonhard (https://formatlibrary.com/decks/89865, Format Library)
 
 [main]  # 40 cards
-6973 Reign-Beaux, Overlord of Dark World
+6390 Cyber Dragon
+6390 Cyber Dragon
+7421 Dark Armed Dragon
 6558 Gorz the Emissary of Darkness
-5833 Chaos Sorcerer
-6504 Sillva, Warlord of Dark World
-6504 Sillva, Warlord of Dark World
-6504 Sillva, Warlord of Dark World
-6505 Goldd, Wu-Lord of Dark World
-6505 Goldd, Wu-Lord of Dark World
-6505 Goldd, Wu-Lord of Dark World
-6390 Cyber Dragon
-6390 Cyber Dragon
-8094 Fabled Gallabas
-4054 Sangan
-8556 The Fabled Cerburrel
-8556 The Fabled Cerburrel
-7894 Fabled Raven
-7894 Fabled Raven
-4597 Morphing Jar
-3785 Cyril, Monk of Dark World
-3785 Cyril, Monk of Dark World
-6512 Dark World Lightning
-6512 Dark World Lightning
-6512 Dark World Lightning
-4891 Heavy Storm
-4909 Mystical Space Typhoon
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+7716 Krebons
+7716 Krebons
+7716 Krebons
+6001 Doomcaliber Knight
+7747 Emergency Teleport
+7570 Allure of Darkness
+4817 Mind Control
 4803 Brain Control
-4821 Card Destruction
-4812 Graceful Charity
-4812 Graceful Charity
-4812 Graceful Charity
+6782 Future Fusion
+4909 Mystical Space Typhoon
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4891 Heavy Storm
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5129 Limiter Removal
+6783 Overload Fusion
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4844 Pot of Greed
+4887 Mirror Force
 4861 Solemn Judgment
 5114 Torrential Tribute
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8258 Fabled Leviathan
-8258 Fabled Leviathan
-7549 Mist Wurm
-7371 Dark End Dragon
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-7738 Thought Ruler Archfiend
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+7987 Armory Arm
 7552 Ally of Justice Catastor
-8415 Fabled Ragin
-8415 Fabled Ragin
-8730 The Fabled Kudabbi
-8730 The Fabled Kudabbi
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

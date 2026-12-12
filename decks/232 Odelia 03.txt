@@ -1,65 +1,64 @@
 # RCP232 - Odelia 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Zombie TeleDAD, place 1 at ELCQ23B by cooldeadpunk (https://formatlibrary.com/decks/32715, Format Library)
+# Edison list: Zombie TeleDAD, place 5 at BEAK11 by Chessprime1 (https://formatlibrary.com/decks/75594, Format Library)
 
-[main]  # 41 cards
+[main]  # 40 cards
 7421 Dark Armed Dragon
-8089 Tragoedia
-6558 Gorz the Emissary of Darkness
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7718 Psychic Commander
 7716 Krebons
 7716 Krebons
-8011 Blackwing - Gale the Whirlwind
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5561 Goblin Zombie
-5561 Goblin Zombie
-7359 Mezuki
-5526 Spirit Reaper
-7849 Plaguespreader Zombie
-7570 Allure of Darkness
-5430 Book of Life
-5430 Book of Life
-5430 Book of Life
+7716 Krebons
+7747 Emergency Teleport
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
 4803 Brain Control
 4817 Mind Control
+7359 Mezuki
+7849 Plaguespreader Zombie
+5561 Goblin Zombie
+5561 Goblin Zombie
+5430 Book of Life
+5430 Book of Life
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7570 Allure of Darkness
 4891 Heavy Storm
-4909 Mystical Space Typhoon
-6901 Instant Fusion
-6901 Instant Fusion
-6901 Instant Fusion
-7747 Emergency Teleport
-5914 Compulsory Evacuation Device
-4901 Delinquent Duo
-4989 Call of the Haunted
-4887 Mirror Force
+8011 Blackwing - Gale the Whirlwind
+7178 Necro Gardna
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+5328 Reinforcement of the Army
 4861 Solemn Judgment
-5114 Torrential Tribute
+7470 Dark Illusion
+8223 Trap Stun
+8223 Trap Stun
+6390 Cyber Dragon
+6390 Cyber Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 5446 Trap Dustshoot
-6078 Return from the Different Dimension
-8223 Trap Stun
-8223 Trap Stun
+4989 Call of the Haunted
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4667 Crush Card Virus
 
 [extra]  # 15 cards
-4174 Darkfire Dragon
-4501 Musician King
-5528 Reaper on the Nightmare
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
 7552 Ally of Justice Catastor
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
 7736 Goyo Guardian
-7851 Revived King Ha Des
-7848 Doomkaiser Dragon
-8038 Arcanite Magician
-7551 X-Saber Urbellum
 7898 Black Rose Dragon
+8036 Blackwing Armor Master
 7900 Psychic Lifetrancer
-7371 Dark End Dragon
 7734 Stardust Dragon
 7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
 
 [side]  # 0 cards

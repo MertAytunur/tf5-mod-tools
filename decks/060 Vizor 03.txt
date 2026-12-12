@@ -1,64 +1,64 @@
 # RCP060 - Vizor 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Gadget, place 2 at SJCED10 by Renaldo Lainez (https://formatlibrary.com/decks/2982, Format Library)
+# Edison list: Gadget, place 5 at BEAK07 by Luigi Mangione (https://formatlibrary.com/decks/45692, Format Library)
 
 [main]  # 40 cards
-8011 Blackwing - Gale the Whirlwind
-6390 Cyber Dragon
-6390 Cyber Dragon
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
 6558 Gorz the Emissary of Darkness
 6151 Green Gadget
 6151 Green Gadget
-6151 Green Gadget
-7849 Plaguespreader Zombie
-6155 Red Gadget
-6155 Red Gadget
+4597 Morphing Jar
 6155 Red Gadget
 8089 Tragoedia
+5924 Winged Rhynos
+5924 Winged Rhynos
+5924 Winged Rhynos
 6156 Yellow Gadget
-6156 Yellow Gadget
-6156 Yellow Gadget
-4835 Fissure
-4835 Fissure
-4835 Fissure
-6130 Hammer Shot
-6130 Hammer Shot
-4891 Heavy Storm
-5217 Lightning Vortex
-5129 Limiter Removal
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
+5214 Offerings to the Doomed
+5214 Offerings to the Doomed
+5214 Offerings to the Doomed
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
 7400 Dimensional Prison
 7400 Dimensional Prison
-4911 Painful Choice
+4481 Sinister Serpent
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 4887 Mirror Force
-6279 Phoenix Wing Wind Blast
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
 5399 Royal Oppression
-5399 Royal Oppression
+8353 Skill Successor
+8353 Skill Successor
+8353 Skill Successor
+4861 Solemn Judgment
 5114 Torrential Tribute
+5446 Trap Dustshoot
+4692 Widespread Ruin
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
-8090 Ancient Fairy Dragon
-7864 Avenging Knight Parshath
-7898 Black Rose Dragon
-8036 Blackwing Armor Master
-7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
-7550 Flamvell Uruquizas
-7697 Gaia Knight, the Force of Earth
-7736 Goyo Guardian
-7735 Red Dragon Archfiend
+7275 Elemental Hero Chaos Neos
+6767 Elemental Hero Flare Neos
+6644 Elemental Hero Necroid Shaman
+6487 Elemental Hero Tempest
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+7260 Evil Hero Lightning Golem
+7378 Evil Hero Wild Cyclone
+7174 Neo-Spacian Marine Dolphin
+7443 Rainbow Neos
+8652 Drill Warrior
 7734 Stardust Dragon
 7734 Stardust Dragon
-7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,64 +1,64 @@
 # RCP180 - Maki 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
-# Edison list: Diva Frog, place 1 at PBR57 by morph (https://formatlibrary.com/decks/83443, Format Library)
+# Edison list: Diva Frog, place 1 at BCS03 by Corinna (https://formatlibrary.com/decks/20283, Format Library)
 
 [main]  # 40 cards
-8617 Battle Fader
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6980 D.D. Crow
-5414 Dark Dust Spirit
-6424 Des Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
 7788 Dupe Frog
 7788 Dupe Frog
-7788 Dupe Frog
-8318 Fishborg Blaster
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
 7943 Flip Flop Frog
-6558 Gorz the Emissary of Darkness
-7728 Kinka-byo
-7117 Raiza the Storm Monarch
-7601 Substitoad
-7601 Substitoad
-7601 Substitoad
-8469 Swap Frog
-8469 Swap Frog
-8469 Swap Frog
-6603 Treeborn Frog
-6603 Treeborn Frog
 7602 Unifrog
-4803 Brain Control
-5162 Creature Swap
-4898 Snatch Steal
-4891 Heavy Storm
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8186 Spined Gillman
+8188 Mermaid Archer
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
 8197 One for One
-6511 Pot of Avarice
-6511 Pot of Avarice
+4818 Scapegoat
+8493 Moray of Greed
+8493 Moray of Greed
 5908 Salvage
 5908 Salvage
-6006 Legacy of Yata-Garasu
+5505 Enemy Controller
+5505 Enemy Controller
+5660 Tribe-Infecting Virus
+4803 Brain Control
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5544 Raigeki Break
 4887 Mirror Force
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-6440 Spiritual Water Art - Aoi
-5446 Trap Dustshoot
+6278 Threatening Roar
+6278 Threatening Roar
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7617 Gladiator Beast Gyzarus
+7987 Armory Arm
 7552 Ally of Justice Catastor
-7987 Armory Arm
-7987 Armory Arm
-7898 Black Rose Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7698 Colossal Fighter
-7550 Flamvell Uruquizas
-7736 Goyo Guardian
+7552 Ally of Justice Catastor
 7737 Magical Android
-7549 Mist Wurm
-7735 Red Dragon Archfiend
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7371 Dark End Dragon
 7734 Stardust Dragon
 7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7549 Mist Wurm
 
 [side]  # 0 cards
