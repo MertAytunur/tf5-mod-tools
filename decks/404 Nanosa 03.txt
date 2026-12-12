@@ -37,7 +37,7 @@
 6511 Pot of Avarice
 6511 Pot of Avarice
 6511 Pot of Avarice
-4910 Giant Trunade
+4898 Snatch Steal
 5114 Torrential Tribute
 5544 Raigeki Break
 5544 Raigeki Break

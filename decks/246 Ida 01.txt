@@ -1,48 +1,64 @@
 # RCP246 - Ida 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 7 at EURBET02 by fancydiesel (https://formatlibrary.com/decks/27833, Format Library)
 
 [main]  # 40 cards
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-6688 Majestic Mech - Ohka
-6688 Majestic Mech - Ohka
-6390 Cyber Dragon
-6390 Cyber Dragon
-7149 Mist Archfiend
-7149 Mist Archfiend
-5145 Goblin Attack Force
-5145 Goblin Attack Force
-6197 Gaia Soul the Combustible Collective
-6197 Gaia Soul the Combustible Collective
-6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-4891 Heavy Storm
-4663 Megamorph
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5355 Shrink
-5355 Shrink
-4835 Fissure
-4835 Fissure
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
+7359 Mezuki
+4930 Mystic Tomato
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
+5526 Spirit Reaper
+8089 Tragoedia
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
 4803 Brain Control
-5740 Skill Drain
-5740 Skill Drain
-4851 Ultimate Offering
-4851 Ultimate Offering
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5918 Begone, Knave!
-5918 Begone, Knave!
+4667 Crush Card Virus
+4988 Dust Tornado
+4887 Mirror Force
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

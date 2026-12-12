@@ -24,7 +24,7 @@
 7532 Mist Valley Soldier
 4891 Heavy Storm
 5162 Creature Swap
-5162 Creature Swap
+4678 Harpie's Feather Duster
 4909 Mystical Space Typhoon
 8378 Swallow's Nest
 8378 Swallow's Nest

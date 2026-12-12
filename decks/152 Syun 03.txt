@@ -35,7 +35,7 @@
 4910 Giant Trunade
 4354 Swords of Revealing Light
 4963 Nobleman of Crossout
-4963 Nobleman of Crossout
+4966 Premature Burial
 5675 My Body as a Shield
 5675 My Body as a Shield
 5560 Interdimensional Matter Transporter

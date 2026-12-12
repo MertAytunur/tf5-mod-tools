@@ -1,57 +1,64 @@
 # RCP112 - Wade 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Tethys Turbo, place 5 at IMNCS03 by Mr. Z (https://formatlibrary.com/decks/73834, Format Library)
 
 [main]  # 40 cards
+5023 Airknight Parshath
 8283 Archlord Kristya
 8283 Archlord Kristya
-8287 Darklord Asmodeus
-8288 Darklord Superbia
-8288 Darklord Superbia
-6689 Majestic Mech - Goryu
-7571 Athena
-7571 Athena
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-7574 Honest
-7574 Honest
-7052 Gellenduo
-7052 Gellenduo
-7052 Gellenduo
+8283 Archlord Kristya
+7413 Cyber Valley
+5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
 7572 Hecatrice
 7572 Hecatrice
 7572 Hecatrice
 7673 Herald of Orange Light
 7673 Herald of Orange Light
-4891 Heavy Storm
-7573 Valhalla, Hall of the Fallen
-7573 Valhalla, Hall of the Fallen
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+5251 Soul of Purity and Light
+7347 Splendid Venus
+7560 Tethys, Goddess of Light
+7560 Tethys, Goddess of Light
+4803 Brain Control
+7519 D.D.R. - Different Dimension Reincarnation
+7493 Hidden Armory
+7493 Hidden Armory
+4817 Mind Control
 4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-7248 Trade-In
-7248 Trade-In
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5217 Lightning Vortex
-9008 Solemn Warning
-9008 Solemn Warning
-4861 Solemn Judgment
-5114 Torrential Tribute
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
+6511 Pot of Avarice
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4898 Snatch Steal
+4866 Royal Decree
+4866 Royal Decree
 
-[extra]  # 9 cards
-8917 Vylon Epsilon
-8917 Vylon Epsilon
-8917 Vylon Epsilon
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
-7864 Avenging Knight Parshath
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
 8333 Ancient Sacred Wyvern
-8916 Vylon Sigma
-9188 Vylon Delta
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

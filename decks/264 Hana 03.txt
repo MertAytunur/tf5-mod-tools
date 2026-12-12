@@ -33,7 +33,7 @@
 4803 Brain Control
 4821 Card Destruction
 4905 Rush Recklessly
-4905 Rush Recklessly
+4678 Harpie's Feather Duster
 4910 Giant Trunade
 4354 Swords of Revealing Light
 4861 Solemn Judgment

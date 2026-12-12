@@ -25,7 +25,7 @@
 4891 Heavy Storm
 5236 Foolish Burial
 5162 Creature Swap
-5162 Creature Swap
+5433 Mirage of Nightmare
 4909 Mystical Space Typhoon
 4910 Giant Trunade
 4354 Swords of Revealing Light

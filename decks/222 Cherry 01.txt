@@ -25,7 +25,7 @@
 4108 Mask of Darkness
 4909 Mystical Space Typhoon
 5905 Smashing Ground
-5905 Smashing Ground
+5005 Ring of Destruction
 6759 Mausoleum of the Emperor
 6759 Mausoleum of the Emperor
 6213 Monster Reincarnation

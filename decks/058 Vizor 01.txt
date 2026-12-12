@@ -32,7 +32,7 @@
 6511 Pot of Avarice
 4910 Giant Trunade
 5217 Lightning Vortex
-5217 Lightning Vortex
+5660 Tribe-Infecting Virus
 5129 Limiter Removal
 5114 Torrential Tribute
 5544 Raigeki Break

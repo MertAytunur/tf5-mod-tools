@@ -25,7 +25,7 @@
 4909 Mystical Space Typhoon
 4821 Card Destruction
 4895 Upstart Goblin
-4895 Upstart Goblin
+4481 Sinister Serpent
 5985 Goblin Thief
 5985 Goblin Thief
 6161 Gold Sarcophagus

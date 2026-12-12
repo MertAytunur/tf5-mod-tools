@@ -27,7 +27,7 @@
 5236 Foolish Burial
 7683 Geartown
 7683 Geartown
-4909 Mystical Space Typhoon
+4900 Confiscation
 8918 Gem-Knight Fusion
 8918 Gem-Knight Fusion
 8918 Gem-Knight Fusion

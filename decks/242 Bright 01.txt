@@ -24,7 +24,7 @@
 8993 Pot of Duality
 8993 Pot of Duality
 5905 Smashing Ground
-5905 Smashing Ground
+5005 Ring of Destruction
 4835 Fissure
 4835 Fissure
 4352 Ookazi

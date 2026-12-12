@@ -40,7 +40,7 @@
 5134 Gravity Bind
 4887 Mirror Force
 5990 Wall of Revealing Light
-5124 Magic Cylinder
+4844 Pot of Greed
 4989 Call of the Haunted
 
 [extra]  # 15 cards

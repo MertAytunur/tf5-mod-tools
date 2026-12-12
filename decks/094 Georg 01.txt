@@ -1,62 +1,64 @@
 # RCP094 - Georg 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: X-Saber, place 4 at EWCQ09 by Karthi_Tekkz (https://formatlibrary.com/decks/50713, Format Library)
 
 [main]  # 40 cards
-4915 Giant Rat
-4915 Giant Rat
-4930 Mystic Tomato
-4930 Mystic Tomato
-6400 Summoner Monk
-6879 Snipe Hunter
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
 6262 Rescue Cat
-5593 D.D. Crazy Beast
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-5713 Gyaku-Gire Panda
-6340 Des Wombat
-7437 Sea Koala
-8556 The Fabled Cerburrel
 7595 Ryko, Lightsworn Hunter
-4891 Heavy Storm
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-4817 Mind Control
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
+8327 XX-Saber Ragigura
+8327 XX-Saber Ragigura
+8637 XX-Saber Garsem
+5432 Book of Moon
+5432 Book of Moon
 4803 Brain Control
-5127 Cold Wave
-5432 Book of Moon
-5432 Book of Moon
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+8197 One for One
 6511 Pot of Avarice
-6511 Pot of Avarice
-4910 Giant Trunade
-5217 Lightning Vortex
-5217 Lightning Vortex
-5675 My Body as a Shield
-5675 My Body as a Shield
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
 4887 Mirror Force
-7636 Limit Reverse
-7636 Limit Reverse
+7400 Dimensional Prison
+7400 Dimensional Prison
+4860 Change of Heart
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+8609 Starlight Road
+4861 Solemn Judgment
 
-[extra]  # 14 cards
-8258 Fabled Leviathan
-8117 Fabled Valkyrus
-8117 Fabled Valkyrus
-8578 Naturia Landoise
-8578 Naturia Landoise
+[extra]  # 15 cards
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8655 XX-Saber Hyunlei
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7734 Stardust Dragon
+7549 Mist Wurm
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
 7736 Goyo Guardian
-8260 Naturia Barkion
-8260 Naturia Barkion
-7969 Naturia Beast
-7969 Naturia Beast
-8415 Fabled Ragin
-8415 Fabled Ragin
-8575 The Fabled Unicore
-8575 The Fabled Unicore
+7698 Colossal Fighter
+7898 Black Rose Dragon
+7987 Armory Arm
+7738 Thought Ruler Archfiend
+7552 Ally of Justice Catastor
 
 [side]  # 0 cards

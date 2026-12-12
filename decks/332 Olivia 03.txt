@@ -33,7 +33,7 @@
 4909 Mystical Space Typhoon
 5908 Salvage
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4901 Delinquent Duo
 8832 Magic Triangle of the Ice Barrier
 8832 Magic Triangle of the Ice Barrier
 9131 Medallion of the Ice Barrier

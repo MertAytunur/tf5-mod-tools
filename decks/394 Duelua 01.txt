@@ -41,7 +41,7 @@
 8224 Morphtronic Bind
 5799 Sakuretsu Armor
 5799 Sakuretsu Armor
-5799 Sakuretsu Armor
+4844 Pot of Greed
 
 [extra]  # 3 cards
 8137 Power Tool Dragon

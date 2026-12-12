@@ -21,7 +21,7 @@
 8786 Flare Resonator
 8010 Dark Tinker
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+4667 Crush Card Virus
 4817 Mind Control
 4803 Brain Control
 4310 Axe of Despair

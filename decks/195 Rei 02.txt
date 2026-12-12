@@ -21,7 +21,7 @@
 5645 Amazoness Paladin
 5647 Amazoness Tiger
 5647 Amazoness Tiger
-5646 Amazoness Blowpiper
+4812 Graceful Charity
 8984 Amazoness Village
 8984 Amazoness Village
 5182 Amazoness Arena

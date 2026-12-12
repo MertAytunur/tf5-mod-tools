@@ -1,48 +1,64 @@
 # RCP245 - Bright 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Chain Burn, place 9 at DDEV06 by Ricape (https://formatlibrary.com/decks/35668, Format Library)
 
 [main]  # 40 cards
-6558 Gorz the Emissary of Darkness
-6558 Gorz the Emissary of Darkness
-6558 Gorz the Emissary of Darkness
-4054 Sangan
-5526 Spirit Reaper
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+5496 Lava Golem
 6000 Marshmallon
-7724 Mecha Bunny
-7724 Mecha Bunny
-7724 Mecha Bunny
 4597 Morphing Jar
-4891 Heavy Storm
-4353 Tremendous Fire
-4353 Tremendous Fire
-4353 Tremendous Fire
-5607 Poison of the Old Man
-5607 Poison of the Old Man
-5607 Poison of the Old Man
+4054 Sangan
 6904 Chain Strike
 6904 Chain Strike
-6904 Chain Strike
-4910 Giant Trunade
-4354 Swords of Revealing Light
-5738 Ojama Trio
-5210 Jar of Greed
-5210 Jar of Greed
-5210 Jar of Greed
-4865 Just Desserts
-4865 Just Desserts
-4865 Just Desserts
-5620 Secret Barrel
-5620 Secret Barrel
-5620 Secret Barrel
+4818 Scapegoat
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
 4956 Ceasefire
 6448 Dimension Wall
 6448 Dimension Wall
 6448 Dimension Wall
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 5124 Magic Cylinder
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
+5738 Ojama Trio
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6278 Threatening Roar
+4812 Graceful Charity
+4886 Waboku
+4886 Waboku
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
+7738 Thought Ruler Archfiend
+4645 Amphibious Bugroth
+4645 Amphibious Bugroth
+4645 Amphibious Bugroth
+6744 Ambulance Rescueroid
+6744 Ambulance Rescueroid
 
 [side]  # 0 cards

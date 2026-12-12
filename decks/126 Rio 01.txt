@@ -1,48 +1,64 @@
 # RCP126 - Rio 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Anti-Meta Stun, place None at None by Axel Tavernier (https://formatlibrary.com/decks/23172, Format Library)
 
 [main]  # 40 cards
-6390 Cyber Dragon
-6390 Cyber Dragon
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
+5833 Chaos Sorcerer
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
 6162 Silent Swordsman LV3
 6162 Silent Swordsman LV3
-6166 Silent Swordsman LV7
+6162 Silent Swordsman LV3
 6164 Silent Swordsman LV5
 6164 Silent Swordsman LV5
-6374 Divine Knight Ishzark
-7574 Honest
-7574 Honest
+6164 Silent Swordsman LV5
 4924 Shining Angel
 4924 Shining Angel
-5251 Soul of Purity and Light
-6170 Silent Magician LV8
-6167 Silent Magician LV4
-6167 Silent Magician LV4
+4924 Shining Angel
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+4054 Sangan
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
 7397 Thunder King Rai-Oh
 7397 Thunder King Rai-Oh
-4891 Heavy Storm
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5355 Shrink
-5355 Shrink
-5330 The Warrior Returning Alive
-4803 Brain Control
-5328 Reinforcement of the Army
-5432 Book of Moon
-6511 Pot of Avarice
+7574 Honest
+7574 Honest
 4910 Giant Trunade
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4803 Brain Control
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+4913 Cyber Jar
 4354 Swords of Revealing Light
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5217 Lightning Vortex
-6133 Level Up!
-6133 Level Up!
-6468 Level Modulation
+4989 Call of the Haunted
+7636 Limit Reverse
+8609 Starlight Road
 4866 Royal Decree
 4866 Royal Decree
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7697 Gaia Knight, the Force of Earth
+7987 Armory Arm
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

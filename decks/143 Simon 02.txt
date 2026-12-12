@@ -1,48 +1,64 @@
 # RCP143 - Simon 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Anti-Meta Stun, place None at None by Axel Tavernier (https://formatlibrary.com/decks/23172, Format Library)
 
 [main]  # 40 cards
-8089 Tragoedia
-7346 Beast King Barbaros
-6558 Gorz the Emissary of Darkness
 5833 Chaos Sorcerer
-7516 Caius the Shadow Monarch
-4758 Jinzo
-6114 Mobius the Frost Monarch
-6390 Cyber Dragon
-5719 D.D. Warrior Lady
-5932 D.D. Assailant
 5655 Breaker the Magical Warrior
-7397 Thunder King Rai-Oh
+5655 Breaker the Magical Warrior
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
 4054 Sangan
-5526 Spirit Reaper
-6042 Night Assailant
-6770 Neo-Spacian Grand Mole
-6000 Marshmallon
-4597 Morphing Jar
-4108 Mask of Darkness
-7595 Ryko, Lightsworn Hunter
-5505 Enemy Controller
-4891 Heavy Storm
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-4835 Fissure
-4817 Mind Control
-4803 Brain Control
-5432 Book of Moon
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7574 Honest
+7574 Honest
 4910 Giant Trunade
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4803 Brain Control
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+4678 Harpie's Feather Duster
 4354 Swords of Revealing Light
-5217 Lightning Vortex
-4861 Solemn Judgment
-5125 Solemn Wishes
-5114 Torrential Tribute
-7400 Dimensional Prison
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5799 Sakuretsu Armor
 4989 Call of the Haunted
+7636 Limit Reverse
+8609 Starlight Road
+4866 Royal Decree
+4866 Royal Decree
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7697 Gaia Knight, the Force of Earth
+7987 Armory Arm
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

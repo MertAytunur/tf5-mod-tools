@@ -29,7 +29,7 @@
 9138 White Elephant's Gift
 7224 Amulet of Ambition
 7224 Amulet of Ambition
-4909 Mystical Space Typhoon
+5660 Tribe-Infecting Virus
 7220 Summoner's Art
 7220 Summoner's Art
 6161 Gold Sarcophagus

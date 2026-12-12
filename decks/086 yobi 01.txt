@@ -24,7 +24,7 @@
 4891 Heavy Storm
 5236 Foolish Burial
 4909 Mystical Space Typhoon
-4818 Scapegoat
+4844 Pot of Greed
 5328 Reinforcement of the Army
 9122 Tuning
 9122 Tuning

@@ -36,7 +36,7 @@
 8217 Tuner Capture
 5796 Archfiend's Roar
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4812 Graceful Charity
 7922 Prideful Roar
 7922 Prideful Roar
 4989 Call of the Haunted

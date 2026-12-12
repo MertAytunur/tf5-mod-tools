@@ -37,7 +37,7 @@
 6546 Mist Body
 9186 Blessings for Gusto
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+4898 Snatch Steal
 5114 Torrential Tribute
 6709 Icarus Attack
 6709 Icarus Attack

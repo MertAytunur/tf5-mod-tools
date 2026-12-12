@@ -23,7 +23,7 @@
 7699 Turbo Booster
 7699 Turbo Booster
 5162 Creature Swap
-5162 Creature Swap
+4907 The Forceful Sentry
 4909 Mystical Space Typhoon
 4818 Scapegoat
 8668 Machine Assembly Line

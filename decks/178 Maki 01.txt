@@ -28,7 +28,7 @@
 4340 Umi
 4340 Umi
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+4901 Delinquent Duo
 5908 Salvage
 5908 Salvage
 4803 Brain Control

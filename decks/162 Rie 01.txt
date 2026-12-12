@@ -40,7 +40,7 @@
 9187 Infestation Wave
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4913 Cyber Jar
 4989 Call of the Haunted
 
 [extra]  # 0 cards

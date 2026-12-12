@@ -40,7 +40,7 @@
 6161 Gold Sarcophagus
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4900 Confiscation
 4989 Call of the Haunted
 
 [extra]  # 0 cards

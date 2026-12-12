@@ -1,60 +1,64 @@
 # RCP301 - Walter 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: X-Saber, place 4 at EWCQ09 by Karthi_Tekkz (https://formatlibrary.com/decks/50713, Format Library)
 
 [main]  # 40 cards
-8326 XX-Saber Faultroll
-8326 XX-Saber Faultroll
-8326 XX-Saber Faultroll
-8521 XX-Saber Gardestrike
-8521 XX-Saber Gardestrike
-7822 X-Saber Galahad
-7822 X-Saber Galahad
-8637 XX-Saber Garsem
-8637 XX-Saber Garsem
+6262 Rescue Cat
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 8753 XX-Saber Emmersblade
 8753 XX-Saber Emmersblade
 8753 XX-Saber Emmersblade
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
 8522 XX-Saber Fulhelmknight
-7824 X-Saber Pashuul
-7824 X-Saber Pashuul
-7823 X-Saber Palomuro
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
 8327 XX-Saber Ragigura
 8327 XX-Saber Ragigura
+8637 XX-Saber Garsem
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
 4891 Heavy Storm
+4817 Mind Control
 4909 Mystical Space Typhoon
-8348 Saber Slash
-8348 Saber Slash
-4910 Giant Trunade
-4354 Swords of Revealing Light
+8197 One for One
+6511 Pot of Avarice
 8282 Gottoms' Emergency Call
 8282 Gottoms' Emergency Call
-8282 Gottoms' Emergency Call
-4861 Solemn Judgment
-4861 Solemn Judgment
-4861 Solemn Judgment
-5114 Torrential Tribute
 4887 Mirror Force
-8684 Saber Hole
-8684 Saber Hole
-8684 Saber Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4898 Snatch Steal
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+8609 Starlight Road
+4861 Solemn Judgment
 
-[extra]  # 12 cards
+[extra]  # 15 cards
 8334 XX-Saber Gottoms
 8334 XX-Saber Gottoms
-8334 XX-Saber Gottoms
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
 8655 XX-Saber Hyunlei
-8655 XX-Saber Hyunlei
-8655 XX-Saber Hyunlei
-7835 X-Saber Wayne
-7835 X-Saber Wayne
-7835 X-Saber Wayne
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7734 Stardust Dragon
+7549 Mist Wurm
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7698 Colossal Fighter
+7898 Black Rose Dragon
+7987 Armory Arm
+7738 Thought Ruler Archfiend
+7552 Ally of Justice Catastor
 
 [side]  # 0 cards

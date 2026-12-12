@@ -1,50 +1,65 @@
 # RCP269 - Cali 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Machina Gadget, place 1 at EWCQSTL24 by Camburakobama (https://formatlibrary.com/decks/47916, Format Library)
 
-[main]  # 42 cards
-6156 Yellow Gadget
-6156 Yellow Gadget
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
+[main]  # 41 cards
 6151 Green Gadget
 6151 Green Gadget
-7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-5248 Kycoo the Ghost Destroyer
-5248 Kycoo the Ghost Destroyer
 6155 Red Gadget
 6155 Red Gadget
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-5526 Spirit Reaper
-6770 Neo-Spacian Grand Mole
+6156 Yellow Gadget
+6156 Yellow Gadget
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+6390 Cyber Dragon
+7405 Fossil Dyna Pachycephalo
+7516 Caius the Shadow Monarch
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+4891 Heavy Storm
 4909 Mystical Space Typhoon
+6511 Pot of Avarice
 5905 Smashing Ground
 5905 Smashing Ground
 5905 Smashing Ground
-5355 Shrink
-5355 Shrink
-5355 Shrink
-5399 Royal Oppression
-5399 Royal Oppression
-5399 Royal Oppression
+6003 Shield Crush
+4803 Brain Control
+5446 Trap Dustshoot
 4861 Solemn Judgment
-4861 Solemn Judgment
-4657 Kunai with Chain
-4657 Kunai with Chain
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
+5114 Torrential Tribute
 4887 Mirror Force
+5914 Compulsory Evacuation Device
+5544 Raigeki Break
+7400 Dimensional Prison
+7400 Dimensional Prison
+4898 Snatch Steal
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5399 Royal Oppression
+5399 Royal Oppression
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
+7738 Thought Ruler Archfiend
+7736 Goyo Guardian
+7371 Dark End Dragon
+7698 Colossal Fighter
+7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7734 Stardust Dragon
+8334 XX-Saber Gottoms
+7550 Flamvell Uruquizas
+7551 X-Saber Urbellum
+7549 Mist Wurm
 
 [side]  # 0 cards

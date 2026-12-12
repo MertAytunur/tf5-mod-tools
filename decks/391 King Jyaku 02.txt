@@ -1,65 +1,64 @@
 # RCP391 - King Jyaku 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 3 at BCS03 by NutterCucker (https://formatlibrary.com/decks/20313, Format Library)
 
-[main]  # 42 cards
+[main]  # 40 cards
 7557 Red-Eyes Darkness Metal Dragon
 7557 Red-Eyes Darkness Metal Dragon
 7557 Red-Eyes Darkness Metal Dragon
-8156 Strong Wind Dragon
+7343 White Night Dragon
 7567 Prime Material Dragon
-7991 Vice Dragon
-7991 Vice Dragon
-6547 Axe Dragonute
-6547 Axe Dragonute
-6547 Axe Dragonute
+8143 Totem Dragon
+8143 Totem Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
 7982 Red-Eyes Wyvern
 7982 Red-Eyes Wyvern
-7094 Exploder Dragon
-7094 Exploder Dragon
+7982 Red-Eyes Wyvern
 6118 Masked Dragon
 6118 Masked Dragon
-7689 Magna Drago
-4597 Morphing Jar
-7535 Flamvell Guard
-4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-5345 Stamping Destruction
-5345 Stamping Destruction
-4803 Brain Control
-5432 Book of Moon
-7519 D.D.R. - Different Dimension Reincarnation
-6433 Dragon's Mirror
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
+6118 Masked Dragon
+7094 Exploder Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6821 Light and Darkness Dragon
 6782 Future Fusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4803 Brain Control
+4891 Heavy Storm
+5432 Book of Moon
+5432 Book of Moon
+4909 Mystical Space Typhoon
+5675 My Body as a Shield
+5905 Smashing Ground
+7400 Dimensional Prison
+4966 Premature Burial
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8609 Starlight Road
+4989 Call of the Haunted
+4861 Solemn Judgment
+5446 Trap Dustshoot
 5114 Torrential Tribute
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
-5124 Magic Cylinder
-6284 Deck Devastation Virus
-6284 Deck Devastation Virus
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
 5502 Five-Headed Dragon
 5502 Five-Headed Dragon
-8195 Trident Dragion
-7734 Stardust Dragon
-7734 Stardust Dragon
-7738 Thought Ruler Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-8192 Exploder Dragonwing
-8192 Exploder Dragonwing
-8035 Dark Strike Fighter
-7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
 7552 Ally of Justice Catastor
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7736 Goyo Guardian
+7698 Colossal Fighter
+7734 Stardust Dragon
+8090 Ancient Fairy Dragon
+7550 Flamvell Uruquizas
+7987 Armory Arm
 
 [side]  # 0 cards

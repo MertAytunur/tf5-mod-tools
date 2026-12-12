@@ -41,7 +41,7 @@
 5990 Wall of Revealing Light
 7646 Froggy Forcefield
 4886 Waboku
-4886 Waboku
+4842 Monster Reborn
 
 [extra]  # 7 cards
 8732 Trishula, Dragon of the Ice barrier

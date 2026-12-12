@@ -1,62 +1,65 @@
 # RCP232 - Odelia 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie TeleDAD, place 1 at ELCQ23B by cooldeadpunk (https://formatlibrary.com/decks/32715, Format Library)
 
-[main]  # 40 cards
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-7840 Ally of Justice Cyclone Creator
-7840 Ally of Justice Cyclone Creator
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
+[main]  # 41 cards
+7421 Dark Armed Dragon
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 7718 Psychic Commander
-7718 Psychic Commander
-8098 Jurrac Monoloph
-8098 Jurrac Monoloph
+7716 Krebons
+7716 Krebons
 8011 Blackwing - Gale the Whirlwind
-7716 Krebons
-7716 Krebons
-7716 Krebons
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+5526 Spirit Reaper
 7849 Plaguespreader Zombie
-7742 Battle Tuned
-7742 Battle Tuned
-7742 Battle Tuned
-5505 Enemy Controller
-5505 Enemy Controller
-5505 Enemy Controller
-4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-5162 Creature Swap
-5162 Creature Swap
-7747 Emergency Teleport
-4909 Mystical Space Typhoon
-7454 Fires of Doomsday
-7454 Fires of Doomsday
-4818 Scapegoat
-4817 Mind Control
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
 4803 Brain Control
+4817 Mind Control
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+7747 Emergency Teleport
+5914 Compulsory Evacuation Device
+4901 Delinquent Duo
+4989 Call of the Haunted
+4887 Mirror Force
 4861 Solemn Judgment
 5114 Torrential Tribute
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5446 Trap Dustshoot
+6078 Return from the Different Dimension
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 14 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7698 Colossal Fighter
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7899 Iron Chain Dragon
+[extra]  # 15 cards
+4174 Darkfire Dragon
+4501 Musician King
+5528 Reaper on the Nightmare
+7552 Ally of Justice Catastor
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7851 Revived King Ha Des
+7848 Doomkaiser Dragon
+8038 Arcanite Magician
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7900 Psychic Lifetrancer
+7371 Dark End Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

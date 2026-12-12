@@ -22,7 +22,7 @@
 5760 D.D. Trainer
 5760 D.D. Trainer
 4024 Left Leg of the Forbidden One
-4026 Left Arm of the Forbidden One
+4898 Snatch Steal
 4023 Right Leg of the Forbidden One
 4025 Right Arm of the Forbidden One
 7488 Veil of Darkness

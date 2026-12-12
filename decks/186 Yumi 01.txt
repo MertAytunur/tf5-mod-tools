@@ -25,7 +25,7 @@
 5162 Creature Swap
 4909 Mystical Space Typhoon
 5355 Shrink
-5355 Shrink
+4342 Dark Hole
 4803 Brain Control
 7453 Dark Eruption
 7453 Dark Eruption

@@ -27,7 +27,7 @@
 3686 Tech Genus Cyber Magician SC-01
 3686 Tech Genus Cyber Magician SC-01
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+5835 Black Luster Soldier - Envoy of the Beginning
 5330 The Warrior Returning Alive
 5328 Reinforcement of the Army
 7625 Solar Recharge

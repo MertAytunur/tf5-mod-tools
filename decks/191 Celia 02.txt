@@ -33,7 +33,7 @@
 4861 Solemn Judgment
 4988 Dust Tornado
 4988 Dust Tornado
-4988 Dust Tornado
+5660 Tribe-Infecting Virus
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5992 Ninjitsu Art of Transformation

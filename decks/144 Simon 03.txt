@@ -1,63 +1,64 @@
 # RCP144 - Simon 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Anti-Meta Stun, place None at None by Axel Tavernier (https://formatlibrary.com/decks/23172, Format Library)
 
 [main]  # 40 cards
-6558 Gorz the Emissary of Darkness
 5833 Chaos Sorcerer
-6390 Cyber Dragon
-6390 Cyber Dragon
-5719 D.D. Warrior Lady
-5719 D.D. Warrior Lady
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
 5655 Breaker the Magical Warrior
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
+5655 Breaker the Magical Warrior
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
 4054 Sangan
-5526 Spirit Reaper
-6000 Marshmallon
-7716 Krebons
-7716 Krebons
-7849 Plaguespreader Zombie
-5505 Enemy Controller
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5355 Shrink
-5355 Shrink
-4803 Brain Control
-5212 United We Stand
-5212 United We Stand
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7574 Honest
+7574 Honest
 4910 Giant Trunade
-5217 Lightning Vortex
-4861 Solemn Judgment
-5114 Torrential Tribute
-7400 Dimensional Prison
-7400 Dimensional Prison
-4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4803 Brain Control
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+4343 Raigeki
+4354 Swords of Revealing Light
+4989 Call of the Haunted
+7636 Limit Reverse
+8609 Starlight Road
+4866 Royal Decree
+4866 Royal Decree
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7836 Ally of Justice Light Gazer
-7698 Colossal Fighter
-8974 Scrap Dragon
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7899 Iron Chain Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7851 Revived King Ha Des
 7552 Ally of Justice Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7697 Gaia Knight, the Force of Earth
+7987 Armory Arm
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

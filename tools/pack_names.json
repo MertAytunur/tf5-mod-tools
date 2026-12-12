@@ -1,0 +1,307 @@
+[
+ {
+  "index": 0,
+  "name": "Monsters for Dummies",
+  "unlock": "start"
+ },
+ {
+  "index": 1,
+  "name": "Spells for Dummies",
+  "unlock": "start"
+ },
+ {
+  "index": 2,
+  "name": "Traps for Dummies",
+  "unlock": "start"
+ },
+ {
+  "index": 3,
+  "name": "Applied Monsters",
+  "unlock": "30% of Monsters for Dummies"
+ },
+ {
+  "index": 4,
+  "name": "Applied Spells",
+  "unlock": "30% of Spells for Dummies"
+ },
+ {
+  "index": 5,
+  "name": "Applied Traps",
+  "unlock": "30% of Traps for Dummies"
+ },
+ {
+  "index": 6,
+  "name": "Master of Monsters",
+  "unlock": "50% of Applied Monsters"
+ },
+ {
+  "index": 7,
+  "name": "Master of Spells",
+  "unlock": "50% of Applied Spells"
+ },
+ {
+  "index": 8,
+  "name": "Master of Traps",
+  "unlock": "50% of Applied Traps"
+ },
+ {
+  "index": 9,
+  "name": "Ultimate Monsters",
+  "unlock": "70% of Master of Monsters"
+ },
+ {
+  "index": 10,
+  "name": "Deluxe Spells",
+  "unlock": "70% of Master of Spells"
+ },
+ {
+  "index": 11,
+  "name": "Supreme Traps",
+  "unlock": "70% of Master of Traps"
+ },
+ {
+  "index": 12,
+  "name": "Power Brawlers",
+  "unlock": "partner Poncho Yusei, Jack, Crow, Akiza, Carly, Vizor, Yliasters"
+ },
+ {
+  "index": 13,
+  "name": "Typecast Performance",
+  "unlock": "partner Yusei, Leo, Luna, Mina, Lazar"
+ },
+ {
+  "index": 14,
+  "name": "Rule the Field",
+  "unlock": "partner Crow, Leo, Luna, Lazar, Yliasters"
+ },
+ {
+  "index": 15,
+  "name": "Special Relativity Fracture Theory",
+  "unlock": "partner Kalin, Leo"
+ },
+ {
+  "index": 16,
+  "name": "Burn Bright Red",
+  "unlock": "partner Luna, Mina, Sherry"
+ },
+ {
+  "index": 17,
+  "name": "Spicy Stream",
+  "unlock": "partner Akiza"
+ },
+ {
+  "index": 18,
+  "name": "Beauty in Simplicity",
+  "unlock": "partner Carly"
+ },
+ {
+  "index": 19,
+  "name": "Crossover Session",
+  "unlock": "partner Yuma"
+ },
+ {
+  "index": 20,
+  "name": "Boy on the Podium",
+  "unlock": "partner Yuma"
+ },
+ {
+  "index": 21,
+  "name": "Ancient Rituals",
+  "unlock": "partner Wisteria"
+ },
+ {
+  "index": 22,
+  "name": "Responsive Sympathy",
+  "unlock": "partner Yusei, Jack, Leo, Trudge, Vizor, Sherry, Kalin"
+ },
+ {
+  "index": 23,
+  "name": "Comprehensive Full Contact",
+  "unlock": "over 50% of Power Brawlers - Responsive Sympathy"
+ },
+ {
+  "index": 24,
+  "name": "Wings, Talons, Scales and Fangs",
+  "unlock": "partner Jack"
+ },
+ {
+  "index": 25,
+  "name": "Set of Wonders",
+  "unlock": "partner Carly, Lazar"
+ },
+ {
+  "index": 26,
+  "name": "The Ever Present Dark Side",
+  "unlock": "partner Mina, Kalin"
+ },
+ {
+  "index": 27,
+  "name": "Those Who Remain Silent",
+  "unlock": "partner Lara"
+ },
+ {
+  "index": 28,
+  "name": "Frontline Survivors",
+  "unlock": "partner Yusei, Trudge, Sherry"
+ },
+ {
+  "index": 29,
+  "name": "Mechanism Menagerie",
+  "unlock": "partner Leo, Vizor, Yliasters"
+ },
+ {
+  "index": 30,
+  "name": "Angels on the Tip of a Needle",
+  "unlock": "partner Luna"
+ },
+ {
+  "index": 31,
+  "name": "Once a Beast, Always a Beast",
+  "unlock": "partner Crow"
+ },
+ {
+  "index": 32,
+  "name": "Gardening in the Wild",
+  "unlock": "partner Akiza"
+ },
+ {
+  "index": 33,
+  "name": "Cold-Blooded Pride",
+  "unlock": "partner Andrea"
+ },
+ {
+  "index": 34,
+  "name": "The Edge of the World",
+  "unlock": "partner Kami"
+ },
+ {
+  "index": 35,
+  "name": "The Origin of Species",
+  "unlock": "over 50% of Wings, Talons, Scales and Fangs - The Edge of the World"
+ },
+ {
+  "index": 36,
+  "name": "The Truth's Within Me",
+  "unlock": "Monday"
+ },
+ {
+  "index": 37,
+  "name": "I'm on Fire",
+  "unlock": "Tuesday"
+ },
+ {
+  "index": 38,
+  "name": "In My Element",
+  "unlock": "Wednesday"
+ },
+ {
+  "index": 39,
+  "name": "Butterfly Effect",
+  "unlock": "Thursday"
+ },
+ {
+  "index": 40,
+  "name": "Shade of Light",
+  "unlock": "Friday"
+ },
+ {
+  "index": 41,
+  "name": "I Walk the Earth",
+  "unlock": "Saturday"
+ },
+ {
+  "index": 42,
+  "name": "A Little Bit of Everything",
+  "unlock": "Sunday"
+ },
+ {
+  "index": 43,
+  "name": "No Means No",
+  "unlock": "over 70% of The Truth's Within Me - A Little Bit of Everything"
+ },
+ {
+  "index": 44,
+  "name": "Totally Taboo",
+  "unlock": "over 90% of No Means No"
+ },
+ {
+  "index": 45,
+  "name": "Wonder in Simplicity",
+  "unlock": "start"
+ },
+ {
+  "index": 46,
+  "name": "Picking Flowers",
+  "unlock": "Turkish Delight, 9UP and Valese Burger meals at the vending machine (mod: on sale from the start)"
+ },
+ {
+  "index": 47,
+  "name": "High Noon Constellation",
+  "unlock": "Up Up Down Down L R L R Square Triangle on the pack selection screen"
+ },
+ {
+  "index": 48,
+  "name": "Clustering Bonds, Take Flight",
+  "unlock": "partner Yusei"
+ },
+ {
+  "index": 49,
+  "name": "Rapid Enforcement",
+  "unlock": "partner Poncho Yusei, Kalin"
+ },
+ {
+  "index": 50,
+  "name": "Proud Spirit",
+  "unlock": "partner Jack"
+ },
+ {
+  "index": 51,
+  "name": "Soaring Blackwings",
+  "unlock": "partner Crow"
+ },
+ {
+  "index": 52,
+  "name": "The Secret Flower Garden",
+  "unlock": "partner Akiza"
+ },
+ {
+  "index": 53,
+  "name": "The Twins",
+  "unlock": "partner Leo, Luna"
+ },
+ {
+  "index": 54,
+  "name": "Unforgivable Sun",
+  "unlock": "partner Trudge"
+ },
+ {
+  "index": 55,
+  "name": "Flowers on All Sides",
+  "unlock": "partner Carly, Mina, Sherry"
+ },
+ {
+  "index": 56,
+  "name": "Triangle Fixer",
+  "unlock": "partner the Yliasters"
+ },
+ {
+  "index": 57,
+  "name": "Super Polymerization Overdrive",
+  "unlock": "over 30% of Clustering Bonds, Take Flight - Triangle Fixer"
+ },
+ {
+  "index": 58,
+  "name": "Generation Gap",
+  "unlock": "older Tag Force UMD recognised (mod: always on sale)"
+ },
+ {
+  "index": 59,
+  "name": "Black Checkers",
+  "unlock": "over 70% of Monsters for Dummies - Super Polymerization Overdrive"
+ },
+ {
+  "index": 60,
+  "name": "Black Checkers (second copy)",
+  "unlock": "same lists as 59"
+ }
+]

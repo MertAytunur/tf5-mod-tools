@@ -38,7 +38,7 @@
 4887 Mirror Force
 4956 Ceasefire
 5994 Draining Shield
-5994 Draining Shield
+5433 Mirage of Nightmare
 5124 Magic Cylinder
 7053 Aegis of Gaia
 4989 Call of the Haunted

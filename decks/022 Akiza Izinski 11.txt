@@ -25,7 +25,7 @@
 7911 Teleport
 4891 Heavy Storm
 7747 Emergency Teleport
-4909 Mystical Space Typhoon
+4812 Graceful Charity
 7912 Psychokinesis
 7912 Psychokinesis
 8049 Psychic Sword

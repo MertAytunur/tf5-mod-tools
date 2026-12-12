@@ -40,7 +40,7 @@
 4821 Card Destruction
 4910 Giant Trunade
 4988 Dust Tornado
-4988 Dust Tornado
+4913 Cyber Jar
 4989 Call of the Haunted
 
 [extra]  # 15 cards

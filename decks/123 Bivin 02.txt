@@ -39,7 +39,7 @@
 5210 Jar of Greed
 5446 Trap Dustshoot
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4342 Dark Hole
 5624 Adhesion Trap Hole
 4691 Acid Trap Hole
 

@@ -23,7 +23,7 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 6901 Instant Fusion
-4909 Mystical Space Typhoon
+5660 Tribe-Infecting Virus
 6213 Monster Reincarnation
 6213 Monster Reincarnation
 4899 Chorus of Sanctuary

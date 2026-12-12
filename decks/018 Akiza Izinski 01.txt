@@ -24,7 +24,7 @@
 8161 Evil Thorn
 8161 Evil Thorn
 9095 Glow-Up Bulb
-4909 Mystical Space Typhoon
+4860 Change of Heart
 8435 Supervise
 7671 Miracle Fertilizer
 7671 Miracle Fertilizer
@@ -43,11 +43,13 @@
 8849 Blossom Bombardment
 4989 Call of the Haunted
 
-[extra]  # 5 cards
+[extra]  # 7 cards
 7898 Black Rose Dragon
 8818 Splendid Rose
 8818 Splendid Rose
 7668 Queen of Thorns
 7668 Queen of Thorns
+7668 Queen of Thorns
+8818 Splendid Rose
 
 [side]  # 0 cards

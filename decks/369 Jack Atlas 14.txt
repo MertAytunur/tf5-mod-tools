@@ -40,7 +40,7 @@
 4821 Card Destruction
 4910 Giant Trunade
 4988 Dust Tornado
-4988 Dust Tornado
+4960 Imperial Order
 4989 Call of the Haunted
 
 [extra]  # 15 cards

@@ -23,7 +23,7 @@
 8391 Dragunity Darkspear
 4891 Heavy Storm
 5162 Creature Swap
-5162 Creature Swap
+4898 Snatch Steal
 4909 Mystical Space Typhoon
 8378 Swallow's Nest
 8378 Swallow's Nest

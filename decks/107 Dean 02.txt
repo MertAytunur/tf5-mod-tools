@@ -30,7 +30,7 @@
 7308 Gladiator Beast's Battle Halberd
 7310 Gladiator Beast's Battle Manica
 7312 Gladiator's Return
-5217 Lightning Vortex
+4911 Painful Choice
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
 7320 Disarm

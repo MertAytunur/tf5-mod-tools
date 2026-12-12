@@ -33,7 +33,7 @@
 4821 Card Destruction
 4821 Card Destruction
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4913 Cyber Jar
 5217 Lightning Vortex
 5114 Torrential Tribute
 5544 Raigeki Break

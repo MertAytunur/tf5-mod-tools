@@ -37,7 +37,7 @@
 6709 Icarus Attack
 6709 Icarus Attack
 4988 Dust Tornado
-4988 Dust Tornado
+5005 Ring of Destruction
 5008 Anti-Spell Fragrance
 5008 Anti-Spell Fragrance
 5008 Anti-Spell Fragrance

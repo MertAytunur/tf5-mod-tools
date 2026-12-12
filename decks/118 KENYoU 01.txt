@@ -25,7 +25,7 @@
 5120 Nightmare's Steelcage
 5120 Nightmare's Steelcage
 5505 Enemy Controller
-5505 Enemy Controller
+4844 Pot of Greed
 5162 Creature Swap
 5162 Creature Swap
 4909 Mystical Space Typhoon

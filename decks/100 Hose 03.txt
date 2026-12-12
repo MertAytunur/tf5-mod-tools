@@ -1,52 +1,64 @@
 # RCP100 - Hose 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Evil Hero, place 17 at RBET04 by Tristan (https://formatlibrary.com/decks/3681, Format Library)
 
 [main]  # 40 cards
-7258 Evil Hero Malicious Edge
 6558 Gorz the Emissary of Darkness
+8089 Tragoedia
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-6239 Granmarg the Rock Monarch
-6239 Granmarg the Rock Monarch
-7259 Evil Hero Infernal Gainer
-6784 Elemental Hero Stratos
-5831 Gigantes
-5831 Gigantes
-8175 Koa'ki Meiru Guardian
-8175 Koa'ki Meiru Guardian
-8175 Koa'ki Meiru Guardian
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-4054 Sangan
+7258 Evil Hero Malicious Edge
+7258 Evil Hero Malicious Edge
+6390 Cyber Dragon
+7706 Big Piece Golem
 6770 Neo-Spacian Grand Mole
+6768 Neo-Spacian Aqua Dolphin
 7376 Evil Hero Infernal Prodigy
-7376 Evil Hero Infernal Prodigy
-4597 Morphing Jar
+6784 Elemental Hero Stratos
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+5328 Reinforcement of the Army
+6782 Future Fusion
+7381 Dark Calling
+7381 Dark Calling
+7381 Dark Calling
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
 4891 Heavy Storm
-5099 Soul Exchange
-5099 Soul Exchange
+4910 Giant Trunade
 4909 Mystical Space Typhoon
 4803 Brain Control
-7381 Dark Calling
-7381 Dark Calling
-7381 Dark Calling
-7262 Dark Fusion
-7262 Dark Fusion
-4910 Giant Trunade
-4354 Swords of Revealing Light
-4861 Solemn Judgment
-5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+7400 Dimensional Prison
+4898 Snatch Steal
+5124 Magic Cylinder
 4887 Mirror Force
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-7471 Escape from the Dark Dimension
-7317 Release from Stone
+5446 Trap Dustshoot
+4861 Solemn Judgment
+6078 Return from the Different Dimension
 
-[extra]  # 4 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
 7261 Evil Hero Dark Gaia
 7261 Evil Hero Dark Gaia
-7261 Evil Hero Dark Gaia
-7736 Goyo Guardian
+7380 Evil Hero Malicious Fiend
+7806 Elemental Hero Divine Neos
+6731 Elemental Hero Terra Firma
+7732 Multiple Piece Golem
+6990 Elemental Hero Grand Neos
+6766 Elemental Hero Aqua Neos
 
 [side]  # 0 cards

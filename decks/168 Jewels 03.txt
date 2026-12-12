@@ -32,7 +32,7 @@
 4909 Mystical Space Typhoon
 5355 Shrink
 5355 Shrink
-5355 Shrink
+4901 Delinquent Duo
 4818 Scapegoat
 8042 Star Blast
 8042 Star Blast

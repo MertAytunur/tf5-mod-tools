@@ -28,7 +28,7 @@
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
 7570 Allure of Darkness
-5217 Lightning Vortex
+4667 Crush Card Virus
 5287 Rope of Life
 5287 Rope of Life
 4861 Solemn Judgment

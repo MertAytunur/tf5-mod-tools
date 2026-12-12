@@ -28,7 +28,7 @@
 6642 Canyon
 5432 Book of Moon
 5432 Book of Moon
-5432 Book of Moon
+4678 Harpie's Feather Duster
 4910 Giant Trunade
 5232 Judgment of Anubis
 5441 Curse of Royal

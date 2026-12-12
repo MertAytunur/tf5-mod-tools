@@ -40,7 +40,7 @@
 9187 Infestation Wave
 9187 Infestation Wave
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4667 Crush Card Virus
 4989 Call of the Haunted
 
 [extra]  # 0 cards

@@ -1,63 +1,65 @@
 # RCP064 - Sherry LeBlanc 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fairy, place 1 at EWCQGRE25 by Mr. Chair (https://formatlibrary.com/decks/68153, Format Library)
 
-[main]  # 40 cards
-5251 Soul of Purity and Light
-5251 Soul of Purity and Light
+[main]  # 41 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+6939 Card Trooper
+7413 Cyber Valley
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
+7517 Dimensional Alchemist
+7517 Dimensional Alchemist
+6558 Gorz the Emissary of Darkness
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
 7574 Honest
 7574 Honest
-9201 Sacred Knight Joan
-9201 Sacred Knight Joan
-9201 Sacred Knight Joan
-5932 D.D. Assailant
-5932 D.D. Assailant
-5932 D.D. Assailant
-5824 Freed the Brave Wanderer
-5824 Freed the Brave Wanderer
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-9198 Fleur Synchron
-9198 Fleur Synchron
-9198 Fleur Synchron
-6941 Burial from a Different Dimension
-4891 Heavy Storm
-4909 Mystical Space Typhoon
+7050 Nova Summoner
+7050 Nova Summoner
+7595 Ryko, Lightsworn Hunter
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5432 Book of Moon
 4803 Brain Control
-7519 D.D.R. - Different Dimension Reincarnation
-7519 D.D.R. - Different Dimension Reincarnation
-4910 Giant Trunade
-4354 Swords of Revealing Light
-6078 Return from the Different Dimension
-4861 Solemn Judgment
-5114 Torrential Tribute
-9200 Liberty at Last!
-9200 Liberty at Last!
-4887 Mirror Force
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+4857 Soul Release
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5993 Beckoning Light
-5993 Beckoning Light
+4911 Painful Choice
 4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+5399 Royal Oppression
+5114 Torrential Tribute
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-9199 Chevalier de Fleur
-9199 Chevalier de Fleur
-9199 Chevalier de Fleur
-7738 Thought Ruler Archfiend
-7372 Light End Dragon
-8333 Ancient Sacred Wyvern
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
-7737 Magical Android
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
 
 [side]  # 0 cards

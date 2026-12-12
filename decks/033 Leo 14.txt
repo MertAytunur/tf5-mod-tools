@@ -38,7 +38,7 @@
 7934 Gozen Match
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
 5990 Wall of Revealing Light
 5124 Magic Cylinder
 4989 Call of the Haunted

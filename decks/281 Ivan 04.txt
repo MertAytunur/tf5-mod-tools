@@ -1,51 +1,64 @@
 # RCP281 - Ivan 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fusion Gate Hero, place 5 at BCS03 by Asgeir (https://formatlibrary.com/decks/20305, Format Library)
 
 [main]  # 40 cards
-7406 Rainbow Dark Dragon
-7406 Rainbow Dark Dragon
-6653 Elemental Hero Neos
-6653 Elemental Hero Neos
-6784 Elemental Hero Stratos
-6728 Elemental Hero Woodsman
-6728 Elemental Hero Woodsman
+6932 Ancient Gear Gadjiltron Dragon
+4095 Catapult Turtle
+6390 Cyber Dragon
+6527 Elemental Hero Necroshade
+6733 Elemental Hero Ocean
 7491 Elemental Hero Prisma
-4930 Mystic Tomato
-4930 Mystic Tomato
-4930 Mystic Tomato
-7423 Armageddon Knight
-7423 Armageddon Knight
-7351 Phantom of Chaos
-7351 Phantom of Chaos
-7351 Phantom of Chaos
-4054 Sangan
-4597 Morphing Jar
-7151 Recurring Nightmare
-7151 Recurring Nightmare
+7491 Elemental Hero Prisma
+6784 Elemental Hero Stratos
+6770 Neo-Spacian Grand Mole
+7406 Rainbow Dark Dragon
+8263 Snowman Eater
+8089 Tragoedia
+6653 Elemental Hero Neos
+4803 Brain Control
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
 6672 E - Emergency Call
 6672 E - Emergency Call
 6672 E - Emergency Call
+5276 Fusion Gate
+5276 Fusion Gate
+7683 Geartown
 4891 Heavy Storm
-6674 O - Oversoul
-6674 O - Oversoul
-4909 Mystical Space Typhoon
+5433 Mirage of Nightmare
 5328 Reinforcement of the Army
-4812 Graceful Charity
-6782 Future Fusion
-6782 Future Fusion
-6782 Future Fusion
-4837 Polymerization
-4837 Polymerization
-5217 Lightning Vortex
-5114 Torrential Tribute
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+7637 Hero Blast
+7637 Hero Blast
 4887 Mirror Force
-6356 Hero Signal
-6356 Hero Signal
-4989 Call of the Haunted
+5544 Raigeki Break
+5544 Raigeki Break
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5446 Trap Dustshoot
 
-[extra]  # 3 cards
-7443 Rainbow Neos
-7443 Rainbow Neos
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7806 Elemental Hero Divine Neos
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+6644 Elemental Hero Necroid Shaman
+6731 Elemental Hero Terra Firma
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7380 Evil Hero Malicious Fiend
+7732 Multiple Piece Golem
 7443 Rainbow Neos
 
 [side]  # 0 cards

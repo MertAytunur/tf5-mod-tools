@@ -22,7 +22,7 @@
 6044 King of the Swamp
 8989 Pestilence
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+4898 Snatch Steal
 4803 Brain Control
 9136 Cursed Bill
 4910 Giant Trunade

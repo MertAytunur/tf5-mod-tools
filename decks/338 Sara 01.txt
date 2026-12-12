@@ -37,7 +37,7 @@
 8982 Naturia Forest
 9129 Barkion's Bark
 9129 Barkion's Bark
-4354 Swords of Revealing Light
+4960 Imperial Order
 8983 Landoise's Luminous Moss
 8983 Landoise's Luminous Moss
 9152 Exterio's Fang

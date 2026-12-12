@@ -27,7 +27,7 @@
 5162 Creature Swap
 4909 Mystical Space Typhoon
 5355 Shrink
-5355 Shrink
+4860 Change of Heart
 5345 Stamping Destruction
 5345 Stamping Destruction
 4803 Brain Control

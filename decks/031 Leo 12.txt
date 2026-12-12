@@ -40,7 +40,7 @@
 9008 Solemn Warning
 4861 Solemn Judgment
 5990 Wall of Revealing Light
-5124 Magic Cylinder
+4842 Monster Reborn
 4989 Call of the Haunted
 
 [extra]  # 9 cards

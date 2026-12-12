@@ -25,7 +25,7 @@
 4821 Card Destruction
 4895 Upstart Goblin
 4895 Upstart Goblin
-4895 Upstart Goblin
+4842 Monster Reborn
 5985 Goblin Thief
 5546 Disturbance Strategy
 5546 Disturbance Strategy

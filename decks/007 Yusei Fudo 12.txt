@@ -23,7 +23,7 @@
 8440 Level Eater
 8440 Level Eater
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+4342 Dark Hole
 7741 Junk Barrage
 8978 Scrapyard
 8978 Scrapyard

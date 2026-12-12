@@ -36,7 +36,7 @@
 3695 Twin Vortex
 3695 Twin Vortex
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4966 Premature Burial
 3698 Battle Return
 3699 Divergence
 4989 Call of the Haunted

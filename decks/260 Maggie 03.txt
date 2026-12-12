@@ -28,7 +28,7 @@
 8213 Forbidden Chalice
 4909 Mystical Space Typhoon
 5355 Shrink
-5355 Shrink
+4842 Monster Reborn
 5432 Book of Moon
 5432 Book of Moon
 5752 Magical Dimension

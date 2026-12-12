@@ -38,7 +38,7 @@
 6546 Mist Body
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+4678 Harpie's Feather Duster
 6709 Icarus Attack
 6709 Icarus Attack
 6709 Icarus Attack

@@ -1,63 +1,67 @@
 # RCP005 - Yusei Fudo 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Quickdraw Plant, place 1 at PBR37 by Churronation (https://formatlibrary.com/decks/49141, Format Library)
 
-[main]  # 40 cards
-7893 Tytannial, Princess of Camellias
-6821 Light and Darkness Dragon
+[main]  # 43 cards
+8011 Blackwing - Gale the Whirlwind
+8013 Blackwing - Sirocco the Dawn
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
-8439 Quickdraw Synchron
-8439 Quickdraw Synchron
-8755 Super-Nimble Mega Hamster
-8755 Super-Nimble Mega Hamster
-8005 Debris Dragon
-8005 Debris Dragon
+7516 Caius the Shadow Monarch
 6939 Card Trooper
-4054 Sangan
 6654 Dandylion
 6654 Dandylion
-6042 Night Assailant
+7421 Dark Armed Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+6558 Gorz the Emissary of Darkness
 7568 Lonefire Blossom
 7568 Lonefire Blossom
+7592 Lyla, Lightsworn Sorceress
+7178 Necro Gardna
 7849 Plaguespreader Zombie
-4597 Morphing Jar
 7595 Ryko, Lightsworn Hunter
 7595 Ryko, Lightsworn Hunter
-9078 Swift Scarecrow
-4891 Heavy Storm
+7595 Ryko, Lightsworn Hunter
+4054 Sangan
+7893 Tytannial, Princess of Camellias
+4803 Brain Control
+7868 Charge of the Light Brigade
 5236 Foolish Burial
+4891 Heavy Storm
+4817 Mind Control
 4909 Mystical Space Typhoon
-9122 Tuning
-9122 Tuning
-9122 Tuning
-5432 Book of Moon
-5432 Book of Moon
 6511 Pot of Avarice
 6511 Pot of Avarice
-4861 Solemn Judgment
-5114 Torrential Tribute
-7400 Dimensional Prison
-8609 Starlight Road
-4887 Mirror Force
+6511 Pot of Avarice
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4989 Call of the Haunted
+7400 Dimensional Prison
+7400 Dimensional Prison
+4901 Delinquent Duo
+6619 Karma Cut
+6619 Karma Cut
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8974 Scrap Dragon
-7734 Stardust Dragon
-7734 Stardust Dragon
-9199 Chevalier de Fleur
-8090 Ancient Fairy Dragon
-8581 Junk Archer
-7733 Nitro Warrior
-7898 Black Rose Dragon
-7899 Iron Chain Dragon
-8652 Drill Warrior
-8652 Drill Warrior
-7548 Brionac, Dragon of the Ice Barrier
+7403 Chimeratech Fortress Dragon
 7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7737 Magical Android
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

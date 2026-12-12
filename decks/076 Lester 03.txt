@@ -37,7 +37,7 @@
 3695 Twin Vortex
 3695 Twin Vortex
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5433 Mirage of Nightmare
 3699 Divergence
 4989 Call of the Haunted
 7636 Limit Reverse

@@ -41,7 +41,7 @@
 6679 Destiny Signal
 6679 Destiny Signal
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4901 Delinquent Duo
 
 [extra]  # 2 cards
 7615 Destiny End Dragoon

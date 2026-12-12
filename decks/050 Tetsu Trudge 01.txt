@@ -31,7 +31,7 @@
 6511 Pot of Avarice
 4910 Giant Trunade
 6130 Hammer Shot
-4354 Swords of Revealing Light
+5433 Mirage of Nightmare
 7765 Intercept
 4861 Solemn Judgment
 5114 Torrential Tribute

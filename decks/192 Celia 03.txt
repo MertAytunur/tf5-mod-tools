@@ -31,7 +31,7 @@
 4861 Solemn Judgment
 5114 Torrential Tribute
 4988 Dust Tornado
-4988 Dust Tornado
+4898 Snatch Steal
 4887 Mirror Force
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole

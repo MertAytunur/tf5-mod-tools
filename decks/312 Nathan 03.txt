@@ -29,7 +29,7 @@
 9183 Contact with Gusto
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+5660 Tribe-Infecting Virus
 4909 Mystical Space Typhoon
 4803 Brain Control
 6511 Pot of Avarice

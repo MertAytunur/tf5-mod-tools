@@ -1,57 +1,64 @@
 # RCP393 - King Jyaku 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Assault Turbo, place 5 at EWCQ11 by Ma-Roo (https://formatlibrary.com/decks/63490, Format Library)
 
 [main]  # 40 cards
+8020 Arcane Apprentice
+8020 Arcane Apprentice
+7423 Armageddon Knight
+8022 Assault Beast
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+7421 Dark Armed Dragon
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7849 Plaguespreader Zombie
+8186 Spined Gillman
 8091 Stardust Dragon/Assault Mode
-8007 Red Dragon Archfiend/Assault Mode
-6949 Destiny Hero - Malicious
-6949 Destiny Hero - Malicious
-6949 Destiny Hero - Malicious
-7423 Armageddon Knight
-7423 Armageddon Knight
-7561 Dark Grepher
-7561 Dark Grepher
-8022 Assault Beast
-8022 Assault Beast
-8022 Assault Beast
-7178 Necro Gardna
-7178 Necro Gardna
-7716 Krebons
-7716 Krebons
-7716 Krebons
-7849 Plaguespreader Zombie
-7849 Plaguespreader Zombie
-7849 Plaguespreader Zombie
-4891 Heavy Storm
-5236 Foolish Burial
-5236 Foolish Burial
-7747 Emergency Teleport
-7747 Emergency Teleport
-7747 Emergency Teleport
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-5328 Reinforcement of the Army
-5328 Reinforcement of the Army
-5328 Reinforcement of the Army
 7570 Allure of Darkness
-5217 Lightning Vortex
+4803 Brain Control
+5236 Foolish Burial
+6782 Future Fusion
+4891 Heavy Storm
+4817 Mind Control
+6432 Miracle Fusion
+6432 Miracle Fusion
+4481 Sinister Serpent
+5328 Reinforcement of the Army
+8058 Assault Mode Activate
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6078 Return from the Different Dimension
+5740 Skill Drain
+5740 Skill Drain
 4861 Solemn Judgment
-4861 Solemn Judgment
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-8058 Assault Mode Activate
-8058 Assault Mode Activate
-8058 Assault Mode Activate
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 9 cards
-7698 Colossal Fighter
-7734 Stardust Dragon
-7734 Stardust Dragon
-7738 Thought Ruler Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
 7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7737 Magical Android
+7734 Stardust Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

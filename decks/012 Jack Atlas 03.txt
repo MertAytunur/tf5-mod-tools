@@ -40,7 +40,7 @@
 8675 Fiendish Chain
 8675 Fiendish Chain
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
 4989 Call of the Haunted
 
 [extra]  # 12 cards

@@ -39,7 +39,7 @@
 5217 Lightning Vortex
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5433 Mirage of Nightmare
 7349 Dark Bribe
 7349 Dark Bribe
 

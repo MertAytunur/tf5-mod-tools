@@ -34,7 +34,7 @@
 4803 Brain Control
 7389 Hand Destruction
 6511 Pot of Avarice
-4354 Swords of Revealing Light
+4901 Delinquent Duo
 5609 Dark Core
 5609 Dark Core
 6514 Boss Rush

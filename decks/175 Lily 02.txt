@@ -33,7 +33,7 @@
 5274 Spirit Message "L"
 5272 Spirit Message "N"
 5273 Spirit Message "A"
-4354 Swords of Revealing Light
+4812 Graceful Charity
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
 4938 Messenger of Peace

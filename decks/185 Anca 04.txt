@@ -1,50 +1,63 @@
 # RCP185 - Anca 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Macro Stun, place 5 at BCS13 by Soflo123 (https://formatlibrary.com/decks/28685, Format Library)
 
 [main]  # 40 cards
-6558 Gorz the Emissary of Darkness
-6558 Gorz the Emissary of Darkness
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
-6390 Cyber Dragon
-6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 4262 D.D. Warrior
 4262 D.D. Warrior
-5932 D.D. Assailant
-5932 D.D. Assailant
-5932 D.D. Assailant
+5323 Exiled Force
+5323 Exiled Force
 5655 Breaker the Magical Warrior
 5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-4054 Sangan
-5526 Spirit Reaper
+6332 D.D. Survivor
+6390 Cyber Dragon
 6770 Neo-Spacian Grand Mole
-4891 Heavy Storm
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5432 Book of Moon
+5432 Book of Moon
 4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
-5355 Shrink
-5355 Shrink
-4803 Brain Control
 5328 Reinforcement of the Army
-7519 D.D.R. - Different Dimension Reincarnation
-7519 D.D.R. - Different Dimension Reincarnation
-4910 Giant Trunade
+6682 Macro Cosmos
+6682 Macro Cosmos
+8609 Starlight Road
+8609 Starlight Road
+8609 Starlight Road
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5660 Tribe-Infecting Virus
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
 6078 Return from the Different Dimension
-6078 Return from the Different Dimension
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5446 Trap Dustshoot
 
-[extra]  # 3 cards
-7403 Chimeratech Fortress Dragon
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7737 Magical Android
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7549 Mist Wurm
 7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
 

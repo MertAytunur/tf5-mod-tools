@@ -1,63 +1,64 @@
 # RCP016 - Crow 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Blackwing, place 1 at PBR52 by Alessio Lamantia (https://formatlibrary.com/decks/73741, Format Library)
 
 [main]  # 40 cards
-8013 Blackwing - Sirocco the Dawn
-8013 Blackwing - Sirocco the Dawn
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
 8012 Blackwing - Bora the Spear
 8012 Blackwing - Bora the Spear
 8012 Blackwing - Bora the Spear
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8164 Blackwing - Kalut the Moon Shadow
-8164 Blackwing - Kalut the Moon Shadow
-8164 Blackwing - Kalut the Moon Shadow
 8011 Blackwing - Gale the Whirlwind
-8162 Blackwing - Blizzard the Far North
-8162 Blackwing - Blizzard the Far North
-8162 Blackwing - Blizzard the Far North
-6980 D.D. Crow
-6980 D.D. Crow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
 8296 Blackwing - Vayu the Emblem of Honor
-8296 Blackwing - Vayu the Emblem of Honor
-8344 Solidarity
-8344 Solidarity
-4891 Heavy Storm
+6558 Gorz the Emissary of Darkness
+7421 Dark Armed Dragon
+7570 Allure of Darkness
+4803 Brain Control
 8203 Black Whirlwind
 8203 Black Whirlwind
 4909 Mystical Space Typhoon
-8378 Swallow's Nest
-8378 Swallow's Nest
-7453 Dark Eruption
-7453 Dark Eruption
-4910 Giant Trunade
-7570 Allure of Darkness
+4891 Heavy Storm
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4898 Snatch Steal
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4988 Dust Tornado
+6006 Legacy of Yata-Garasu
 5114 Torrential Tribute
-6709 Icarus Attack
-6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
-8220 Delta Crow - Anti Reverse
-8223 Trap Stun
-8223 Trap Stun
-4989 Call of the Haunted
+4861 Solemn Judgment
+5399 Royal Oppression
+8609 Starlight Road
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8036 Blackwing Armor Master
+8476 Blackwing - Silverwind the Ascendant
+7552 Ally of Justice Catastor
+7737 Magical Android
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 7698 Colossal Fighter
 7371 Dark End Dragon
-8476 Blackwing - Silverwind the Ascendant
-8815 Black-Winged Dragon
-8036 Blackwing Armor Master
-8036 Blackwing Armor Master
-7548 Brionac, Dragon of the Ice Barrier
-8193 Blackwing Armed Wing
-8193 Blackwing Armed Wing
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

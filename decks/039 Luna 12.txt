@@ -34,7 +34,7 @@
 4910 Giant Trunade
 3638 Power Converter
 8664 Power Pickaxe
-4354 Swords of Revealing Light
+4966 Premature Burial
 8663 Break! Draw!
 3640 Pain to Power
 5217 Lightning Vortex

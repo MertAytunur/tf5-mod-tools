@@ -1,63 +1,68 @@
 # RCP109 - Dean 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 1 at PBR59 by morph (https://formatlibrary.com/decks/87757, Format Library)
 
-[main]  # 40 cards
-6558 Gorz the Emissary of Darkness
+[main]  # 44 cards
 7491 Elemental Hero Prisma
 7491 Elemental Hero Prisma
-7722 Gladiator Beast Equeste
-7722 Gladiator Beast Equeste
+6784 Elemental Hero Stratos
+7285 Gladiator Beast Bestiari
 7432 Gladiator Beast Darius
 7432 Gladiator Beast Darius
-7285 Gladiator Beast Bestiari
-7285 Gladiator Beast Bestiari
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
 7286 Gladiator Beast Laquari
 7286 Gladiator Beast Laquari
-6262 Rescue Cat
-6262 Rescue Cat
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-8025 Gladiator Beast Samnite
-8025 Gladiator Beast Samnite
 7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7289 Gladiator Beast Secutor
+6262 Rescue Cat
+4054 Sangan
 7482 Test Tiger
 7482 Test Tiger
 7482 Test Tiger
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+5127 Cold Wave
 4891 Heavy Storm
-7460 Gladiator Proving Ground
-7460 Gladiator Proving Ground
-7460 Gladiator Proving Ground
-8051 Indomitable Gladiator Beast
-8051 Indomitable Gladiator Beast
-4909 Mystical Space Typhoon
 5905 Smashing Ground
-4803 Brain Control
-5328 Reinforcement of the Army
-4910 Giant Trunade
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+5660 Tribe-Infecting Virus
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+4887 Mirror Force
 4861 Solemn Judgment
-7763 Gladiator Beast War Chariot
-7763 Gladiator Beast War Chariot
-7763 Gladiator Beast War Chariot
 5114 Torrential Tribute
-4886 Waboku
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
+8223 Trap Stun
 4886 Waboku
 
 [extra]  # 15 cards
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6990 Elemental Hero Grand Neos
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-7736 Goyo Guardian
-8260 Naturia Barkion
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+6128 Sanwitch
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7552 Ally of Justice Catastor
+7736 Goyo Guardian
+7734 Stardust Dragon
 
 [side]  # 0 cards

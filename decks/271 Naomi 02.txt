@@ -1,52 +1,64 @@
 # RCP271 - Naomi 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn Fairy, place 2 at GLAD01 by Karujin (https://formatlibrary.com/decks/21359, Format Library)
 
-[main]  # 44 cards
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8283 Archlord Kristya
+7796 Aurkus, Lightsworn Druid
+4966 Premature Burial
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7797 Ehren, Lightsworn Monk
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
 7599 Judgment Dragon
 7599 Judgment Dragon
-7598 Gragonith, Lightsworn Dragon
-7598 Gragonith, Lightsworn Dragon
-8596 Rinyan, Lightsworn Rogue
-8596 Rinyan, Lightsworn Rogue
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7797 Ehren, Lightsworn Monk
-7797 Ehren, Lightsworn Monk
-7797 Ehren, Lightsworn Monk
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-8595 Shire, Lightsworn Spirit
-8595 Shire, Lightsworn Spirit
-8595 Shire, Lightsworn Spirit
 7594 Lumina, Lightsworn Summoner
-7723 Jenis, Lightsworn Mender
-7723 Jenis, Lightsworn Mender
-7723 Jenis, Lightsworn Mender
 7592 Lyla, Lightsworn Sorceress
 7592 Lyla, Lightsworn Sorceress
 7592 Lyla, Lightsworn Sorceress
-4891 Heavy Storm
-5236 Foolish Burial
-4909 Mystical Space Typhoon
-7626 Realm of Light
-7626 Realm of Light
-7625 Solar Recharge
-7625 Solar Recharge
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8595 Shire, Lightsworn Spirit
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
 7868 Charge of the Light Brigade
-7749 Lightsworn Sabre
-7749 Lightsworn Sabre
-5114 Torrential Tribute
-4887 Mirror Force
-7644 Glorious Illusion
-7644 Glorious Illusion
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
 5993 Beckoning Light
 5993 Beckoning Light
-7803 Vanquishing Light
-7803 Vanquishing Light
-7764 Lightsworn Barrier
+4989 Call of the Haunted
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7736 Goyo Guardian
+7372 Light End Dragon
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

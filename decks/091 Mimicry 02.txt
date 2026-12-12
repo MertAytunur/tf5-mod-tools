@@ -1,49 +1,64 @@
 # RCP091 - Mimicry 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 5 at PKOG01 by MORPHINGJARKID (https://formatlibrary.com/decks/875, Format Library)
 
 [main]  # 40 cards
 7346 Beast King Barbaros
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-6001 Doomcaliber Knight
-5323 Exiled Force
-5323 Exiled Force
-7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
+6980 D.D. Crow
+5561 Goblin Zombie
+5561 Goblin Zombie
+7574 Honest
+7574 Honest
+7855 Malevolent Mech - Goku En
+7359 Mezuki
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
 7397 Thunder King Rai-Oh
 7397 Thunder King Rai-Oh
 7397 Thunder King Rai-Oh
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-6695 Banisher of the Radiance
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+5432 Book of Moon
+5162 Creature Swap
+5835 Black Luster Soldier - Envoy of the Beginning
 8213 Forbidden Chalice
 8213 Forbidden Chalice
+5675 My Body as a Shield
 4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
-5355 Shrink
-5355 Shrink
-4910 Giant Trunade
-5399 Royal Oppression
-5399 Royal Oppression
-4861 Solemn Judgment
-8357 Imperial Custom
-8357 Imperial Custom
-8357 Imperial Custom
-5740 Skill Drain
-5740 Skill Drain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7400 Dimensional Prison
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+5399 Royal Oppression
+5399 Royal Oppression
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 1 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+7987 Armory Arm
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
 7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7851 Revived King Ha Des
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

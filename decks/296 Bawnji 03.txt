@@ -36,7 +36,7 @@
 6706 Power Capsule
 6706 Power Capsule
 6706 Power Capsule
-4354 Swords of Revealing Light
+4960 Imperial Order
 8668 Machine Assembly Line
 8668 Machine Assembly Line
 5129 Limiter Removal

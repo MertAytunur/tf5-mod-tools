@@ -1,60 +1,64 @@
 # RCP226 - Yuma 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Hero Beat, place 2 at PBR20 by AJTBLS (https://formatlibrary.com/decks/37637, Format Library)
 
 [main]  # 40 cards
-6653 Elemental Hero Neos
-6653 Elemental Hero Neos
+5655 Breaker the Magical Warrior
 5719 D.D. Warrior Lady
 5719 D.D. Warrior Lady
 7195 Elemental Hero Neos Alius
 7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
 6784 Elemental Hero Stratos
-6733 Elemental Hero Ocean
-6733 Elemental Hero Ocean
-7105 Elemental Hero Captain Gold
-7105 Elemental Hero Captain Gold
-7491 Elemental Hero Prisma
-7491 Elemental Hero Prisma
-7058 Elemental Hero Voltic
-7058 Elemental Hero Voltic
+7405 Fossil Dyna Pachycephalo
 7574 Honest
 7574 Honest
-5323 Exiled Force
-5323 Exiled Force
-6770 Neo-Spacian Grand Mole
-6673 R - Righteous Justice
-6673 R - Righteous Justice
 6672 E - Emergency Call
 6672 E - Emergency Call
-6674 O - Oversoul
-6674 O - Oversoul
+6782 Future Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4891 Heavy Storm
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4909 Mystical Space Typhoon
 5328 Reinforcement of the Army
-6399 Skyscraper
-6399 Skyscraper
-6432 Miracle Fusion
-6432 Miracle Fusion
-5217 Lightning Vortex
-7553 Wrath of Neos
-7553 Wrath of Neos
-7013 Birthright
-7013 Birthright
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4900 Confiscation
+4988 Dust Tornado
 7637 Hero Blast
 7637 Hero Blast
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 12 cards
-7806 Elemental Hero Divine Neos
-7806 Elemental Hero Divine Neos
+[extra]  # 15 cards
 8129 Elemental Hero Absolute Zero
 8129 Elemental Hero Absolute Zero
-8545 Elemental Hero The Shining
-8545 Elemental Hero The Shining
-6990 Elemental Hero Grand Neos
-6990 Elemental Hero Grand Neos
-8866 Elemental Hero Neos Knight
-8866 Elemental Hero Neos Knight
+8129 Elemental Hero Absolute Zero
 8122 Elemental Hero Gaia
 8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7371 Dark End Dragon
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
 
 [side]  # 0 cards

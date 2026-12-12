@@ -1,59 +1,67 @@
 # RCP106 - Dean 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 1 at EWCQCR26 by Melvin Guadamuz Carmona (https://formatlibrary.com/decks/83185, Format Library)
 
-[main]  # 40 cards
-7480 Gladiator Beast Octavius
-7282 Gladiator Beast Alexander
-7283 Gladiator Beast Spartacus
+[main]  # 43 cards
 7491 Elemental Hero Prisma
 7491 Elemental Hero Prisma
-7432 Gladiator Beast Darius
-7432 Gladiator Beast Darius
+6784 Elemental Hero Stratos
 7285 Gladiator Beast Bestiari
-7287 Gladiator Beast Hoplomus
-7287 Gladiator Beast Hoplomus
+7432 Gladiator Beast Darius
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
 7286 Gladiator Beast Laquari
 7286 Gladiator Beast Laquari
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-8025 Gladiator Beast Samnite
-8025 Gladiator Beast Samnite
 7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7289 Gladiator Beast Secutor
+6558 Gorz the Emissary of Darkness
+6262 Rescue Cat
 7482 Test Tiger
 7482 Test Tiger
-7311 Gladiator Beast's Respite
-7460 Gladiator Proving Ground
-7460 Gladiator Proving Ground
-8051 Indomitable Gladiator Beast
-8051 Indomitable Gladiator Beast
-7459 Gladiator Beast's Battle Archfiend Shield
-7459 Gladiator Beast's Battle Archfiend Shield
-7308 Gladiator Beast's Battle Halberd
-7308 Gladiator Beast's Battle Halberd
-7310 Gladiator Beast's Battle Manica
-7312 Gladiator's Return
-7312 Gladiator's Return
+7482 Test Tiger
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4910 Giant Trunade
-5217 Lightning Vortex
+5328 Reinforcement of the Army
+5355 Shrink
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4812 Graceful Charity
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
 4887 Mirror Force
-7483 Defensive Tactics
-7483 Defensive Tactics
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 11 cards
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
-7302 Gladiator Beast Gaiodiaz
-7302 Gladiator Beast Gaiodiaz
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
-7549 Mist Wurm
+7617 Gladiator Beast Gyzarus
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
-7551 X-Saber Urbellum
 7736 Goyo Guardian
-7550 Flamvell Uruquizas
+7734 Stardust Dragon
 
 [side]  # 0 cards

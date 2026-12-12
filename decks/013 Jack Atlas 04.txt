@@ -1,63 +1,64 @@
 # RCP013 - Jack Atlas 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Flamvell Lightsworn, place 5 at SDS01 by DeeKay (https://formatlibrary.com/decks/34067, Format Library)
 
 [main]  # 40 cards
-8328 Flamvell Firedog
-8328 Flamvell Firedog
-8328 Flamvell Firedog
-7534 Flamvell Magician
-7534 Flamvell Magician
-7534 Flamvell Magician
-7591 Jain, Lightsworn Paladin
-7591 Jain, Lightsworn Paladin
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
+4343 Raigeki
+7597 Celestia, Lightsworn Angel
 7797 Ehren, Lightsworn Monk
-7797 Ehren, Lightsworn Monk
-7819 Flamvell Archer
-7819 Flamvell Archer
-8899 Laval Miller
-8899 Laval Miller
-8899 Laval Miller
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+7593 Garoth, Lightsworn Warrior
+6558 Gorz the Emissary of Darkness
+7591 Jain, Lightsworn Paladin
+7599 Judgment Dragon
+7599 Judgment Dragon
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4597 Morphing Jar
+7178 Necro Gardna
+7849 Plaguespreader Zombie
 7595 Ryko, Lightsworn Hunter
 7595 Ryko, Lightsworn Hunter
-8903 Laval Forest Sprite
-8903 Laval Forest Sprite
-8903 Laval Forest Sprite
-4891 Heavy Storm
-4663 Megamorph
-4909 Mystical Space Typhoon
-8350 Rekindling
-8350 Rekindling
-8350 Rekindling
-7625 Solar Recharge
-7625 Solar Recharge
-7625 Solar Recharge
+7595 Ryko, Lightsworn Hunter
+8089 Tragoedia
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+4803 Brain Control
 4821 Card Destruction
-4910 Giant Trunade
 7868 Charge of the Light Brigade
-5688 Magical Stone Excavation
-5688 Magical Stone Excavation
-4866 Royal Decree
-4866 Royal Decree
-4989 Call of the Haunted
+4891 Heavy Storm
+6213 Monster Reincarnation
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-9119 Red Nova Dragon
-9119 Red Nova Dragon
-9119 Red Nova Dragon
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-8728 Ancient Flamvell Deity
-7898 Black Rose Dragon
-7736 Goyo Guardian
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-8915 Laval the Greater
 7552 Ally of Justice Catastor
-9214 Laval Twin Slayer
-8914 Lavalval Dragon
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+8085 Tempest Magician
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

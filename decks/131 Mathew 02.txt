@@ -31,7 +31,7 @@
 4663 Megamorph
 4909 Mystical Space Typhoon
 6130 Hammer Shot
-6130 Hammer Shot
+4343 Raigeki
 4354 Swords of Revealing Light
 5675 My Body as a Shield
 5675 My Body as a Shield

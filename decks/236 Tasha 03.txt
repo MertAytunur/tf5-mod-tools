@@ -32,7 +32,7 @@
 4310 Axe of Despair
 4821 Card Destruction
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4343 Raigeki
 6161 Gold Sarcophagus
 6161 Gold Sarcophagus
 5213 Mage Power

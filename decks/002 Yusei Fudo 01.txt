@@ -24,7 +24,7 @@
 4891 Heavy Storm
 5236 Foolish Burial
 4909 Mystical Space Typhoon
-4818 Scapegoat
+4907 The Forceful Sentry
 5328 Reinforcement of the Army
 9122 Tuning
 9122 Tuning
@@ -43,7 +43,7 @@
 7636 Limit Reverse
 7636 Limit Reverse
 
-[extra]  # 14 cards
+[extra]  # 15 cards
 8969 Dragon Knight Draco-Equiste
 8860 Junk Destroyer
 8860 Junk Destroyer
@@ -58,5 +58,6 @@
 7696 Junk Warrior
 7987 Armory Arm
 9118 Formula Synchron
+7734 Stardust Dragon
 
 [side]  # 0 cards

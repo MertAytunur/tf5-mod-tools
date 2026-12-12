@@ -41,7 +41,7 @@
 4822 Black Magic Revival Casket
 7013 Birthright
 6168 Magician's Circle
-5124 Magic Cylinder
+4342 Dark Hole
 
 [extra]  # 3 cards
 5628 Dark Paladin

@@ -37,7 +37,7 @@
 6511 Pot of Avarice
 4910 Giant Trunade
 7868 Charge of the Light Brigade
-4354 Swords of Revealing Light
+5835 Black Luster Soldier - Envoy of the Beginning
 4861 Solemn Judgment
 5114 Torrential Tribute
 4887 Mirror Force

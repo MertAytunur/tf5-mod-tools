@@ -22,6 +22,12 @@ Early. Working so far: exporting the 406 NPC decks to text, a deck editor (`Deck
 packs edited decks back into the game. Planned, as in the TF3 mod: stronger NPC decks, every card obtainable from
 packs, packs that stay on sale, more DP from duels, custom Forbidden/Limited lists, tournament rotation.
 
+## Special thanks
+
+- **[Format Library](https://formatlibrary.com)**, for its archive of Edison format tournament decklists. The NPC decks
+  that follow real Edison archetypes are built from lists published there; all credit for those lists goes to Format
+  Library and the players who built them.
+
 ## Setup
 
 TF5's `EBOOT.BIN` is encrypted and `BOOT.BIN` is empty, so the tools need a decrypted copy:

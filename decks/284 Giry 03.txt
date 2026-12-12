@@ -32,7 +32,7 @@
 5602 Frontline Base
 7223 Symbols of Duty
 4910 Giant Trunade
-4354 Swords of Revealing Light
+5660 Tribe-Infecting Virus
 8668 Machine Assembly Line
 8668 Machine Assembly Line
 5129 Limiter Removal

@@ -30,7 +30,17 @@ not exercised; **guess** = inferred.
 
 ## 3. Save data and player state
 
-- PPSSPP save folders `ULUS105550001` and `ULUS10555DAT` (the game's own save and its extra data). Nothing decoded yet.
+- EBOOT 0x2F928 returns the save base (leaf, uses only v0/v1: `*(0x3409F0) * 4 + 0x30F018`) – read.
+- **DP**: s32 at `base + 0x22864`; lifetime DP earned at `base + 0x22868`. **0x506CC `addDP(delta)`**: adds, clamps to
+  0..999,999,999, positive deltas also go to the lifetime total (same as TF3 0x50BA0) – read. Getter just before it (0x506A0…).
+  Callers: `rel_duel_mgr` 0x9974 (duel reward), `rel_shop` 0x15148 (purchase), `rel_umd_replace` 0x1F1C/0x208C/0x21FC/0x2368.
+- **Unlock byte** at `base + 0x31961` (as TF3's): bit 0 = one forbidden card allowed (setter 0x515DC, getter **0x51620**),
+  bit 1 setter 0x5164C, bit 4 = a story was finished (setter **0x517A8**, getter 0x517EC) – read.
+- Current partner: EBOOT 0x50BF4 reads a saved u16 (8-bit field in bits 4–11 = partner character, + a 4-bit field),
+  0x50C3C sets it; `rel_shop` puts partner packs on sale only while partnered with their characters (pack roster from
+  the owner) – read.
+- PPSSPP save folders `ULUS105550001` (DATA0 + download files `YGTFnnn.YGL/.YGR/.YGC`) and `ULUS10555DAT`
+  (`FILE1–508.DAT`, not examined).
 
 ## 4. NPC decks and characters
 
@@ -41,6 +51,8 @@ not exercised; **guess** = inferred.
     bytes, unlike TF6). Each deck's data is padded to 16 bytes, so small edits often fit for free.
   - Sharing identical decks (`dedup`) gives 116,608 bytes (4,288 free ≈ 2,100 cards). Emptying the j/f/g/i/s name
     tables frees ≈ 55 KB more. Both are test-only (`TEST_FEATURES` `dedup`, `blank_names`), not tried in game.
+  - `recipe_name_j.bin` (Japanese names, 17,092 bytes) emptied by `blank_j` (**confirmed in play**, both builds since 2026-12-12): archive 106,832 bytes with
+    the 109 Edison decks (~14 KB free; 2,356 empty NPC extra-deck slots would need 4,712).
   - Build test (off-line): a temporary +1 card in deck 003 changed only `RCP003.ydc`; unchanged decks → output = input.
 - `.ydc` format as TF3/TF6 (all 406 parse, every id a known card). Starting decks: **000 Starting Deck 1, 001 Starting
   Deck 2** (owner's, never auto-edit). Then character decks named "<character> 01…", e.g. 002–009 Yusei Fudo.
@@ -52,7 +64,7 @@ not exercised; **guess** = inferred.
 - `duelsys/cardinfo_eng.ehp` (and `_fra/_ger/_ita/_spa`): `CARD_Prop.bin` 8 bytes per card, same layout as TF3/TF6
   (id in bits 0–13 of the first u32). **4,799 cards, ids 3600–9214** (confirmed). Text files `CARD_Name_E`,
   `CARD_Indx_E`, `CARD_Desc_E` + `CARD_Huff_E` + `DICT_E` (decoded by `tools/cardtext.py`: confirmed, 4,799 texts),
-  `CARD_Genre`, `CARD_IntID`, `CARD_Pass`, `CARD_Sort_E`, `CARD_SamePict_E`, `CARD_Top_E`, `DLG_*`; `duelsys/CARD_Link.bin`.
+  `CARD_Genre`, `CARD_IntID`, `CARD_Pass` (u32 real-life passcode per card, same order as `CARD_Prop`, 0 = none; 4,511 of 4,800 have one; e.g. index 248 = 89631139 = Blue-Eyes, id 4007 – confirmed; used by `tools/ydk_import.py`), `CARD_Sort_E`, `CARD_SamePict_E`, `CARD_Top_E`, `DLG_*`; `duelsys/CARD_Link.bin`.
 - Card kinds (`CARD_Prop` second u32 bits 0–5), counts in TF5: 0x05 / 0x07 Fusion (54 / 108), 0x23 Synchro normal (2),
   0x25 Synchro (119), 0x27 Synchro Tuner (2), 0x29 Dark Tuner (7), 0x2B Dark Synchro (7), 0x15 Token (72). No Xyz.
   Extra-deck kinds: 0x05 0x07 0x23 0x25 0x27 0x2B (confirmed by name lookup).
@@ -62,6 +74,16 @@ not exercised; **guess** = inferred.
 
 ## 6. Forbidden / Limited lists
 
+- **`.YGL` download lists** (confirmed by round trip): same format as TF3 (see `tools/ygl.py`), names `YuGiTF5`, `YGTF`,
+  `.YGL`, `.YGR`, `.YGC` at EBOOT file 0xE8C34. **Only the file-checksum seed differs: 885** (TF3 14160); header seed
+  18004, payload seed 22599 and the LCG scrambler are unchanged. The game's own `YGTF000.YGL` (Sep 2010 list, 138 cards,
+  key 0x480B) decodes fully and `ygl.encode` rebuilds it byte-identical. Mod list `YGTF001.YGL` (key 0x5446) = Edison
+  (March 2010), 132 cards, from Format Library (`tools/edison_banlist.py`). **Confirmed in game** by the owner (2026-12-12). The built-in list is labelled "2010/03" in game (48/73/20).
+- **Forbidden-card allowance**: deck checks call EBOOT 0x51620 (`rel_deck` 0x352C 0x441C 0x4F80 0xA954 0xAF88,
+  `rel_decktutorial` ×5, `rel_limitlist` 0x3228; EBOOT 0x59F68). `rel_story` 0x104C (runs when a story is cleared)
+  counts finished stories over characters 2..144 in s0: `slti v0, s0, 6` at **0x10D8** gates the bit-0 setter; with
+  s0 > 0 it sets bit 4 (0x1104). Mod patch `forbidden_one` (**confirmed in play**, both builds): 0x10D8 → `slti v0, s0, 1`, and the getter
+  0x51620 rewritten to return `(byte & 0x11) != 0` (ra kept in t9; jal left in place). Same as TF3.
 - **Built-in list** (read, from data shape): decrypted EBOOT file **0x79634**, 141 × (u16 card id, u16 limit 0/1/2),
   **no terminator** (a table of pointers follows at 0x79868; the count must be stored elsewhere – not found). 48 forbidden,
   73 limited, 20 semi-limited; starts with Chaos Emperor Dragon, ends with Dewloren. Dumped to `tools/banlist_ids.json`.
@@ -71,7 +93,29 @@ not exercised; **guess** = inferred.
 
 ## 7. Packs and shop
 
-- `shop/all_{e,f,g,i,s}.ehp` (graphics), `rel_shop.prx`. Pack table not located.
+- **Pack table** (confirmed by data): 61 packs × 12 bytes (`u32 a` = cards-per-pack<<2 | saved state, filled at run time;
+  `u16 price`; `u16 type`; `u32 ptr` → 4 rarity tiers of (u32 list vaddr, u32 count) → u16 card ids). **Four identical
+  copies**: EBOOT vaddr 0xEC978, `rel_shop` 0x2303C, `rel_story` 0x1FC64 and 0x23EE8 (vaddr; file = +0x54). Keep them
+  identical (`tools/packs5.py`). Three list pointers are shared between packs (packs 59/60 are the same pack).
+  As shipped: 4,688 distinct cards in packs; 39 playable cards in none (Goyo Guardian, Black Rose, Ancient Fairy,
+  Power Tool, Scrap Dragon, Dark Armed Dragon, the three Gods, Malefics …) and the 72 tokens. 2,841 entries are spare
+  copies (a card also in another list).
+- `rel_shop` 0xB030: fills each table entry's state from the saved state (getter = EBOOT 0x540B0, setter 0x5405C via
+  stubs 0x1CA58 / 0x1CA50): saved 4 → 2 (on sale, permanent), else state & 3 (0 hidden, 1 not on sale, 2 on sale).
+  0xBA30: re-evaluates on every visit: pack n+1.. unlocked by progress on earlier packs (0xB8DC, e.g. `>= 900`),
+  pack 46 by five checks of EBOOT 0x542E4, pack 47 by a save flag (byte at module 0x2F1AE bit 0), packs 48+ by the
+  story-progress field (section 3), some set back to 1 when out of their period – read.
+- **Pack names and unlock rules** (from the owner, 2026-12-12; order matches the table): `tools/pack_names.json`.
+  0–11 "…for Dummies" chain (30/50/70 % of the previous pack, checked with 0xB8DC in per-mille: 300/500/700);
+  12–22, 24–34, 48–56 partner packs ("partner with …": the saved value read by EBOOT 0x50BF4 is the **current
+  partner**, not story progress); 23, 35, 43, 44, 57, 59 completion packs; 36–42 one per weekday; 45 from the start;
+  46 Picking Flowers = three vending-machine meals (the five EBOOT 0x542E4 checks); 47 High Noon Constellation =
+  button code on the pack screen (the module flag); 58 Generation Gap = older Tag Force UMD recognised (checks
+  0x1C720 / 0x1C730 / 0x1C740 at `rel_shop` 0xC65C); 60 = second copy of 59 (same lists).
+- Mod patches – **confirmed in play by the owner 2026-12-12, in both builds**: Picking Flowers on sale from the start (`rel_shop` 0xBFC0/0xBFD0/0xBFE0/0xBFF0/0xC000 `beq` → nop); Generation Gap always on sale (`rel_shop` 0xC684 `beql` → nop, part of
+  `packs_on_sale`); `packs_on_sale` 0xB098–0xB0AC → `(state != 0) * 2` (once unlocked, always on
+  sale); `half_price` (u16 price at +4, all copies). `all_cards` (**confirmed**: owner pulled Dark Armed Dragon): each missing card replaces a spare copy in tier 1–2
+  of packs 42, 23, 35, 48, 49, 51, 52, 57 (lists keep their size).
 
 ## 8. Story script
 
@@ -80,7 +124,11 @@ not exercised; **guess** = inferred.
 
 ## 9. Duel result and DP reward
 
-- Module `rel_duel_mgr.prx` (same name as TF3). Not examined.
+- `rel_duel_mgr` ~0x98C0–0x9974: sums the result categories into s3, applies bonuses, then (unless a flag at
+  `*(0x18594 result) + 2256` is set) subtracts 20 % → s2; both paths `move a0, s2` (0x9948 in a `bnel` delay slot,
+  0x9970) then `jal addDP` (stub 0x1A0F4 → EBOOT 0x506CC) – read.
+- Mod patch `dp_x2` (**confirmed in play**, both builds): both `move a0, s2` (0x02402021) → `sll a0, s2, 1` (0x00122040).
+  The result screen still shows the undoubled figure (as TF3).
 
 ## 10. Input (buttons)
 
@@ -94,4 +142,5 @@ not exercised; **guess** = inferred.
 
 - Whether an edited deck archive works in game (first deck edit will tell); whether `dedup` / `blank_names` are safe.
 - Where the built-in list's entry count (141) is stored.
-- Character id → name mapping; save base / DP; pack table; shop unlock logic; duel DP reward; story opcode table.
+- Character id → name mapping; story opcode table; tournament script (for the rotation).
+- Where TF5's YGL parser is (not needed so far).

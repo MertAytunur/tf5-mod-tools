@@ -1,63 +1,65 @@
 # RCP037 - Luna 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gravekeeper Burn, place 9 at SJCED10 by Rex Mendoza (https://formatlibrary.com/decks/2991, Format Library)
 
-[main]  # 40 cards
-8441 Zero Gardna
-8441 Zero Gardna
-8441 Zero Gardna
+[main]  # 41 cards
+8617 Battle Fader
+8011 Blackwing - Gale the Whirlwind
+7413 Cyber Valley
+7413 Cyber Valley
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+8639 Gravekeeper's Descendant
+5511 Gravekeeper's Guard
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4597 Morphing Jar
 4054 Sangan
-5526 Spirit Reaper
-6000 Marshmallon
-3762 Kiteroid
-3762 Kiteroid
-3762 Kiteroid
-7413 Cyber Valley
-7413 Cyber Valley
-7413 Cyber Valley
-9078 Swift Scarecrow
-9078 Swift Scarecrow
-9078 Swift Scarecrow
-8617 Battle Fader
-8617 Battle Fader
-8617 Battle Fader
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-5788 Final Countdown
-5788 Final Countdown
-5788 Final Countdown
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-4354 Swords of Revealing Light
-4938 Messenger of Peace
-4938 Messenger of Peace
-4938 Messenger of Peace
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+6161 Gold Sarcophagus
 6054 Level Limit - Area B
-6278 Threatening Roar
-6278 Threatening Roar
-4861 Solemn Judgment
+4938 Messenger of Peace
+5533 Necrovalley
+5533 Necrovalley
+5540 Royal Tribute
+5540 Royal Tribute
+5905 Smashing Ground
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5400 Bottomless Trap Hole
+4911 Painful Choice
+4956 Ceasefire
+7349 Dark Bribe
+7349 Dark Bribe
 5134 Gravity Bind
-5990 Wall of Revealing Light
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
+5124 Magic Cylinder
+4887 Mirror Force
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+8609 Starlight Road
+8609 Starlight Road
+5114 Torrential Tribute
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7734 Stardust Dragon
-7735 Red Dragon Archfiend
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
 8090 Ancient Fairy Dragon
-8090 Ancient Fairy Dragon
+8038 Arcanite Magician
+8038 Arcanite Magician
 7898 Black Rose Dragon
-7736 Goyo Guardian
+8036 Blackwing Armor Master
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
-7737 Magical Android
-7987 Armory Arm
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

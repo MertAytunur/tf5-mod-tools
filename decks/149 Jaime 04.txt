@@ -1,51 +1,64 @@
 # RCP149 - Jaime 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Alien, place 4 at PKOG02 by AlephYa2 (https://formatlibrary.com/decks/6610, Format Library)
 
 [main]  # 40 cards
+8034 Alien Ammonite
+8034 Alien Ammonite
+8034 Alien Ammonite
+6800 Alien Grey
 8033 Alien Overlord
-8033 Alien Overlord
+7299 Alien Telepath
 6804 Alien Warrior
 6804 Alien Warrior
 6804 Alien Warrior
-8142 Alien Kid
-8142 Alien Kid
-8142 Alien Kid
-7299 Alien Telepath
-7299 Alien Telepath
-7299 Alien Telepath
-8185 Alien Dog
-8185 Alien Dog
-8185 Alien Dog
-4054 Sangan
-8034 Alien Ammonite
-8034 Alien Ammonite
-8034 Alien Ammonite
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-8146 Code A Ancient Ruins
-8146 Code A Ancient Ruins
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
+7522 Evil Dragon Ananta
+7522 Evil Dragon Ananta
+5818 Gale Lizard
+6558 Gorz the Emissary of Darkness
+8471 Oshaleon
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8755 Super-Nimble Mega Hamster
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+4803 Brain Control
+7868 Charge of the Light Brigade
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-4842 Monster Reborn
-8057 Mysterious Triangle
-4910 Giant Trunade
+4844 Pot of Greed
 4354 Swords of Revealing Light
-4354 Swords of Revealing Light
-4354 Swords of Revealing Light
+7400 Dimensional Prison
+8675 Fiendish Chain
+8675 Fiendish Chain
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+8075 Planet Pollutant Virus
+4861 Solemn Judgment
 5114 Torrential Tribute
-8230 Grave of the Super Ancient Organism
-8230 Grave of the Super Ancient Organism
-8230 Grave of the Super Ancient Organism
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
-4989 Call of the Haunted
-8075 Planet Pollutant Virus
-8075 Planet Pollutant Virus
+5446 Trap Dustshoot
 
-[extra]  # 3 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
 8039 Cosmic Fortress Gol'gar
 8039 Cosmic Fortress Gol'gar
 8039 Cosmic Fortress Gol'gar
+7371 Dark End Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

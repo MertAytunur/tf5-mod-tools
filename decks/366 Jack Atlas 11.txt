@@ -36,7 +36,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4966 Premature Burial
 8058 Assault Mode Activate
 8058 Assault Mode Activate
 7922 Prideful Roar

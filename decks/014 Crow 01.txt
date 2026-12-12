@@ -1,56 +1,64 @@
 # RCP014 - Crow 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Blackwing, place 1 at EWCQ12 by M - Final Boss (https://formatlibrary.com/decks/73069, Format Library)
 
 [main]  # 40 cards
-9093 Blackwing - Aurora the Northern Lights
-8013 Blackwing - Sirocco the Dawn
-8013 Blackwing - Sirocco the Dawn
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
 8012 Blackwing - Bora the Spear
 8012 Blackwing - Bora the Spear
-8163 Blackwing - Shura the Blue Flame
-8163 Blackwing - Shura the Blue Flame
-8164 Blackwing - Kalut the Moon Shadow
-8164 Blackwing - Kalut the Moon Shadow
+8012 Blackwing - Bora the Spear
 8011 Blackwing - Gale the Whirlwind
-8779 Blackwing - Breeze the Zephyr
-8779 Blackwing - Breeze the Zephyr
-8778 Blackwing - Gust the Backblast
-8162 Blackwing - Blizzard the Far North
-8162 Blackwing - Blizzard the Far North
-8295 Blackwing - Mistral the Silver Shield
-6980 D.D. Crow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
 8296 Blackwing - Vayu the Emblem of Honor
-8296 Blackwing - Vayu the Emblem of Honor
-8202 Against the Wind
-8202 Against the Wind
-4891 Heavy Storm
+7421 Dark Armed Dragon
+7570 Allure of Darkness
 8203 Black Whirlwind
 8203 Black Whirlwind
-8821 Cards for Black Feathers
-8821 Cards for Black Feathers
+4803 Brain Control
 4909 Mystical Space Typhoon
-8378 Swallow's Nest
-8378 Swallow's Nest
-4937 Mystic Plasma Zone
-4937 Mystic Plasma Zone
-8820 Black-Winged Strafe
+4891 Heavy Storm
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 6709 Icarus Attack
 6709 Icarus Attack
-8220 Delta Crow - Anti Reverse
-8220 Delta Crow - Anti Reverse
-8223 Trap Stun
-8223 Trap Stun
-5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
+6709 Icarus Attack
+5114 Torrential Tribute
+4887 Mirror Force
+7400 Dimensional Prison
+4342 Dark Hole
+4861 Solemn Judgment
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5399 Royal Oppression
+5446 Trap Dustshoot
 
-[extra]  # 8 cards
-8476 Blackwing - Silverwind the Ascendant
-8476 Blackwing - Silverwind the Ascendant
-8815 Black-Winged Dragon
-8815 Black-Winged Dragon
-8036 Blackwing Armor Master
-8036 Blackwing Armor Master
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7737 Magical Android
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
 8193 Blackwing Armed Wing
 8193 Blackwing Armed Wing
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7698 Colossal Fighter
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7371 Dark End Dragon
+8476 Blackwing - Silverwind the Ascendant
 
 [side]  # 0 cards

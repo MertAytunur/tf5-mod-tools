@@ -26,7 +26,7 @@
 7742 Battle Tuned
 7742 Battle Tuned
 5162 Creature Swap
-5162 Creature Swap
+4667 Crush Card Virus
 4663 Megamorph
 7747 Emergency Teleport
 4909 Mystical Space Typhoon

@@ -1,63 +1,66 @@
 # RCP108 - Dean 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gladiator Beast, place 1 at PBR56 by simpson7882 (https://formatlibrary.com/decks/81930, Format Library)
 
-[main]  # 40 cards
+[main]  # 42 cards
 6558 Gorz the Emissary of Darkness
-7284 Gladiator Beast Murmillo
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-8025 Gladiator Beast Samnite
-8025 Gladiator Beast Samnite
-7482 Test Tiger
-7482 Test Tiger
-7482 Test Tiger
-6262 Rescue Cat
-7432 Gladiator Beast Darius
-7432 Gladiator Beast Darius
-7286 Gladiator Beast Laquari
-7286 Gladiator Beast Laquari
 7491 Elemental Hero Prisma
 7491 Elemental Hero Prisma
-7722 Gladiator Beast Equeste
-7722 Gladiator Beast Equeste
-7722 Gladiator Beast Equeste
+6784 Elemental Hero Stratos
 7285 Gladiator Beast Bestiari
+7432 Gladiator Beast Darius
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7289 Gladiator Beast Secutor
+6262 Rescue Cat
+7482 Test Tiger
+7482 Test Tiger
+7482 Test Tiger
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
 4891 Heavy Storm
-7460 Gladiator Proving Ground
-7460 Gladiator Proving Ground
-7460 Gladiator Proving Ground
-8051 Indomitable Gladiator Beast
-8051 Indomitable Gladiator Beast
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-4803 Brain Control
 5328 Reinforcement of the Army
-4910 Giant Trunade
-5217 Lightning Vortex
-4861 Solemn Judgment
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4842 Monster Reborn
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
-7763 Gladiator Beast War Chariot
-5114 Torrential Tribute
 4887 Mirror Force
-4886 Waboku
-4886 Waboku
+4861 Solemn Judgment
+5114 Torrential Tribute
+8223 Trap Stun
+8223 Trap Stun
+8223 Trap Stun
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
-7303 Gladiator Beast Heraklinos
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
 7617 Gladiator Beast Gyzarus
-8260 Naturia Barkion
-8732 Trishula, Dragon of the Ice barrier
-7550 Flamvell Uruquizas
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7734 Stardust Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7698 Colossal Fighter
 7736 Goyo Guardian
-7549 Mist Wurm
+7898 Black Rose Dragon
 7738 Thought Ruler Archfiend
+7552 Ally of Justice Catastor
 
 [side]  # 0 cards

@@ -34,7 +34,7 @@
 6161 Gold Sarcophagus
 4861 Solemn Judgment
 4988 Dust Tornado
-4988 Dust Tornado
+4901 Delinquent Duo
 5544 Raigeki Break
 5544 Raigeki Break
 4887 Mirror Force

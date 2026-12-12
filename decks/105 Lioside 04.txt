@@ -1,63 +1,64 @@
 # RCP105 - Lioside 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ancient Gear Machina, place 1 at ELCQ26B by Dionbrat (https://formatlibrary.com/decks/89471, Format Library)
 
 [main]  # 40 cards
-6932 Ancient Gear Gadjiltron Dragon
-6932 Ancient Gear Gadjiltron Dragon
-8692 Machina Fortress
-8692 Machina Fortress
-8692 Machina Fortress
-6156 Yellow Gadget
-6156 Yellow Gadget
-6151 Green Gadget
-6151 Green Gadget
 8693 Machina Gearframe
 8693 Machina Gearframe
 8693 Machina Gearframe
-6155 Red Gadget
-6155 Red Gadget
-8709 Genex Ally Birdman
-8709 Genex Ally Birdman
-8695 Scrap Recycler
-8695 Scrap Recycler
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6308 Machina Force
+6308 Machina Force
 8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8695 Scrap Recycler
+8695 Scrap Recycler
+6939 Card Trooper
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6155 Red Gadget
+6151 Green Gadget
+6156 Yellow Gadget
+8615 Drill Synchron
+5129 Limiter Removal
+8696 Machina Armored Unit
+8696 Machina Armored Unit
 4891 Heavy Storm
-7683 Geartown
-7683 Geartown
-7683 Geartown
 4909 Mystical Space Typhoon
-4343 Raigeki
-5905 Smashing Ground
-5905 Smashing Ground
-5432 Book of Moon
-5432 Book of Moon
-5129 Limiter Removal
-5129 Limiter Removal
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4932 Gaia Power
+7904 Black Garden
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+8609 Starlight Road
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+4842 Monster Reborn
+4887 Mirror Force
+5446 Trap Dustshoot
 5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4989 Call of the Haunted
 
 [extra]  # 15 cards
-7403 Chimeratech Fortress Dragon
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
 7549 Mist Wurm
-8763 Genex Ally Axel
 7698 Colossal Fighter
 7738 Thought Ruler Archfiend
-8729 Genex Ally Triforce
-8729 Genex Ally Triforce
-9120 Karakuri Shogun mdl 00 "Burei"
-8574 Genex Ally Triarm
+7734 Stardust Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+8137 Power Tool Dragon
+7551 X-Saber Urbellum
 7736 Goyo Guardian
+7550 Flamvell Uruquizas
 7548 Brionac, Dragon of the Ice Barrier
 7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7987 Armory Arm
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

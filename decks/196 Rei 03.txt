@@ -1,48 +1,64 @@
 # RCP196 - Rei 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Chaos Hero, place 5 at RBET05 by AlephYa2 (https://formatlibrary.com/decks/5677, Format Library)
 
 [main]  # 40 cards
-5526 Spirit Reaper
-4054 Sangan
-6879 Snipe Hunter
-6558 Gorz the Emissary of Darkness
-4108 Mask of Darkness
-4108 Mask of Darkness
-6770 Neo-Spacian Grand Mole
+5655 Breaker the Magical Warrior
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6939 Card Trooper
+5833 Chaos Sorcerer
 6390 Cyber Dragon
-6390 Cyber Dragon
-6479 Hydrogeddon
-6479 Hydrogeddon
-6479 Hydrogeddon
-4930 Mystic Tomato
-4930 Mystic Tomato
 5719 D.D. Warrior Lady
-5766 Dark Scorpion - Meanae the Thorn
-5766 Dark Scorpion - Meanae the Thorn
-5766 Dark Scorpion - Meanae the Thorn
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6558 Gorz the Emissary of Darkness
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
 5248 Kycoo the Ghost Destroyer
-4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-4909 Mystical Space Typhoon
-5355 Shrink
-5355 Shrink
-5355 Shrink
+5248 Kycoo the Ghost Destroyer
+4054 Sangan
+7570 Allure of Darkness
 5432 Book of Moon
-4910 Giant Trunade
-4861 Solemn Judgment
-5114 Torrential Tribute
+5432 Book of Moon
+4803 Brain Control
+6672 E - Emergency Call
+6672 E - Emergency Call
+8490 Gemini Spark
+8490 Gemini Spark
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
+5433 Mirage of Nightmare
+4988 Dust Tornado
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5113 Fairy Box
-5113 Fairy Box
+5399 Royal Oppression
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+8196 Sea Dragon Lord Gishilnodon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

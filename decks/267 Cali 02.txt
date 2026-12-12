@@ -1,48 +1,64 @@
 # RCP267 - Cali 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Gadget, place 5 at BEAK07 by Luigi Mangione (https://formatlibrary.com/decks/45692, Format Library)
 
 [main]  # 40 cards
 6558 Gorz the Emissary of Darkness
-5414 Dark Dust Spirit
-6114 Mobius the Frost Monarch
-6390 Cyber Dragon
-6156 Yellow Gadget
-6156 Yellow Gadget
-6156 Yellow Gadget
 6151 Green Gadget
 6151 Green Gadget
-6151 Green Gadget
-6879 Snipe Hunter
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
+4597 Morphing Jar
 6155 Red Gadget
-6155 Red Gadget
-6155 Red Gadget
-4054 Sangan
-5526 Spirit Reaper
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
-4835 Fissure
-4835 Fissure
-4835 Fissure
-6511 Pot of Avarice
-6511 Pot of Avarice
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5217 Lightning Vortex
-5129 Limiter Removal
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-4851 Ultimate Offering
-4851 Ultimate Offering
+8089 Tragoedia
+5924 Winged Rhynos
+5924 Winged Rhynos
+5924 Winged Rhynos
+6156 Yellow Gadget
+5214 Offerings to the Doomed
+5214 Offerings to the Doomed
+5214 Offerings to the Doomed
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4900 Confiscation
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+5399 Royal Oppression
+8353 Skill Successor
+8353 Skill Successor
+8353 Skill Successor
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4692 Widespread Ruin
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7275 Elemental Hero Chaos Neos
+6767 Elemental Hero Flare Neos
+6644 Elemental Hero Necroid Shaman
+6487 Elemental Hero Tempest
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+7260 Evil Hero Lightning Golem
+7378 Evil Hero Wild Cyclone
+7174 Neo-Spacian Marine Dolphin
+7443 Rainbow Neos
+8652 Drill Warrior
+7734 Stardust Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

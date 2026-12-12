@@ -36,7 +36,7 @@
 6435 Des Croaking
 5537 Terraforming
 5537 Terraforming
-4354 Swords of Revealing Light
+5005 Ring of Destruction
 5276 Fusion Gate
 7646 Froggy Forcefield
 7646 Froggy Forcefield

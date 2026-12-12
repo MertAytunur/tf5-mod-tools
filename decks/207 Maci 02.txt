@@ -39,7 +39,7 @@
 6747 Supercharge
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5660 Tribe-Infecting Virus
 6219 Rare Metalmorph
 6219 Rare Metalmorph
 

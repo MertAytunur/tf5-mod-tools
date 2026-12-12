@@ -38,7 +38,7 @@
 5127 Cold Wave
 4861 Solemn Judgment
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+4898 Snatch Steal
 5114 Torrential Tribute
 4887 Mirror Force
 4989 Call of the Haunted

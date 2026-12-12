@@ -23,7 +23,7 @@
 8245 Naturia Tulip
 8959 Naturia Beans
 7947 Naturia Vein
-8958 Naturia Mosquito
+5005 Ring of Destruction
 4932 Gaia Power
 4932 Gaia Power
 9130 Leodrake's Mane

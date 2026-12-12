@@ -41,7 +41,7 @@
 9008 Solemn Warning
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5835 Black Luster Soldier - Envoy of the Beginning
 
 [extra]  # 15 cards
 7261 Evil Hero Dark Gaia

@@ -25,7 +25,7 @@
 6941 Burial from a Different Dimension
 5236 Foolish Burial
 5162 Creature Swap
-5162 Creature Swap
+4911 Painful Choice
 4909 Mystical Space Typhoon
 5430 Book of Life
 5430 Book of Life

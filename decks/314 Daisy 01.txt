@@ -32,7 +32,7 @@
 4821 Card Destruction
 5537 Terraforming
 5537 Terraforming
-4354 Swords of Revealing Light
+4342 Dark Hole
 9050 Dragon Mastery
 9050 Dragon Mastery
 9049 Dragon Ravine

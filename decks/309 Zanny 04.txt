@@ -22,7 +22,7 @@
 8440 Level Eater
 4891 Heavy Storm
 5162 Creature Swap
-5162 Creature Swap
+4667 Crush Card Virus
 4909 Mystical Space Typhoon
 4803 Brain Control
 5328 Reinforcement of the Army

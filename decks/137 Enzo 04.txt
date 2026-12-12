@@ -30,7 +30,7 @@
 5850 Soul Absorption
 5850 Soul Absorption
 5432 Book of Moon
-5432 Book of Moon
+4913 Cyber Jar
 4910 Giant Trunade
 5232 Judgment of Anubis
 6278 Threatening Roar

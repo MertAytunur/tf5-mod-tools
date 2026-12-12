@@ -36,7 +36,7 @@
 6511 Pot of Avarice
 5688 Magical Stone Excavation
 5217 Lightning Vortex
-5217 Lightning Vortex
+4898 Snatch Steal
 5544 Raigeki Break
 5544 Raigeki Break
 5993 Beckoning Light

@@ -32,7 +32,7 @@
 6161 Gold Sarcophagus
 7570 Allure of Darkness
 5217 Lightning Vortex
-5217 Lightning Vortex
+5005 Ring of Destruction
 5287 Rope of Life
 5287 Rope of Life
 4861 Solemn Judgment

@@ -1,48 +1,64 @@
 # RCP248 - Ida 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 9 at EWCQ04 by AN21 (https://formatlibrary.com/decks/32211, Format Library)
 
 [main]  # 40 cards
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-4108 Mask of Darkness
-6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-7790 Beast Machine King Barbaros Ür
-7790 Beast Machine King Barbaros Ür
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-7346 Beast King Barbaros
-6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-6688 Majestic Mech - Ohka
-6688 Majestic Mech - Ohka
-6688 Majestic Mech - Ohka
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+4054 Sangan
+7849 Plaguespreader Zombie
+5526 Spirit Reaper
+7359 Mezuki
+7358 Shutendoji
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4930 Mystic Tomato
+8011 Blackwing - Gale the Whirlwind
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5162 Creature Swap
+5162 Creature Swap
+4911 Painful Choice
+4817 Mind Control
+4803 Brain Control
 4891 Heavy Storm
-4663 Megamorph
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-8213 Forbidden Chalice
 4909 Mystical Space Typhoon
+6078 Return from the Different Dimension
+4989 Call of the Haunted
+5446 Trap Dustshoot
 4861 Solemn Judgment
-8357 Imperial Custom
-8357 Imperial Custom
 5114 Torrential Tribute
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-5740 Skill Drain
-5740 Skill Drain
 4887 Mirror Force
+7400 Dimensional Prison
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7737 Magical Android
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7549 Mist Wurm
 
 [side]  # 0 cards

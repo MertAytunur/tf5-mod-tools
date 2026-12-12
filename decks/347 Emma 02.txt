@@ -35,7 +35,7 @@
 4909 Mystical Space Typhoon
 4803 Brain Control
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4342 Dark Hole
 5217 Lightning Vortex
 5129 Limiter Removal
 5114 Torrential Tribute

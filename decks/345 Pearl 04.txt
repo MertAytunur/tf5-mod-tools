@@ -1,60 +1,65 @@
 # RCP345 - Pearl 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ojama, place None at None by Lorenzo Gori (https://formatlibrary.com/decks/78659, Format Library)
 
-[main]  # 42 cards
-7574 Honest
-7574 Honest
-7574 Honest
-6262 Rescue Cat
-6262 Rescue Cat
-6262 Rescue Cat
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-5811 Ojama Yellow
-5811 Ojama Yellow
-5761 Ojama Green
-5761 Ojama Green
+[main]  # 41 cards
 5812 Ojama Black
 5812 Ojama Black
+5761 Ojama Green
+5761 Ojama Green
+5811 Ojama Yellow
+5811 Ojama Yellow
+7574 Honest
+7574 Honest
+7687 Junk Synchron
+7687 Junk Synchron
 8265 Ojama Blue
 8265 Ojama Blue
 8265 Ojama Blue
-8264 Ojama Red
-8264 Ojama Red
-6901 Instant Fusion
-6901 Instant Fusion
-4891 Heavy Storm
-8266 Ojama Country
-8266 Ojama Country
-8266 Ojama Country
-6470 Ojamagic
-6470 Ojamagic
-6469 Ojamuscle
-5839 Ojama Delta Hurricane!!
-3760 Ojamandala
-4909 Mystical Space Typhoon
-7223 Symbols of Duty
-5537 Terraforming
-5537 Terraforming
+6262 Rescue Cat
+4054 Sangan
+6879 Snipe Hunter
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8089 Tragoedia
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4803 Brain Control
+4821 Card Destruction
+5162 Creature Swap
 4910 Giant Trunade
-4354 Swords of Revealing Light
-5276 Fusion Gate
-5738 Ojama Trio
-5114 Torrential Tribute
-4887 Mirror Force
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+4909 Mystical Space Typhoon
+8266 Ojama Country
+8266 Ojama Country
+8266 Ojama Country
+6470 Ojamagic
+6470 Ojamagic
+7223 Symbols of Duty
+4895 Upstart Goblin
+4342 Dark Hole
 4989 Call of the Haunted
 
-[extra]  # 10 cards
-6126 Ojama King
-6126 Ojama King
+[extra]  # 15 cards
 7179 Ojama Knight
 7179 Ojama Knight
-7179 Ojama Knight
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
+7736 Goyo Guardian
+7696 Junk Warrior
+7696 Junk Warrior
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
 7738 Thought Ruler Archfiend
-7372 Light End Dragon
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
 
 [side]  # 0 cards

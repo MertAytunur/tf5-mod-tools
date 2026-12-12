@@ -26,7 +26,7 @@
 7742 Battle Tuned
 7742 Battle Tuned
 5505 Enemy Controller
-5505 Enemy Controller
+4907 The Forceful Sentry
 7399 Burden of the Mighty
 7399 Burden of the Mighty
 7747 Emergency Teleport

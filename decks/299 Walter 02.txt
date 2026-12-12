@@ -22,7 +22,7 @@
 9097 Karakuri Merchant mdl 177 "Inashichi"
 9097 Karakuri Merchant mdl 177 "Inashichi"
 5505 Enemy Controller
-5505 Enemy Controller
+4678 Harpie's Feather Duster
 9124 Golden Gearbox
 9124 Golden Gearbox
 9124 Golden Gearbox

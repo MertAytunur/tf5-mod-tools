@@ -1,48 +1,64 @@
 # RCP146 - Jaime 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Alien, place 17 at RBET01 by PrinceOfPuddles (https://formatlibrary.com/decks/1207, Format Library)
 
 [main]  # 40 cards
-6806 Cosmic Horror Gangi'el
-6805 Alien Mother
+8034 Alien Ammonite
+8034 Alien Ammonite
+8034 Alien Ammonite
+8142 Alien Kid
+8142 Alien Kid
+8142 Alien Kid
 8033 Alien Overlord
-6807 Flying Saucer Muusik'i
-7190 Alien Shocktrooper
-7190 Alien Shocktrooper
+7299 Alien Telepath
 6804 Alien Warrior
 6804 Alien Warrior
-8142 Alien Kid
-8142 Alien Kid
-7299 Alien Telepath
-7299 Alien Telepath
-7300 Alien Hypno
-8185 Alien Dog
-8185 Alien Dog
-6800 Alien Grey
-6800 Alien Grey
-8034 Alien Ammonite
-8034 Alien Ammonite
-7129 Otherworld - The "A" Zone
-7129 Otherworld - The "A" Zone
-6994 "A" Cell Scatter Burst
-7128 "A" Cell Breeding Device
-7399 Burden of the Mighty
-7399 Burden of the Mighty
+6804 Alien Warrior
+4054 Sangan
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+8338 Ancient Forest
+5432 Book of Moon
 8146 Code A Ancient Ruins
 8146 Code A Ancient Ruins
-4909 Mystical Space Typhoon
-4817 Mind Control
-4803 Brain Control
-8057 Mysterious Triangle
-8057 Mysterious Triangle
-8686 Alien Brain
-8686 Alien Brain
-6810 Orbital Bombardment
-6810 Orbital Bombardment
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
+8146 Code A Ancient Ruins
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4968 Prohibition
+4968 Prohibition
+4842 Monster Reborn
+4989 Call of the Haunted
+8675 Fiendish Chain
+8675 Fiendish Chain
+8675 Fiendish Chain
+5134 Gravity Bind
+4887 Mirror Force
 8075 Planet Pollutant Virus
 8075 Planet Pollutant Virus
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
 
 [side]  # 0 cards

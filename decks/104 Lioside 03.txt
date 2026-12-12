@@ -1,63 +1,64 @@
 # RCP104 - Lioside 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Ancient Gear Machina, place 1 at ELCQ26A by Pana2525 (https://formatlibrary.com/decks/89295, Format Library)
 
 [main]  # 40 cards
 6932 Ancient Gear Gadjiltron Dragon
 6932 Ancient Gear Gadjiltron Dragon
+8011 Blackwing - Gale the Whirlwind
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6390 Cyber Dragon
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+6308 Machina Force
 8692 Machina Fortress
 8692 Machina Fortress
-8692 Machina Fortress
-6156 Yellow Gadget
-6156 Yellow Gadget
-6151 Green Gadget
-6151 Green Gadget
 8693 Machina Gearframe
 8693 Machina Gearframe
 8693 Machina Gearframe
-6155 Red Gadget
-6155 Red Gadget
-8709 Genex Ally Birdman
-8709 Genex Ally Birdman
-8695 Scrap Recycler
-8695 Scrap Recycler
-8694 Machina Peacekeeper
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
+4803 Brain Control
+7683 Geartown
+7683 Geartown
+7683 Geartown
 4891 Heavy Storm
-7683 Geartown
-7683 Geartown
-7683 Geartown
-4909 Mystical Space Typhoon
-5905 Smashing Ground
-5905 Smashing Ground
-5905 Smashing Ground
-5432 Book of Moon
-5432 Book of Moon
+5217 Lightning Vortex
 5129 Limiter Removal
+6759 Mausoleum of the Emperor
+4909 Mystical Space Typhoon
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4481 Sinister Serpent
+6006 Legacy of Yata-Garasu
+4887 Mirror Force
+4861 Solemn Judgment
 5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-7400 Dimensional Prison
-7400 Dimensional Prison
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
 [extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-8417 Ally of Justice Decisive Armor
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-8763 Genex Ally Axel
-7698 Colossal Fighter
-7738 Thought Ruler Archfiend
-8729 Genex Ally Triforce
-8729 Genex Ally Triforce
-9120 Karakuri Shogun mdl 00 "Burei"
-8574 Genex Ally Triarm
-7736 Goyo Guardian
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8038 Arcanite Magician
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
 7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7698 Colossal Fighter
+7736 Goyo Guardian
+8137 Power Tool Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+8334 XX-Saber Gottoms
 
 [side]  # 0 cards

@@ -41,7 +41,7 @@
 4837 Polymerization
 4837 Polymerization
 5217 Lightning Vortex
-5217 Lightning Vortex
+4960 Imperial Order
 
 [extra]  # 15 cards
 8129 Elemental Hero Absolute Zero

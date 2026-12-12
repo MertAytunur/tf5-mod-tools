@@ -1,60 +1,64 @@
 # RCP300 - Walter 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: X-Saber, place 4 at RGEF01 by Snorlix (https://formatlibrary.com/decks/49435, Format Library)
 
 [main]  # 40 cards
-8753 XX-Saber Emmersblade
-8753 XX-Saber Emmersblade
-8753 XX-Saber Emmersblade
+6262 Rescue Cat
+4915 Giant Rat
+4054 Sangan
+6400 Summoner Monk
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
-8637 XX-Saber Garsem
-8637 XX-Saber Garsem
-8521 XX-Saber Gardestrike
-8327 XX-Saber Ragigura
-8327 XX-Saber Ragigura
-7821 X-Saber Anu Piranha
-7821 X-Saber Anu Piranha
-7822 X-Saber Galahad
-7822 X-Saber Galahad
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
 8326 XX-Saber Faultroll
 8326 XX-Saber Faultroll
 8326 XX-Saber Faultroll
 8522 XX-Saber Fulhelmknight
 8522 XX-Saber Fulhelmknight
-4891 Heavy Storm
-4932 Gaia Power
-4932 Gaia Power
+8522 XX-Saber Fulhelmknight
+7595 Ryko, Lightsworn Hunter
+8327 XX-Saber Ragigura
+4597 Morphing Jar
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6054 Level Limit - Area B
+8197 One for One
+4817 Mind Control
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4913 Cyber Jar
 4909 Mystical Space Typhoon
-8348 Saber Slash
-8348 Saber Slash
-8348 Saber Slash
-5212 United We Stand
-8349 Sword of Sparkles
 4910 Giant Trunade
-4354 Swords of Revealing Light
+5127 Cold Wave
+4891 Heavy Storm
+6511 Pot of Avarice
+6511 Pot of Avarice
+4989 Call of the Haunted
 8282 Gottoms' Emergency Call
 8282 Gottoms' Emergency Call
-8282 Gottoms' Emergency Call
-5114 Torrential Tribute
-8369 At One With the Sword
 4887 Mirror Force
-5328 Reinforcement of the Army
-8684 Saber Hole
-8684 Saber Hole
+5114 Torrential Tribute
+4861 Solemn Judgment
 
-[extra]  # 12 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+8655 XX-Saber Hyunlei
+8038 Arcanite Magician
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7698 Colossal Fighter
+7734 Stardust Dragon
+7549 Mist Wurm
 8334 XX-Saber Gottoms
 8334 XX-Saber Gottoms
-8334 XX-Saber Gottoms
-7835 X-Saber Wayne
-7835 X-Saber Wayne
-7835 X-Saber Wayne
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-7551 X-Saber Urbellum
-8655 XX-Saber Hyunlei
-8655 XX-Saber Hyunlei
-8655 XX-Saber Hyunlei
 
 [side]  # 0 cards

@@ -36,7 +36,7 @@
 8341 Future Visions
 8197 One for One
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+5660 Tribe-Infecting Virus
 5114 Torrential Tribute
 4887 Mirror Force
 8359 Slip of Fortune

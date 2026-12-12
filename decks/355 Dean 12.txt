@@ -24,7 +24,7 @@
 5520 A Cat of Ill Omen
 5520 A Cat of Ill Omen
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+5433 Mirage of Nightmare
 4803 Brain Control
 5212 United We Stand
 5212 United We Stand

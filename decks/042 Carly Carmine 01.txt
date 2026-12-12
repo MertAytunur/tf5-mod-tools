@@ -38,7 +38,7 @@
 5560 Interdimensional Matter Transporter
 5560 Interdimensional Matter Transporter
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+5005 Ring of Destruction
 8359 Slip of Fortune
 8359 Slip of Fortune
 4989 Call of the Haunted

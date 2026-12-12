@@ -31,7 +31,7 @@
 5537 Terraforming
 4910 Giant Trunade
 6398 Power Bond
-4354 Swords of Revealing Light
+4343 Raigeki
 4837 Polymerization
 5129 Limiter Removal
 6521 Roll Out!

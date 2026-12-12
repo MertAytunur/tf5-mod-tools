@@ -26,7 +26,7 @@
 7747 Emergency Teleport
 7745 Psi-Station
 7745 Psi-Station
-4909 Mystical Space Typhoon
+4678 Harpie's Feather Duster
 7912 Psychokinesis
 7912 Psychokinesis
 8049 Psychic Sword

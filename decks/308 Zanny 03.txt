@@ -38,7 +38,7 @@
 4910 Giant Trunade
 7624 Light Barrier
 7624 Light Barrier
-4354 Swords of Revealing Light
+4860 Change of Heart
 7651 Lucky Chance
 7651 Lucky Chance
 3734 Suit of Sword X

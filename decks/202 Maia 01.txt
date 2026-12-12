@@ -1,48 +1,64 @@
 # RCP202 - Maia 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Chain Burn, place 9 at DDEV06 by Ricape (https://formatlibrary.com/decks/35668, Format Library)
 
 [main]  # 40 cards
-5526 Spirit Reaper
-4054 Sangan
-4064 Kuriboh
-4064 Kuriboh
-4923 Spear Cretin
-4923 Spear Cretin
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+7516 Caius the Shadow Monarch
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
 5496 Lava Golem
-4597 Morphing Jar
-6390 Cyber Dragon
-6390 Cyber Dragon
-7413 Cyber Valley
-7413 Cyber Valley
-7581 Arcana Force 0 - The Fool
-7581 Arcana Force 0 - The Fool
-6314 Winged Kuriboh
-6314 Winged Kuriboh
 6000 Marshmallon
-5833 Chaos Sorcerer
-5120 Nightmare's Steelcage
-5120 Nightmare's Steelcage
-4965 The Shallow Grave
-5225 The Dark Door
-5225 The Dark Door
-4909 Mystical Space Typhoon
-5788 Final Countdown
-5788 Final Countdown
+4597 Morphing Jar
+4054 Sangan
+6904 Chain Strike
+6904 Chain Strike
 4818 Scapegoat
-4821 Card Destruction
-4910 Giant Trunade
-4354 Swords of Revealing Light
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-4938 Messenger of Peace
-4938 Messenger of Peace
-6054 Level Limit - Area B
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+5124 Magic Cylinder
+5738 Ojama Trio
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
 6278 Threatening Roar
-6278 Threatening Roar
-5134 Gravity Bind
+5433 Mirage of Nightmare
 4886 Waboku
 4886 Waboku
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7737 Magical Android
+7738 Thought Ruler Archfiend
+4645 Amphibious Bugroth
+4645 Amphibious Bugroth
+4645 Amphibious Bugroth
+6744 Ambulance Rescueroid
+6744 Ambulance Rescueroid
 
 [side]  # 0 cards

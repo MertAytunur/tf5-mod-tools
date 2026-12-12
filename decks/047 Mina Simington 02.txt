@@ -33,7 +33,7 @@
 4818 Scapegoat
 4803 Brain Control
 4910 Giant Trunade
-4354 Swords of Revealing Light
+4342 Dark Hole
 5114 Torrential Tribute
 6066 Human-Wave Tactics
 6066 Human-Wave Tactics

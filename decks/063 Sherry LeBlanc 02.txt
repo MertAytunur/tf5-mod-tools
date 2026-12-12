@@ -24,7 +24,7 @@
 9198 Fleur Synchron
 9198 Fleur Synchron
 4891 Heavy Storm
-4909 Mystical Space Typhoon
+4900 Confiscation
 6458 Divine Sword - Phoenix Blade
 6458 Divine Sword - Phoenix Blade
 5328 Reinforcement of the Army

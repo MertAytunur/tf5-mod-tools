@@ -39,7 +39,7 @@
 5217 Lightning Vortex
 4861 Solemn Judgment
 4988 Dust Tornado
-4988 Dust Tornado
+4907 The Forceful Sentry
 5544 Raigeki Break
 5544 Raigeki Break
 

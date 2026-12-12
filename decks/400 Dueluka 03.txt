@@ -1,48 +1,64 @@
 # RCP400 - Dueluka 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Lightsworn, place 2 at 10FDT by JC00K (https://formatlibrary.com/decks/39883, Format Library)
 
 [main]  # 40 cards
-7599 Judgment Dragon
-7599 Judgment Dragon
-6558 Gorz the Emissary of Darkness
-7597 Celestia, Lightsworn Angel
-7597 Celestia, Lightsworn Angel
-7574 Honest
-7574 Honest
-7593 Garoth, Lightsworn Warrior
-7593 Garoth, Lightsworn Warrior
-7591 Jain, Lightsworn Paladin
-7591 Jain, Lightsworn Paladin
+6939 Card Trooper
 7596 Wulf, Lightsworn Beast
 7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
 7592 Lyla, Lightsworn Sorceress
 7592 Lyla, Lightsworn Sorceress
-7592 Lyla, Lightsworn Sorceress
-7797 Ehren, Lightsworn Monk
-7178 Necro Gardna
-7594 Lumina, Lightsworn Summoner
 7796 Aurkus, Lightsworn Druid
+7797 Ehren, Lightsworn Monk
+7594 Lumina, Lightsworn Summoner
+7178 Necro Gardna
 7849 Plaguespreader Zombie
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
-7595 Ryko, Lightsworn Hunter
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+7599 Judgment Dragon
+7599 Judgment Dragon
+7574 Honest
+7574 Honest
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+7868 Charge of the Light Brigade
+4821 Card Destruction
 4891 Heavy Storm
 5236 Foolish Burial
-4909 Mystical Space Typhoon
-6213 Monster Reincarnation
-6213 Monster Reincarnation
-7625 Solar Recharge
-7625 Solar Recharge
-7625 Solar Recharge
-7868 Charge of the Light Brigade
-5114 Torrential Tribute
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-5993 Beckoning Light
-5993 Beckoning Light
-4989 Call of the Haunted
+6278 Threatening Roar
+6278 Threatening Roar
+4911 Painful Choice
+5446 Trap Dustshoot
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7987 Armory Arm
+7552 Ally of Justice Catastor
+7737 Magical Android
+8085 Tempest Magician
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7551 X-Saber Urbellum
+7734 Stardust Dragon
+7698 Colossal Fighter
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7549 Mist Wurm
 
 [side]  # 0 cards

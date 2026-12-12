@@ -1,54 +1,64 @@
 # RCP254 - Reyna 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 5 at YRS43 by Spiritchaser (https://formatlibrary.com/decks/2690, Format Library)
 
 [main]  # 40 cards
-7937 Kasha
-7937 Kasha
-7854 Red-Eyes Zombie Dragon
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-8373 Immortal Ruler
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5833 Chaos Sorcerer
+7421 Dark Armed Dragon
 5561 Goblin Zombie
 5561 Goblin Zombie
-7215 Zombie Master
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-7856 Paladin of the Cursed Dragon
-7856 Paladin of the Cursed Dragon
 7359 Mezuki
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
 4054 Sangan
 5526 Spirit Reaper
-7849 Plaguespreader Zombie
-7857 Zombie World
-7857 Zombie World
-6941 Burial from a Different Dimension
-5236 Foolish Burial
-8826 Pyramid of Wonders
-8826 Pyramid of Wonders
-5162 Creature Swap
-5162 Creature Swap
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+8089 Tragoedia
+7215 Zombie Master
+7215 Zombie Master
+7570 Allure of Darkness
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
+4891 Heavy Storm
 4909 Mystical Space Typhoon
-5430 Book of Life
-5430 Book of Life
-5537 Terraforming
-5537 Terraforming
-4910 Giant Trunade
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4343 Raigeki
+4988 Dust Tornado
+4887 Mirror Force
+4861 Solemn Judgment
+8609 Starlight Road
+8609 Starlight Road
 5114 Torrential Tribute
-4988 Dust Tornado
-4988 Dust Tornado
-5544 Raigeki Break
-5544 Raigeki Break
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-4989 Call of the Haunted
 
-[extra]  # 6 cards
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
-7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7371 Dark End Dragon
+7550 Flamvell Uruquizas
+7736 Goyo Guardian
+7549 Mist Wurm
 7851 Revived King Ha Des
 7851 Revived King Ha Des
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -1,63 +1,64 @@
 # RCP024 - Akiza Izinski 13
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: TeleDAD, place 2 at DOCEWCQ01 by asso (https://formatlibrary.com/decks/68091, Format Library)
 
 [main]  # 40 cards
-8080 Overdrive Teleporter
-8080 Overdrive Teleporter
-7721 Destructotron
-7721 Destructotron
-7721 Destructotron
-8642 Pandaborg
-8642 Pandaborg
-8642 Pandaborg
-7718 Psychic Commander
-7718 Psychic Commander
-7718 Psychic Commander
-7717 Mind Protector
-7717 Mind Protector
+6558 Gorz the Emissary of Darkness
+7421 Dark Armed Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
 7716 Krebons
 7716 Krebons
 7716 Krebons
-7715 Doctor Cranium
-7715 Doctor Cranium
+7849 Plaguespreader Zombie
+7423 Armageddon Knight
+7561 Dark Grepher
+7178 Necro Gardna
 7714 Mind Master
+7195 Elemental Hero Neos Alius
+6390 Cyber Dragon
+5833 Chaos Sorcerer
+6150 The Tricky
+4803 Brain Control
+4817 Mind Control
 4891 Heavy Storm
-7747 Emergency Teleport
 4909 Mystical Space Typhoon
-7912 Psychokinesis
-7912 Psychokinesis
-7912 Psychokinesis
-8049 Psychic Sword
+7747 Emergency Teleport
 8050 Telekinetic Power Well
 8050 Telekinetic Power Well
-4910 Giant Trunade
-4354 Swords of Revealing Light
-8988 Miracle Synchro Fusion
-8988 Miracle Synchro Fusion
-8988 Miracle Synchro Fusion
-6078 Return from the Different Dimension
-5114 Torrential Tribute
-7928 Psychic Trigger
-7928 Psychic Trigger
+5328 Reinforcement of the Army
+6901 Instant Fusion
+6901 Instant Fusion
+7400 Dimensional Prison
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+8223 Trap Stun
+4861 Solemn Judgment
 4989 Call of the Haunted
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5660 Tribe-Infecting Virus
+7570 Allure of Darkness
 
 [extra]  # 15 cards
-8970 Ultimate Axon Kicker
-8970 Ultimate Axon Kicker
-9116 Gaia Drake, the Universal Force
-8037 Hyper Psychic Blaster
-8037 Hyper Psychic Blaster
-7738 Thought Ruler Archfiend
-7738 Thought Ruler Archfiend
-7900 Psychic Lifetrancer
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
-7697 Gaia Knight, the Force of Earth
 7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7734 Stardust Dragon
+7371 Dark End Dragon
+7698 Colossal Fighter
+7898 Black Rose Dragon
 7552 Ally of Justice Catastor
+7738 Thought Ruler Archfiend
 7737 Magical Android
-7737 Magical Android
+8038 Arcanite Magician
+8038 Arcanite Magician
+4501 Musician King
+7403 Chimeratech Fortress Dragon
+4174 Darkfire Dragon
+7550 Flamvell Uruquizas
 
 [side]  # 0 cards

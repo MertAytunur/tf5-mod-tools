@@ -1,62 +1,64 @@
 # RCP256 - Reyna 03
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 7 at EURBET02 by fancydiesel (https://formatlibrary.com/decks/27833, Format Library)
 
 [main]  # 40 cards
-5833 Chaos Sorcerer
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-7855 Malevolent Mech - Goku En
-6390 Cyber Dragon
-6390 Cyber Dragon
-7574 Honest
-7574 Honest
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-7856 Paladin of the Cursed Dragon
-7856 Paladin of the Cursed Dragon
-7856 Paladin of the Cursed Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6980 D.D. Crow
+6980 D.D. Crow
+7421 Dark Armed Dragon
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+5561 Goblin Zombie
+5561 Goblin Zombie
+6558 Gorz the Emissary of Darkness
 7359 Mezuki
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
-7397 Thunder King Rai-Oh
+4930 Mystic Tomato
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
 4054 Sangan
 5526 Spirit Reaper
-7849 Plaguespreader Zombie
-7857 Zombie World
-4891 Heavy Storm
-8213 Forbidden Chalice
-8213 Forbidden Chalice
-4909 Mystical Space Typhoon
-5430 Book of Life
+8089 Tragoedia
+7215 Zombie Master
+7570 Allure of Darkness
 5430 Book of Life
 5430 Book of Life
 5432 Book of Moon
-4910 Giant Trunade
-4861 Solemn Judgment
-5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
+4803 Brain Control
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4891 Heavy Storm
+4817 Mind Control
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+4860 Change of Heart
+4988 Dust Tornado
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+8609 Starlight Road
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
-[extra]  # 14 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
-7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
+7698 Colossal Fighter
+7371 Dark End Dragon
+7848 Doomkaiser Dragon
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7549 Mist Wurm
+7735 Red Dragon Archfiend
 7851 Revived King Ha Des
-7851 Revived King Ha Des
-7835 X-Saber Wayne
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

@@ -23,7 +23,7 @@
 7296 Gambler of Legend
 7296 Gambler of Legend
 5505 Enemy Controller
-5505 Enemy Controller
+5660 Tribe-Infecting Virus
 4891 Heavy Storm
 7623 Cup of Ace
 4909 Mystical Space Typhoon

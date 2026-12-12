@@ -41,7 +41,7 @@
 4823 Tragedy
 4823 Tragedy
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4842 Monster Reborn
 
 [extra]  # 15 cards
 8417 Ally of Justice Decisive Armor

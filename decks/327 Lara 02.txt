@@ -36,7 +36,7 @@
 7389 Hand Destruction
 7389 Hand Destruction
 4821 Card Destruction
-4354 Swords of Revealing Light
+4913 Cyber Jar
 8835 Forbidden Graveyard
 5114 Torrential Tribute
 7636 Limit Reverse

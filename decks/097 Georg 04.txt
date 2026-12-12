@@ -1,63 +1,66 @@
 # RCP097 - Georg 04
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Cat Plant, place 2 at BCS08 by Snack (https://formatlibrary.com/decks/23344, Format Library)
 
-[main]  # 40 cards
-7893 Tytannial, Princess of Camellias
-6400 Summoner Monk
-6400 Summoner Monk
-6400 Summoner Monk
-5655 Breaker the Magical Warrior
-5655 Breaker the Magical Warrior
-7532 Mist Valley Soldier
-7532 Mist Valley Soldier
-6262 Rescue Cat
-5593 D.D. Crazy Beast
-5593 D.D. Crazy Beast
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
-7537 X-Saber Airbellum
+[main]  # 42 cards
+8005 Debris Dragon
+8005 Debris Dragon
+6654 Dandylion
+6654 Dandylion
+4930 Mystic Tomato
 4054 Sangan
+6400 Summoner Monk
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 7568 Lonefire Blossom
 7568 Lonefire Blossom
-7568 Lonefire Blossom
-7437 Sea Koala
-7437 Sea Koala
-5505 Enemy Controller
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-6213 Monster Reincarnation
-5355 Shrink
-5355 Shrink
-4817 Mind Control
-4803 Brain Control
-5127 Cold Wave
+7893 Tytannial, Princess of Camellias
+5833 Chaos Sorcerer
+8755 Super-Nimble Mega Hamster
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6390 Cyber Dragon
+6558 Gorz the Emissary of Darkness
+5432 Book of Moon
 5432 Book of Moon
 6511 Pot of Avarice
 6511 Pot of Avarice
-4910 Giant Trunade
-4861 Solemn Judgment
-5114 Torrential Tribute
+5236 Foolish Burial
+4803 Brain Control
+4817 Mind Control
+7903 Mark of the Rose
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4988 Dust Tornado
+5835 Black Luster Soldier - Envoy of the Beginning
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
 4887 Mirror Force
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7636 Limit Reverse
-7636 Limit Reverse
+5114 Torrential Tribute
+4861 Solemn Judgment
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+8038 Arcanite Magician
+7987 Armory Arm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
 7698 Colossal Fighter
 7371 Dark End Dragon
-7738 Thought Ruler Archfiend
-8038 Arcanite Magician
-8038 Arcanite Magician
-8578 Naturia Landoise
 7736 Goyo Guardian
-8260 Naturia Barkion
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-8085 Tempest Magician
-8085 Tempest Magician
-7552 Ally of Justice Catastor
-7969 Naturia Beast
+7899 Iron Chain Dragon
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
 
 [side]  # 0 cards

@@ -34,7 +34,7 @@
 6348 Battery Charger
 4910 Giant Trunade
 3638 Power Converter
-4354 Swords of Revealing Light
+4343 Raigeki
 5217 Lightning Vortex
 7766 Judgment of Thunder
 7766 Judgment of Thunder

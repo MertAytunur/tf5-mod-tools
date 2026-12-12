@@ -1,58 +1,64 @@
 # RCP255 - Reyna 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Zombie, place 5 at DDEV06 by beastmode (https://formatlibrary.com/decks/35658, Format Library)
 
 [main]  # 40 cards
+8011 Blackwing - Gale the Whirlwind
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
 7421 Dark Armed Dragon
-6558 Gorz the Emissary of Darkness
-4930 Mystic Tomato
-4930 Mystic Tomato
-4930 Mystic Tomato
+8187 Deep Sea Diva
+8187 Deep Sea Diva
 5561 Goblin Zombie
 5561 Goblin Zombie
-7423 Armageddon Knight
-7423 Armageddon Knight
-6879 Snipe Hunter
-7215 Zombie Master
-7215 Zombie Master
-7215 Zombie Master
-5423 Pyramid Turtle
-5423 Pyramid Turtle
-5423 Pyramid Turtle
 7359 Mezuki
+4930 Mystic Tomato
+4930 Mystic Tomato
+7849 Plaguespreader Zombie
+5423 Pyramid Turtle
+5423 Pyramid Turtle
 4054 Sangan
 5526 Spirit Reaper
-7178 Necro Gardna
-7849 Plaguespreader Zombie
-6941 Burial from a Different Dimension
-5236 Foolish Burial
+8089 Tragoedia
+7215 Zombie Master
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4817 Mind Control
 4909 Mystical Space Typhoon
-5430 Book of Life
-5430 Book of Life
-5430 Book of Life
-4821 Card Destruction
-7570 Allure of Darkness
-5217 Lightning Vortex
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+5005 Ring of Destruction
+4887 Mirror Force
+6078 Return from the Different Dimension
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
 4861 Solemn Judgment
+8609 Starlight Road
+8609 Starlight Road
 5114 Torrential Tribute
-5544 Raigeki Break
-5544 Raigeki Break
-5544 Raigeki Break
-5438 Tutan Mask
-5438 Tutan Mask
-5438 Tutan Mask
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5446 Trap Dustshoot
+4851 Ultimate Offering
+4851 Ultimate Offering
 
-[extra]  # 10 cards
-7549 Mist Wurm
-7549 Mist Wurm
+[extra]  # 15 cards
+7552 Ally of Justice Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
 7371 Dark End Dragon
-7371 Dark End Dragon
-8332 Archfiend Zombie-Skull
-8332 Archfiend Zombie-Skull
 7848 Doomkaiser Dragon
-7848 Doomkaiser Dragon
+7550 Flamvell Uruquizas
+7697 Gaia Knight, the Force of Earth
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
 7851 Revived King Ha Des
-7851 Revived King Ha Des
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
 
 [side]  # 0 cards

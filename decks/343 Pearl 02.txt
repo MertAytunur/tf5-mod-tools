@@ -28,7 +28,7 @@
 6056 The Law of the Normal
 7223 Symbols of Duty
 6511 Pot of Avarice
-4354 Swords of Revealing Light
+4901 Delinquent Duo
 6129 Dark Factory of Mass Production
 4837 Polymerization
 6446 D.D. Trap Hole

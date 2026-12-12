@@ -1,60 +1,64 @@
 # RCP214 - Kami 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Fish Control, place 5 at BCS11 by Danique (https://formatlibrary.com/decks/27236, Format Library)
 
 [main]  # 40 cards
-7434 Superancient Deepsea King Coelacanth
-7434 Superancient Deepsea King Coelacanth
-7335 Cranium Fish
-4095 Catapult Turtle
-7852 Cyber Shark
-7852 Cyber Shark
-7107 Warrior of Atlantis
-7107 Warrior of Atlantis
-7566 Golden Flying Fish
-7566 Golden Flying Fish
-5253 Aqua Spirit
-5253 Aqua Spirit
-8144 Royal Swamp Eel
-8144 Royal Swamp Eel
-7663 Oyster Meister
-7663 Oyster Meister
-7333 Ocean's Keeper
-7333 Ocean's Keeper
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
 8318 Fishborg Blaster
 8318 Fishborg Blaster
-6137 Big Wave Small Wave
-6137 Big Wave Small Wave
-8493 Moray of Greed
-4909 Mystical Space Typhoon
-5212 United We Stand
-5212 United We Stand
-6999 Twister
-6999 Twister
-5432 Book of Moon
-5432 Book of Moon
-5387 A Legendary Ocean
-5387 A Legendary Ocean
-6511 Pot of Avarice
-4354 Swords of Revealing Light
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+6558 Gorz the Emissary of Darkness
+4597 Morphing Jar
+7663 Oyster Meister
+7663 Oyster Meister
+7663 Oyster Meister
+8144 Royal Swamp Eel
+8144 Royal Swamp Eel
+8186 Spined Gillman
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+6901 Instant Fusion
+6901 Instant Fusion
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4895 Upstart Goblin
+4895 Upstart Goblin
+4966 Premature Burial
+4989 Call of the Haunted
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+4861 Solemn Judgment
 5114 Torrential Tribute
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7768 Fish Depth Charge
-7768 Fish Depth Charge
+5446 Trap Dustshoot
+8223 Trap Stun
+8223 Trap Stun
 
-[extra]  # 12 cards
-8732 Trishula, Dragon of the Ice barrier
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-7698 Colossal Fighter
-7551 X-Saber Urbellum
-8262 Gungnir, Dragon of the Ice Barrier
-8262 Gungnir, Dragon of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
-7970 Dewloren, Tiger King of the Ice Barrier
+[extra]  # 15 cards
+4443 Deepsea Shark
+4049 Karbonala Warrior
+7552 Ally of Justice Catastor
+8090 Ancient Fairy Dragon
+7987 Armory Arm
+7987 Armory Arm
+7864 Avenging Knight Parshath
+7898 Black Rose Dragon
 7548 Brionac, Dragon of the Ice Barrier
-7835 X-Saber Wayne
+7698 Colossal Fighter
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
 
 [side]  # 0 cards

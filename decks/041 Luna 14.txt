@@ -27,7 +27,7 @@
 7605 Batteryman Micro-Cell
 4891 Heavy Storm
 4663 Megamorph
-4909 Mystical Space Typhoon
+4898 Snatch Steal
 6542 Inferno Reckless Summon
 6542 Inferno Reckless Summon
 7629 Short Circuit

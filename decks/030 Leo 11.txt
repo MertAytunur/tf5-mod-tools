@@ -40,7 +40,7 @@
 5134 Gravity Bind
 5114 Torrential Tribute
 4887 Mirror Force
-5124 Magic Cylinder
+4812 Graceful Charity
 4989 Call of the Haunted
 
 [extra]  # 6 cards

@@ -1,65 +1,64 @@
 # RCP390 - King Jyaku 01
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Dragon Beat, place 3 at YRS30 by Keegan (https://formatlibrary.com/decks/2455, Format Library)
 
-[main]  # 42 cards
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-7557 Red-Eyes Darkness Metal Dragon
-8156 Strong Wind Dragon
-7567 Prime Material Dragon
-7991 Vice Dragon
-7991 Vice Dragon
-6547 Axe Dragonute
-6547 Axe Dragonute
-6547 Axe Dragonute
-7982 Red-Eyes Wyvern
-7982 Red-Eyes Wyvern
+[main]  # 40 cards
+8005 Debris Dragon
 7094 Exploder Dragon
-7094 Exploder Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+6821 Light and Darkness Dragon
 6118 Masked Dragon
 6118 Masked Dragon
-7689 Magna Drago
-4597 Morphing Jar
-7535 Flamvell Guard
-4891 Heavy Storm
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-4909 Mystical Space Typhoon
-5345 Stamping Destruction
-5345 Stamping Destruction
-4803 Brain Control
+6118 Masked Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8143 Totem Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+7343 White Night Dragon
+5377 Yamata Dragon
 5432 Book of Moon
-7519 D.D.R. - Different Dimension Reincarnation
-6433 Dragon's Mirror
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
+5432 Book of Moon
+5432 Book of Moon
+4803 Brain Control
 6782 Future Fusion
-5114 Torrential Tribute
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4891 Heavy Storm
+4909 Mystical Space Typhoon
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7349 Dark Bribe
-7349 Dark Bribe
-7349 Dark Bribe
-5124 Magic Cylinder
-6284 Deck Devastation Virus
-6284 Deck Devastation Virus
+5660 Tribe-Infecting Virus
 4989 Call of the Haunted
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
 5502 Five-Headed Dragon
 5502 Five-Headed Dragon
-8195 Trident Dragion
-7734 Stardust Dragon
-7734 Stardust Dragon
-7738 Thought Ruler Archfiend
-7735 Red Dragon Archfiend
-7735 Red Dragon Archfiend
-8192 Exploder Dragonwing
-8192 Exploder Dragonwing
+8090 Ancient Fairy Dragon
 7898 Black Rose Dragon
-7736 Goyo Guardian
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
 7899 Iron Chain Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7552 Ally of Justice Catastor
+7899 Iron Chain Dragon
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+8195 Trident Dragion
 
 [side]  # 0 cards

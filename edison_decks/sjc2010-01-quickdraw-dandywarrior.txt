@@ -1,0 +1,32 @@
+# SJC Edison 2010, 1st: Jeff Jones - Quickdraw Dandywarrior (41 main; side/extra not transcribed: too blurry)
+# source: https://www.edisonformat.com/decks/sjc-edison-1st (decklist image, read by Claude)
+[main]
+2x Caius the Shadow Monarch
+1x Card Trooper
+2x Dandylion
+2x Debris Dragon
+1x Light and Darkness Dragon
+2x Lonefire Blossom
+1x Morphing Jar
+1x Armageddon Knight
+2x Quickdraw Synchron
+3x Ryko, Lightsworn Hunter
+1x Sangan
+2x Super-Nimble Mega Hamster
+1x Tytannial, Princess of Camellias
+2x Book of Moon
+1x Brain Control
+1x Premature Burial
+1x Heavy Storm
+1x Mystical Space Typhoon
+3x Pot of Avarice
+2x Bottomless Trap Hole
+1x Call of the Haunted
+2x Dimensional Prison
+2x Dust Tornado
+1x Mirror Force
+1x Solemn Judgment
+1x Starlight Road
+1x Torrential Tribute
+[extra]
+[side]

@@ -1,63 +1,64 @@
 # RCP199 - Kaia 02
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Edison list: Vaskii Turbo, place 9 at EWCQ05 by Zytalos (https://formatlibrary.com/decks/37385, Format Library)
 
 [main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+8629 Reptilianne Vaskii
+8629 Reptilianne Vaskii
+8629 Reptilianne Vaskii
+8628 Reptilianne Naga
 7096 Destiny Hero - Plasma
-7096 Destiny Hero - Plasma
-7096 Destiny Hero - Plasma
-7386 Grinder Golem
-7386 Grinder Golem
-7386 Grinder Golem
-7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
+7195 Elemental Hero Neos Alius
 6784 Elemental Hero Stratos
-7384 Phantom Skyblaster
-7384 Phantom Skyblaster
-5509 Gravekeeper's Spy
-5509 Gravekeeper's Spy
-5509 Gravekeeper's Spy
-5526 Spirit Reaper
-7093 Spell Striker
-7093 Spell Striker
-6000 Marshmallon
-7716 Krebons
-7716 Krebons
-7849 Plaguespreader Zombie
-4891 Heavy Storm
+7376 Evil Hero Infernal Prodigy
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+8005 Debris Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+6654 Dandylion
+6654 Dandylion
+8263 Snowman Eater
+8263 Snowman Eater
+8263 Snowman Eater
+7570 Allure of Darkness
+4803 Brain Control
 5162 Creature Swap
-5162 Creature Swap
-5162 Creature Swap
-7747 Emergency Teleport
-4909 Mystical Space Typhoon
+5236 Foolish Burial
+6782 Future Fusion
 7454 Fires of Doomsday
 7454 Fires of Doomsday
 7454 Fires of Doomsday
 4818 Scapegoat
-5330 The Warrior Returning Alive
-4803 Brain Control
 5328 Reinforcement of the Army
-6161 Gold Sarcophagus
-6161 Gold Sarcophagus
-5560 Interdimensional Matter Transporter
-5560 Interdimensional Matter Transporter
-5114 Torrential Tribute
+6432 Miracle Fusion
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
 4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
 
 [extra]  # 15 cards
-8732 Trishula, Dragon of the Ice barrier
-7549 Mist Wurm
-7698 Colossal Fighter
-8974 Scrap Dragon
-7371 Dark End Dragon
-7551 X-Saber Urbellum
-7900 Psychic Lifetrancer
-7697 Gaia Knight, the Force of Earth
+7403 Chimeratech Fortress Dragon
+8195 Trident Dragion
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
 7899 Iron Chain Dragon
-7848 Doomkaiser Dragon
-7548 Brionac, Dragon of the Ice Barrier
-7550 Flamvell Uruquizas
-7851 Revived King Ha Des
-7552 Ally of Justice Catastor
-7552 Ally of Justice Catastor
+7899 Iron Chain Dragon
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8122 Elemental Hero Gaia
 
 [side]  # 0 cards
