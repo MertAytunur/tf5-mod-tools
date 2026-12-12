@@ -2,70 +2,57 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-6244 Behemoth the King of All Animals
-8377 King of the Beasts
-8597 Yellow Baboon, Archer of the Forest
-8939 Egotistical Ape
-8755 Super-Nimble Mega Hamster
-8637 XX-Saber Garsem
-9111 Chain Dog
-5815 Des Kangaroo
-8376 Beast Striker
-6262 Rescue Cat
-7537 X-Saber Airbellum
-8522 XX-Saber Fulhelmknight
-8945 Mine Mole
-6258 The Earth - Hex-Sealed Fusion
-8964 Lock Cat
-7824 X-Saber Pashuul
-8965 Elephun
-7437 Sea Koala
-8596 Rinyan, Lightsworn Rogue
-7595 Ryko, Lightsworn Hunter
-7844 Tree Otter
-8812 Key Mouse
-8375 Moja
-8494 Spiritual Forest
-8977 Double Cyclone
-7519 D.D.R. - Different Dimension Reincarnation
-7389 Hand Destruction
-6511 Pot of Avarice
+7017 Blizzard Dragon
+6393 Elemental Hero Bubbleman
+5967 Mermaid Knight
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5893 Amphibious Bugroth MK-3
+7107 Warrior of Atlantis
+5871 Giga Gagagigo
+7852 Cyber Shark
+5896 Orca Mega-Fortress of Darkness
+5830 Fenrir
+7335 Cranium Fish
+5874 Sea Serpent Warrior of Darkness
+4219 Aqua Madoor
+5908 Salvage
+8493 Moray of Greed
+5253 Aqua Spirit
+8187 Deep Sea Diva
+7107 Warrior of Atlantis
+5908 Salvage
+8493 Moray of Greed
+5927 Abyss Soldier
+4939 Michizure
+4836 Trap Hole
+5448 Reckless Greed
+5544 Raigeki Break
+4988 Dust Tornado
+4835 Fissure
 6130 Hammer Shot
-5904 Stray Lambs
-5838 Wild Nature's Release
-8986 Unicorn Beacon
-8690 Widespread Dud
-9006 Horn of the Phantom Beast
-4804 Negate Attack
-8380 Berserking
-4692 Widespread Ruin
-9005 Beast Rising
-7636 Limit Reverse
-9000 Chain Whirlwind
+5217 Lightning Vortex
+4889 Share the Pain
+4905 Rush Recklessly
+5675 My Body as a Shield
+7399 Burden of the Mighty
+4327 Malevolent Nuzzler
+5212 United We Stand
 
-[extra]  # 8 cards
-6127 Master of Oz
-7845 Koalo-Koala
-8973 Lightning Tricorn
-7551 X-Saber Urbellum
-8972 Voltic Bicorn
+[extra]  # 10 cards
+7970 Dewloren, Tiger King of the Ice Barrier
+7737 Magical Android
 7550 Flamvell Uruquizas
-7835 X-Saber Wayne
+8262 Gungnir, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7973 Ally of Justice Field Marshal
+8417 Ally of Justice Decisive Armor
+8038 Arcanite Magician
+7900 Psychic Lifetrancer
 8971 Thunder Unicorn
 
-[side]  # 15 cards
-5814 Big Koala
-6380 Green Baboon, Defender of the Forest
-7821 X-Saber Anu Piranha
-8858 Vampire Koala
-5661 Des Koala
-8940 Uni-Horned Familiar
-8938 Playful Possum
-7662 Nimble Musasabi
-4922 Nimble Momonga
-8327 XX-Saber Ragigura
-8987 Beast Rage
-6274 The Big March of Animals
-4837 Polymerization
-6281 Beast Soul Swap
-8996 Howl of the Wild
+[side]  # 0 cards

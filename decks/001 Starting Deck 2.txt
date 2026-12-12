@@ -2,62 +2,55 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-7346 Beast King Barbaros
-6821 Light and Darkness Dragon
-6156 Yellow Gadget
-5719 D.D. Warrior Lady
-7822 X-Saber Galahad
-5828 Chaosrider Gustaph
-6151 Green Gadget
-8174 Koa'ki Meiru Powerhand
-6001 Doomcaliber Knight
-6386 Steamroid
-5932 D.D. Assailant
-7608 Diskblade Rider
-5037 Slate Warrior
-9113 Anarchist Monk Ranshin
-7433 Black Veloci
-5655 Breaker the Magical Warrior
-7397 Thunder King Rai-Oh
-5248 Kycoo the Ghost Destroyer
-6155 Red Gadget
-6695 Banisher of the Radiance
-7399 Burden of the Mighty
+5876 Blazing Inpachi
+4973 Darkfire Soldier #1
+4975 Darkfire Soldier #2
+6098 Horus the Black Flame Dragon LV4
+5974 Solar Flare Dragon
+6098 Horus the Black Flame Dragon LV4
+6236 Sacred Phoenix of Nephthys
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6100 Horus the Black Flame Dragon LV8
+7243 Volcanic Rocket
+8239 Jurrac Iguanon
+8328 Flamvell Firedog
+7958 Flamvell Grunika
+7533 Flamvell Dragnov
+7819 Flamvell Archer
+7819 Flamvell Archer
+7534 Flamvell Magician
+8097 Jurrac Velo
+8398 Jurrac Stauriko
+8238 Jurrac Ptera
+8563 Jurrac Dino
+5505 Enemy Controller
 8213 Forbidden Chalice
-5905 Smashing Ground
-5355 Shrink
-4835 Fissure
-6999 Twister
-4905 Rush Recklessly
+7219 Double Summon
+6130 Hammer Shot
 5217 Lightning Vortex
-4836 Trap Hole
-5914 Compulsory Evacuation Device
-5396 Blast with Chain
-4657 Kunai with Chain
-4988 Dust Tornado
-5544 Raigeki Break
-8223 Trap Stun
-8838 Power Frame
-6279 Phoenix Wing Wind Blast
+4963 Nobleman of Crossout
+4964 Nobleman of Extermination
+6003 Shield Crush
+6003 Shield Crush
+4863 Seven Tools of the Bandit
+6712 Forced Back
+6217 Divine Wrath
 7349 Dark Bribe
-4664 Metalmorph
-5799 Sakuretsu Armor
+5400 Bottomless Trap Hole
+6448 Dimension Wall
+4988 Dust Tornado
+5210 Jar of Greed
+4939 Michizure
 
-[extra]  # 0 cards
+[extra]  # 8 cards
+7550 Flamvell Uruquizas
+8577 Jurrac Meteor
+8118 Jurrac Giganoto
+8478 Black Brutdrago
+8259 Jurrac Velphito
+8914 Lavalval Dragon
+8974 Scrap Dragon
+7835 X-Saber Wayne
 
-[side]  # 15 cards
-4725 Dokurorider
-4262 D.D. Warrior
-5016 King Tiger Wanghu
-7405 Fossil Dyna Pachycephalo
-5247 Jowgen the Spiritualist
-6707 Dimensional Fissure
-4705 Revival of Dokurorider
-5675 My Body as a Shield
-6446 D.D. Trap Hole
-7935 Giant Trap Hole
-9157 Dark Trap Hole
-8086 Treacherous Trap Hole
-5624 Adhesion Trap Hole
-6682 Macro Cosmos
-4691 Acid Trap Hole
+[side]  # 0 cards

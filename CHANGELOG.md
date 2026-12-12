@@ -5,6 +5,55 @@ The original ISO is never modified.
 
 ## 2026-12-12
 
+### Duel Stadium singles confirmed and promoted to stable
+- Owner: "it works, singles tournament went fine" (test ISO, flag 159 version).
+- `stadium_singles` moved from `TEST_FEATURES` to `STABLE_FEATURES`; stable ISO rebuilt.
+
+### Test: Duel Stadium singles, fix for the first try's crash
+- Owner: "crashed". Read over PPSSPP's debugger: the script was in round 1 (133.1.10) on the original line
+  "Go! Go! 《PLAYER》! Go! Go! 《PARTNER》!", i.e. the solo flag (60) read as clear and the partner line ran with no
+  partner. Flags 33-64 were all 0 in memory and the original script never uses them: they look like scratch flags that
+  do not survive into the next event. The solo flag is now 159 (129-160 hold the stadium's rank unlocks, so they
+  persist; 159 is unused by the original). Test ISO rebuilt; files read back and match. Not yet tested in play.
+
+### Test: Duel Stadium singles (first try; crashed in round 1)
+- Owner: "can we setup single player tournaments" / "showgirl in stadium every day" / "can you check binary to see
+  if it can be done". TF5's daily stadium tournament (receptionist in the stadium) is Tag Duel only and turns away a
+  player who comes without a partner.
+- New `tools/stadium_singles.py` (test feature `stadium_singles` in `build.py`): come to the stadium **without a
+  partner** and the receptionist enters you anyway ("Oh, you're on your own today? Then you'll compete in a singles
+  tournament instead!"); every round is then a 1-on-1 duel against the first opponent of that day's pair (Sunday:
+  random opponents). With a partner the tournament is unchanged. Script flag 60 remembered which mode was chosen (wrong range, see the fix above).
+  130 duel setups and 105 lines changed; 21 new text lines (partner/pair/team wording without the partner), appended
+  to all five languages. Script +13 KB; the six script/text files are moved past the end of the image.
+- Built into `TF5_mod_test.iso`; the six relocated files were read back from the ISO and match. Not tested in play.
+
+- 16:30 rebuilt `TF5_mod_stable.iso` from deck editor: note: emptied recipe_name_j.bin (Japanese deck names)
+
+- 16:28 rebuilt `TF5_mod_stable.iso` from deck editor: note: emptied recipe_name_j.bin (Japanese deck names)
+
+### Cheat: control the tag partner
+- Owner: "we need figure one more thing ... its not a mod but a cheat (option) to control the partner npc in a tag duel".
+  Known codes: none for TF5 US; TF6's "Control Tag Partner" (owner: "there is one but doesnt work").
+- New `tools/ppdbg.py`: client for PPSSPP's remote debugger (localhost websocket). With the owner in a tag duel:
+  memory snapshots on the owner's and the partner's turn (`research/runtime/`, git-ignored), then the duel engine's
+  per-side "is CPU" flags found (binary notes section 9b). Writing 0 to the partner's flag live: owner "it works i can
+  control my partner".
+- Cheat "Control Tag Partner (TF5 mod)" in `cheats/ULUS10555_tf5mod.ini`, appended (off) to PPSSPP's
+  `PSP/Cheats/ULUS10555.ini` (backup of that file in `research/runtime/`). Guarded so it only writes while the duel
+  engine is loaded at the address seen. Not yet tested as a cheat.
+
+### Test: new starting cards (deck 000)
+- Owner: "can you do completely different 40" -> chose "40 cards not in it now"; "its a test do not worry about it".
+- Deck 000 Starting Deck 1: main replaced by 40 singletons none of which were in the deck (Beast beatdown: Berserk
+  Gorilla, Ape Fighter, King Tiger Wanghu ... + Forest, Beast Fangs and Edison staples); extra and side unchanged.
+  Purpose: check that a new game starts with deck 000's cards. Only the test ISO rebuilt. Original in
+  `decks_original/`.
+- Owner: "the started deck is all the cards in one and all the cards in two the change works" - a new game's
+  collection is decks 000 + 001 together; editing them works (binary notes section 4).
+
+- Owner: starting cards = deck 000 ("its deck 0"); noted in the binary notes, section 4.
+
 ### Every NPC deck an Edison list (replaces the theme-only pass and the staples idea)
 - Owner: "i still see some decks really bad the number of decks do not correspond please make them all edison power
   level we will munally add jank decks later on". The staples pass (`tools/staples.py`) was only dry-run, never applied.
@@ -152,6 +201,8 @@ The original ISO is never modified.
   Tested with a hand-made .ydk and ydke link (dry run, no deck changed).
 
 ### Deck edits (deck editor)
+- 16:28 deck 001 Starting Deck 2 (40/8/0) — main: -1 Beast King Barbaros, -1 Light and Darkness Dragon, -1 Yellow Gadget, -1 D.D. Warrior Lady, -1 X-Saber Galahad, -1 Chaosrider Gustaph, -1 Green Gadget, -1 Koa'ki Meiru Powerhand, -1 Doomcaliber Knight, -1 Steamroid, -1 D.D. Assailant, -1 Diskblade Rider, -1 Slate Warrior, -1 Anarchist Monk Ranshin, -1 Black Veloci, -1 Breaker the Magical Warrior, -1 Thunder King Rai-Oh, -1 Kycoo the Ghost Destroyer, -1 Red Gadget, -1 Banisher of the Radiance, -1 Burden of the Mighty, -1 Smashing Ground, -1 Shrink, -1 Fissure, -1 Twister, -1 Rush Recklessly, -1 Trap Hole, -1 Compulsory Evacuation Device, -1 Blast with Chain, -1 Kunai with Chain, -1 Raigeki Break, -1 Trap Stun, -1 Power Frame, -1 Phoenix Wing Wind Blast, -1 Metalmorph, -1 Sakuretsu Armor, +1 Blazing Inpachi, +1 Darkfire Soldier #1, +1 Darkfire Soldier #2, +2 Horus the Black Flame Dragon LV4, +1 Solar Flare Dragon, +1 Sacred Phoenix of Nephthys, +2 Horus the Black Flame Dragon LV6, +1 Horus the Black Flame Dragon LV8, +1 Volcanic Rocket, +1 Jurrac Iguanon, +1 Flamvell Firedog, +1 Flamvell Grunika, +1 Flamvell Dragnov, +2 Flamvell Archer, +1 Flamvell Magician, +1 Jurrac Velo, +1 Jurrac Stauriko, +1 Jurrac Ptera, +1 Jurrac Dino, +1 Enemy Controller, +1 Double Summon, +1 Hammer Shot, +1 Nobleman of Crossout, +1 Nobleman of Extermination, +2 Shield Crush, +1 Seven Tools of the Bandit, +1 Forced Back, +1 Divine Wrath, +1 Bottomless Trap Hole, +1 Dimension Wall, +1 Jar of Greed, +1 Michizure; extra: +1 Flamvell Uruquizas, +1 Jurrac Meteor, +1 Jurrac Giganoto, +1 Black Brutdrago, +1 Jurrac Velphito, +1 Lavalval Dragon, +1 Scrap Dragon, +1 X-Saber Wayne; side: -1 Dokurorider, -1 D.D. Warrior, -1 King Tiger Wanghu, -1 Fossil Dyna Pachycephalo, -1 Jowgen the Spiritualist, -1 Dimensional Fissure, -1 Revival of Dokurorider, -1 My Body as a Shield, -1 D.D. Trap Hole, -1 Giant Trap Hole, -1 Dark Trap Hole, -1 Treacherous Trap Hole, -1 Adhesion Trap Hole, -1 Macro Cosmos, -1 Acid Trap Hole
+- 16:20 deck 000 Starting Deck 1 (40/10/0) — main: -1 Berserk Gorilla, -1 Mad Dog of Darkness, -1 Flamvell Firedog, -1 Ape Fighter, -1 Dark Zebra, -1 Voltic Kong, -1 Sunlight Unicorn, -1 King Tiger Wanghu, -1 Giant Rat, -1 Bazoo the Soul-Eater, -1 Gazelle the King of Mythical Beasts, -1 Regulus, -1 Mystic Horseman, -1 Des Wombat, -1 D.D. Crazy Beast, -1 Silver Fang, -1 Synchar, -1 The Fabled Cerburrel, -1 Big-Tusked Mammoth, -1 Gravity Behemoth, -1 Ancient Crimson Ape, -1 Forest, -1 Beast Fangs, -1 Heavy Storm, -1 Mystical Space Typhoon, -1 Book of Moon, -1 Brain Control, -1 Smashing Ground, -1 Enemy Controller, -1 Nobleman of Crossout, -1 Mirror Force, -1 Torrential Tribute, -1 Bottomless Trap Hole, -1 Dimensional Prison, -1 Solemn Judgment, -1 Trap Dustshoot, -1 Call of the Haunted, +1 Blizzard Dragon, +1 Elemental Hero Bubbleman, +1 Mermaid Knight, +3 Mother Grizzly, +3 A Legendary Ocean, +1 Amphibious Bugroth MK-3, +2 Warrior of Atlantis, +1 Giga Gagagigo, +1 Cyber Shark, +1 Orca Mega-Fortress of Darkness, +1 Cranium Fish, +1 Sea Serpent Warrior of Darkness, +1 Aqua Madoor, +2 Salvage, +2 Moray of Greed, +1 Aqua Spirit, +1 Deep Sea Diva, +1 Abyss Soldier, +1 Michizure, +1 Trap Hole, +1 Reckless Greed, +1 Raigeki Break, +1 Fissure, +1 Hammer Shot, +1 Share the Pain, +1 Rush Recklessly, +1 My Body as a Shield, +1 Burden of the Mighty, +1 Malevolent Nuzzler, +1 United We Stand; extra: -1 Master of Oz, -1 Koalo-Koala, -1 Lightning Tricorn, -1 X-Saber Urbellum, -1 Voltic Bicorn, -1 X-Saber Wayne, +1 Dewloren, Tiger King of the Ice Barrier, +1 Magical Android, +1 Gungnir, Dragon of the Ice Barrier, +1 Gaia Knight, the Force of Earth, +1 Ally of Justice Field Marshal, +1 Ally of Justice Decisive Armor, +1 Arcanite Magician, +1 Psychic Lifetrancer; side: -1 Big Koala, -1 Green Baboon, Defender of the Forest, -1 X-Saber Anu Piranha, -1 Vampire Koala, -1 Des Koala, -1 Uni-Horned Familiar, -1 Playful Possum, -1 Nimble Musasabi, -1 Nimble Momonga, -1 XX-Saber Ragigura, -1 Beast Rage, -1 The Big March of Animals, -1 Polymerization, -1 Beast Soul Swap, -1 Howl of the Wild
 - 15:23 deck 046 Mina Simington 01 (42/15/0) — extra: -1 Ancient Sacred Wyvern
 - 14:44 deck 018 Akiza Izinski 01 (40/7/0) — extra: +1 Splendid Rose, +1 Queen of Thorns
 - 14:43 deck 046 Mina Simington 01 (42/16/0) — extra: +1 Ancient Sacred Wyvern

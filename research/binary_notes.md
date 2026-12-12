@@ -55,7 +55,9 @@ not exercised; **guess** = inferred.
     the 109 Edison decks (~14 KB free; 2,356 empty NPC extra-deck slots would need 4,712).
   - Build test (off-line): a temporary +1 card in deck 003 changed only `RCP003.ydc`; unchanged decks → output = input.
 - `.ydc` format as TF3/TF6 (all 406 parse, every id a known card). Starting decks: **000 Starting Deck 1, 001 Starting
-  Deck 2** (owner's, never auto-edit). Then character decks named "<character> 01…", e.g. 002–009 Yusei Fudo.
+  Deck 2** (owner's, never auto-edit). **A new game's card collection = all cards of deck 000 + all cards of deck 001** (main,
+  extra and side). **Confirmed in play** by the owner (2026-12-12): a changed deck 000 gave the changed cards. Where the
+  new-game code reads them is not located (not needed). Then character decks named "<character> 01…", e.g. 002–009 Yusei Fudo.
 - `deck/all_{e,f,g,i,s}.ehp` (3.3 MB each), `deckswap.ehp`, `recipe_view.ehp`, `tutorial.ehp`: deck-editor screens
   (not examined).
 
@@ -119,8 +121,27 @@ not exercised; **guess** = inferred.
 
 ## 8. Story script
 
-- `script/story_scr_b.ehp` = `EveB.bin` + `EveBI.bin`, as in TF3/TF6 (format not checked). Text per language:
-  `story_scr_{e,f,g,i,s}.ehp`. Also `story_stage.ehp`, `story_talk.ehp`.
+- `script/story_scr_b.ehp` = `EveB.bin` (86,420 records `u16 op,a,b,c,d`) + `EveBI.bin` (19,146 event start
+  indices): same format as TF3 (confirmed 2026-12-12). Header record `1 group sub n`, end `0`.
+  Text per language: `story_scr_{e,f,g,i,s}.ehp` = `EveI?.bin` (u32 offsets in UTF-16 units, 25,956 lines, same count
+  in every language) + `EveL?.bin` (UTF-16LE, `\0\0`-terminated). Text records carry the line id in the last field.
+  Also `story_stage.ehp`, `story_talk.ehp`.
+- `rel_story` dispatcher at 0xC850: index = op - 0xC351 (< 203), jump table at 0x1B91C. If-blocks are skipped by
+  0x10DC4 with a generic depth counter (any properly nested if-ops; 0x10FDC = is opener, 0x1102C = is closer).
+- Flags (`c3aa f,1|2` set/clear, `c367 f,1|2` if set/clear, closed by `c388`): valid 1-64, 129-192 (0x11D8C).
+  Used by the original script: 1-9, 11-13, 20-22, 24, 25, 27, 28, 129, 131-152. Used by the mod: 159.
+  Storage (0x11D8C): 1-32 and 33-64 at (ptr 0x34FEC)+12/+16, 129-160 and 161-192 at (ptr 0x34FF4)+0/+4. Flag 60 set in
+  the stadium reception read as clear in the next event (33-64 all 0 in memory): treat 33-64 as scratch.
+- Opcodes confirmed from handlers: `c3c7 x` single opponent (0xA084; 0xFFFF = random char 2-96, excluding
+  partner/23/current), `c3c8 x` / `c3c9 x` tag opponents 1/2 (0xFFFF = random), `c3ca` the player's partner as
+  team mate (0xA650, uses the partner getter 0xBBF4), `c3d1 m n k` duel kind (0xA984: m = 1 single, 2 tag),
+  `c3d2` rules, `c3d3/4/5 g,s,n` win/lose/draw event, `c40f 0,2` ... `c410` if the player has no partner (0x10960),
+  `c375 ch,1|2` if ch is / is not the partner (closed by `c396`), `c405 d,1` ... `c406` weekday case (0 = Sunday),
+  `c3da g,s,n` jump, `c3a6 n` give DP, `c3ee` map load (setup pass, as in TF3).
+- **Duel Stadium** (group 133; receptionist char 116, MC 110): reception 133.1.1 (refuses players without a partner;
+  rank menu by flags 132-147; Sunday -> 133.5.10), rounds 133.1.10-16 Novice, .20-25 Intermediate, .30-35 Advanced,
+  .40-45 Champion (one opponent pair per weekday, `c3d2` rule per day), 133.5.10-30 Sunday elimination (random pairs).
+  Tag Duel Tournament with the partner: groups 630-695, 706-711 (one per partner, announcement only).
 
 ## 9. Duel result and DP reward
 
@@ -129,6 +150,28 @@ not exercised; **guess** = inferred.
   0x9970) then `jal addDP` (stub 0x1A0F4 → EBOOT 0x506CC) – read.
 - Mod patch `dp_x2` (**confirmed in play**, both builds): both `move a0, s2` (0x02402021) → `sll a0, s2, 1` (0x00122040).
   The result screen still shows the undoubled figure (as TF3).
+
+## 9b. Tag duels: who is human (found at run time, 2026-12-12)
+
+- Found with PPSSPP's remote debugger (`tools/ppdbg.py`) in a tag duel: snapshots on the owner's turn and the
+  partner's turn compared. Module bases in that duel: `modduel_eng` 0x09B11200, `modduel_draw` 0x0976FD00,
+  `modduel_mgr` 0x08E50A00, EBOOT 0x08804000. Memory address = module base + vaddr.
+- The engine runs a tag duel as **two sides** (side state blocks of 0xB3C bytes at `rel_duel_eng` vaddr 0x34E5C0,
+  indexed `side & 1`); team-mates share side 0. Per side, two u32 arrays hold an **"is CPU" flag**:
+  **vaddr 0x326848[side] = the active duelist's flag, 0x326850[side] = the benched duelist's flag** (0x326858 /
+  0x326860 hold a second per-duelist value). The tag-swap routine at 0x851F8–0x85268 exchanges [side] of each pair
+  (and toggles a word with `xori 1`). Duel start 0x3F4E8–0x3F4F8 sets 0x326850 and 0x326854 to 1. 0x326848 is read
+  at 154 places (the engine's "is the current duelist CPU" checks). Values seen: owner's turn 0x326848 = {0, 1},
+  0x326850 = {1, 1}; partner's turn {1, 1} / {0, 1} (side 0, side 1) – **confirmed**.
+- Writing 0 to both side-0 flags (memory 0x09E37A48 and 0x09E37A50) during the partner's turn gave the owner control
+  of the partner – **confirmed in play** (2026-12-12).
+- **Cheat "Control Tag Partner (TF5 mod)"** (`cheats/ULUS10555_tf5mod.ini`, added to PPSSPP's
+  `PSP/Cheats/ULUS10555.ini`): guard `0xC13506F0 0xAC437A50` = the relocated instruction at duel_eng vaddr 0x3F4F0
+  (`sw v1, 0x7A50(v0)`) must be in place, i.e. the duel engine is loaded at 0x09B11200; then 32-bit writes of 0 to
+  0x09E37A48 and 0x09E37A50. If the engine loads elsewhere the guard fails and nothing is written (safe; the field
+  module occupies the same range outside duels). Whether the base is the same in every kind of duel: being tested.
+- TF6's known "Control Tag Partner" code (`0xC1619BE4 1` / `0x01619BE4 0`, TF6 memory 0x09E19BE4) is the same kind of
+  flag; TF6's "Patner Control & Edit characters decks" code patches the per-card save-record getter, unrelated.
 
 ## 10. Input (buttons)
 
@@ -142,5 +185,5 @@ not exercised; **guess** = inferred.
 
 - Whether an edited deck archive works in game (first deck edit will tell); whether `dedup` / `blank_names` are safe.
 - Where the built-in list's entry count (141) is stored.
-- Character id → name mapping; story opcode table; tournament script (for the rotation).
+- Character id → name mapping. Stadium singles: confirmed working in play (2026-12-12).
 - Where TF5's YGL parser is (not needed so far).

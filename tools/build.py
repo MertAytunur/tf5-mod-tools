@@ -6,12 +6,12 @@ The original ISO is never modified. Both builds have the same game ID, so PPSSPP
 import sys, os, re, struct, shutil, glob, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import cards, ehp, tfdeck, export_decks, isopatch, isoicon, packs5, prxlink
+import cards, ehp, tfdeck, export_decks, isopatch, isoicon, packs5, prxlink, stadium_singles
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r"D:\PSP\Yu-Gi-Oh! 5D's - Tag Force 5 (USA) (En,Fr,De,Es,It).iso"
 TEST = '--test' in sys.argv
 OUT_ISO = os.path.join(ROOT, 'TF5_mod_test.iso' if TEST else 'TF5_mod_stable.iso')
-STABLE_FEATURES = {'dp_x2', 'packs_on_sale', 'half_price', 'forbidden_one', 'all_cards', 'blank_j'}   # confirmed in play by the owner (2026-12-12)
+STABLE_FEATURES = {'dp_x2', 'packs_on_sale', 'half_price', 'forbidden_one', 'all_cards', 'blank_j', 'stadium_singles'}   # confirmed in play by the owner (2026-12-12)
 TEST_FEATURES = {'plain_eboot', 'dedup', 'blank_names'}   # experiments built into the test ISO only
 # 'dp_x2': duel DP reward doubled (rel_duel_mgr). 'packs_on_sale': a pack that was ever unlocked stays on sale (rel_shop).
 # 'forbidden_one': one forbidden card allowed in the player's deck after one finished story (TF3: 6).
@@ -19,6 +19,9 @@ TEST_FEATURES = {'plain_eboot', 'dedup', 'blank_names'}   # experiments built in
 # 'plain_eboot': write the decrypted EBOOT even when nothing in it changed, so the test ISO always exercises it.
 # 'blank_j': always empty recipe_name_j.bin (Japanese deck names, 17 KB; the US game offers only E/F/G/I/S) - frees ~15 KB.
 # 'dedup': byte-identical decks share one copy in the deck archive (frees ~4.3 KB) - only used when decks do not fit.
+# 'stadium_singles': the daily Duel Stadium tournament can be entered without a partner and is then played as single
+#   duels (story script + text; tools/stadium_singles.py). The rebuilt files are bigger, so they are moved past the end
+#   of the original image.
 # 'blank_names': if still too big, empty the j/f/g/i/s deck-name tables (keeps e, the English one).
 FEATURE = lambda name: name in STABLE_FEATURES or (TEST and name in TEST_FEATURES)
 EBOOT_PATH, BOOT_PATH = '/PSP_GAME/SYSDIR/EBOOT.BIN', '/PSP_GAME/SYSDIR/BOOT.BIN'
@@ -213,6 +216,21 @@ def main():
             name = os.path.basename(p)[:-4]
             isopatch.replace_in_place(f, f'/PSP_GAME/USRDIR/gmodule/{name}.prx', mods.get(name) or open(p, 'rb').read())
         if mods: print('modules patched:', ', '.join(sorted(mods)))
+        # Story script + text (stadium singles). Always put back the original directory records first, so turning the
+        # feature off (or a smaller rebuild) restores the original files; then relocate the rebuilt ones past the end.
+        script_paths = ['/PSP_GAME/USRDIR/script/story_scr_b.ehp'] + [f'/PSP_GAME/USRDIR/script/story_scr_{l}.ehp' for l in stadium_singles.LANGS]
+        orig_sectors = os.path.getsize(ORIG_ISO) // 2048
+        with open(ORIG_ISO, 'rb') as o:
+            for path in script_paths: isopatch.restore(f, o, path, orig_sectors)
+        if FEATURE('stadium_singles'):
+            story, texts, sinfo = stadium_singles.build()
+            at = orig_sectors
+            for path, data in zip(script_paths, [story] + [texts[l] for l in stadium_singles.LANGS]):
+                at = isopatch.relocate(f, path, data, at)[2]
+            print(f"stadium singles: {sinfo['duels']} duel setups, {sinfo['lines']} lines, {sinfo['new_lines']} new text lines; "
+                  f"script and text relocated (image now {at} sectors)")
+        else:
+            print('story script: original')
         # game icon / background recoloured so the two builds are easy to tell apart in PPSSPP
         with open(ORIG_ISO, 'rb') as o:
             for path in ('/PSP_GAME/ICON0.PNG', '/PSP_GAME/PIC1.PNG'):
