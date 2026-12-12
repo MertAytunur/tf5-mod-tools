@@ -1,0 +1,63 @@
+# RCP017 - Crow 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8011 Blackwing - Gale the Whirlwind
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+6980 D.D. Crow
+6980 D.D. Crow
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+8203 Black Whirlwind
+8203 Black Whirlwind
+4909 Mystical Space Typhoon
+8378 Swallow's Nest
+8378 Swallow's Nest
+4803 Brain Control
+7453 Dark Eruption
+7453 Dark Eruption
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+7570 Allure of Darkness
+4861 Solemn Judgment
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+8223 Trap Stun
+8223 Trap Stun
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7371 Dark End Dragon
+8815 Black-Winged Dragon
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

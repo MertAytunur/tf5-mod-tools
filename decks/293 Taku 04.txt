@@ -1,0 +1,48 @@
+# RCP293 - Taku 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6890 Lightning Punisher
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7687 Junk Synchron
+7687 Junk Synchron
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+5650 Apprentice Magician
+5650 Apprentice Magician
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4812 Graceful Charity
+6905 Miraculous Rebirth
+6905 Miraculous Rebirth
+7570 Allure of Darkness
+5675 My Body as a Shield
+5675 My Body as a Shield
+7520 By Order of the Emperor
+7520 By Order of the Emperor
+7520 By Order of the Emperor
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5210 Jar of Greed
+5210 Jar of Greed
+5005 Ring of Destruction
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

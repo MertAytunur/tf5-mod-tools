@@ -1,0 +1,60 @@
+# RCP363 - Dean 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7827 Ally of Justice Unknown Crusher
+7827 Ally of Justice Unknown Crusher
+7827 Ally of Justice Unknown Crusher
+7965 Ally of Justice Cosmic Gateway
+7965 Ally of Justice Cosmic Gateway
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7826 Ally of Justice Thousand Arms
+7826 Ally of Justice Thousand Arms
+7826 Ally of Justice Thousand Arms
+7964 Ally of Justice Thunder Armor
+7961 Ally of Justice Nullfier
+7961 Ally of Justice Nullfier
+8407 Ally of Justice Omni-Weapon
+8407 Ally of Justice Omni-Weapon
+7825 Ally Salvo
+7825 Ally Salvo
+7825 Ally Salvo
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5212 United We Stand
+5212 United We Stand
+7389 Hand Destruction
+7389 Hand Destruction
+4910 Giant Trunade
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+3784 Attribute Chameleon
+3784 Attribute Chameleon
+5919 DNA Transplant
+5919 DNA Transplant
+5919 DNA Transplant
+
+[extra]  # 12 cards
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+
+[side]  # 0 cards

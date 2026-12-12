@@ -1,0 +1,48 @@
+# RCP118 - KENYoU 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+7149 Mist Archfiend
+7149 Mist Archfiend
+5381 Asura Priest
+5381 Asura Priest
+7725 Kunoichi
+7725 Kunoichi
+6420 Giant Kozaky
+6420 Giant Kozaky
+5376 Susa Soldier
+5376 Susa Soldier
+4054 Sangan
+4559 Mushroom Man #2
+4490 Ameba
+4490 Ameba
+7728 Kinka-byo
+7728 Kinka-byo
+4553 Griggle
+4553 Griggle
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5505 Enemy Controller
+5505 Enemy Controller
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5168 Mystic Box
+5168 Mystic Box
+4818 Scapegoat
+4817 Mind Control
+4803 Brain Control
+6999 Twister
+6999 Twister
+4354 Swords of Revealing Light
+4956 Ceasefire
+4939 Michizure
+4939 Michizure
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

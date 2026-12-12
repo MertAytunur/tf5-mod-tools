@@ -1,0 +1,59 @@
+# RCP095 - Georg 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6400 Summoner Monk
+6879 Snipe Hunter
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+6262 Rescue Cat
+5593 D.D. Crazy Beast
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5713 Gyaku-Gire Panda
+6340 Des Wombat
+7437 Sea Koala
+8556 The Fabled Cerburrel
+7595 Ryko, Lightsworn Hunter
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4817 Mind Control
+4803 Brain Control
+5127 Cold Wave
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 11 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7371 Dark End Dragon
+7551 X-Saber Urbellum
+8578 Naturia Landoise
+7736 Goyo Guardian
+8260 Naturia Barkion
+7969 Naturia Beast
+8415 Fabled Ragin
+8575 The Fabled Unicore
+
+[side]  # 0 cards

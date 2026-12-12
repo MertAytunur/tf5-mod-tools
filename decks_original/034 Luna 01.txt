@@ -1,0 +1,50 @@
+# RCP034 - Luna 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8294 Sunlight Unicorn
+5201 Dancing Fairy
+5201 Dancing Fairy
+5197 Fire Princess
+5197 Fire Princess
+5204 Cure Mermaid
+5204 Cure Mermaid
+8442 Regulus
+8794 Bird of Roses
+9103 Wattkiwi
+9103 Wattkiwi
+6769 Neo-Spacian Air Hummingbird
+6000 Marshmallon
+6429 Ebon Magician Curran
+5975 White Magician Pikeru
+8292 Kuribon
+7609 Golden Ladybug
+8293 Sunny Pixie
+8795 Spore
+8795 Spore
+4320 Horn of the Unicorn
+8338 Ancient Forest
+8338 Ancient Forest
+8339 Emergency Assistance
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5125 Solemn Wishes
+5125 Solemn Wishes
+8355 Pixie Ring
+5134 Gravity Bind
+5990 Wall of Revealing Light
+4986 Gift of The Mystical Elf
+8356 Fairy Wind
+
+[extra]  # 2 cards
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+
+[side]  # 0 cards

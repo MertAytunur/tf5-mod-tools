@@ -1,0 +1,60 @@
+# RCP012 - Jack Atlas 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7991 Vice Dragon
+7991 Vice Dragon
+7991 Vice Dragon
+6547 Axe Dragonute
+6547 Axe Dragonute
+6547 Axe Dragonute
+6545 Rancer Dragonute
+6545 Rancer Dragonute
+6545 Rancer Dragonute
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+7707 Sinister Sprocket
+7707 Sinister Sprocket
+8621 Dark Bug
+8621 Dark Bug
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7453 Dark Eruption
+7453 Dark Eruption
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+5114 Torrential Tribute
+7934 Gozen Match
+7934 Gozen Match
+9141 Red Screen
+9141 Red Screen
+9141 Red Screen
+4887 Mirror Force
+8675 Fiendish Chain
+8675 Fiendish Chain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+
+[side]  # 0 cards

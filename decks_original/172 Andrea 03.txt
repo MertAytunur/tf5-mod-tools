@@ -1,0 +1,57 @@
+# RCP172 - Andrea 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7108 Destroyersaurus
+7108 Destroyersaurus
+8565 Jurrac Aeolo
+8565 Jurrac Aeolo
+8565 Jurrac Aeolo
+8397 Jurrac Guaiba
+8397 Jurrac Guaiba
+8397 Jurrac Guaiba
+8398 Jurrac Stauriko
+8398 Jurrac Stauriko
+8396 Jurrac Titano
+8396 Jurrac Titano
+8563 Jurrac Dino
+8097 Jurrac Velo
+8097 Jurrac Velo
+8097 Jurrac Velo
+8240 Jurrac Brachis
+8566 Jurrac Herra
+8098 Jurrac Monoloph
+8098 Jurrac Monoloph
+8344 Solidarity
+8344 Solidarity
+4891 Heavy Storm
+8352 Fossil Dig
+8352 Fossil Dig
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+6823 Jurassic World
+6823 Jurassic World
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+6822 Tail Swipe
+4905 Rush Recklessly
+4905 Rush Recklessly
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 9 cards
+8118 Jurrac Giganoto
+8118 Jurrac Giganoto
+8118 Jurrac Giganoto
+8259 Jurrac Velphito
+8259 Jurrac Velphito
+8259 Jurrac Velphito
+8577 Jurrac Meteor
+8577 Jurrac Meteor
+8577 Jurrac Meteor
+
+[side]  # 0 cards

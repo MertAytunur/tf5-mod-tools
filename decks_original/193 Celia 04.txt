@@ -1,0 +1,48 @@
+# RCP193 - Celia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+6613 Demise, King of Armageddon
+5782 Dark Master - Zorc
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+5833 Chaos Sorcerer
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4054 Sangan
+4891 Heavy Storm
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

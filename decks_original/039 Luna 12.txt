@@ -1,0 +1,51 @@
+# RCP039 - Luna 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7604 Batteryman Industrial Strength
+8811 Batteryman Fuel Cell
+8811 Batteryman Fuel Cell
+7603 Batteryman Charger
+7603 Batteryman Charger
+6685 Super-Electromagnetic Voltech Dragon
+8810 Batteryman AAA
+8810 Batteryman AAA
+8810 Batteryman AAA
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+6339 Batteryman AA
+6339 Batteryman AA
+6339 Batteryman AA
+6428 Batteryman C
+6703 Batteryman D
+6703 Batteryman D
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+4891 Heavy Storm
+7628 Quick Charger
+4909 Mystical Space Typhoon
+6542 Inferno Reckless Summon
+7629 Short Circuit
+3639 Central Shield
+8830 Electromagnetic Shield
+6348 Battery Charger
+7751 Recycling Batteries
+4910 Giant Trunade
+3638 Power Converter
+8664 Power Pickaxe
+4354 Swords of Revealing Light
+8663 Break! Draw!
+3640 Pain to Power
+5217 Lightning Vortex
+8662 Rocket Pilder
+7766 Judgment of Thunder
+7647 Portable Battery Pack
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+
+[side]  # 0 cards

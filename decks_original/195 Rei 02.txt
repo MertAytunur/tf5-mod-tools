@@ -1,0 +1,48 @@
+# RCP195 - Rei 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8963 Amazoness Queen
+8963 Amazoness Queen
+8963 Amazoness Queen
+5195 Amazoness Archer
+8962 Amazoness Trainee
+8962 Amazoness Trainee
+8962 Amazoness Trainee
+5295 Amazoness Fighter
+5291 Amazoness Chain Master
+5291 Amazoness Chain Master
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+8961 Amazoness Sage
+8961 Amazoness Sage
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5647 Amazoness Tiger
+5647 Amazoness Tiger
+5646 Amazoness Blowpiper
+8984 Amazoness Village
+8984 Amazoness Village
+5182 Amazoness Arena
+5296 Amazoness Spellcaster
+8985 Amazoness Fighting Spirit
+8985 Amazoness Fighting Spirit
+4891 Heavy Storm
+5328 Reinforcement of the Army
+5212 United We Stand
+5212 United We Stand
+5537 Terraforming
+5537 Terraforming
+9003 Amazoness Willpower
+9003 Amazoness Willpower
+9003 Amazoness Willpower
+5286 Amazoness Archers
+5286 Amazoness Archers
+5286 Amazoness Archers
+5396 Blast with Chain
+5396 Blast with Chain
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

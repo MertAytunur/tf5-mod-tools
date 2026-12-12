@@ -1,0 +1,58 @@
+# RCP255 - Reyna 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5561 Goblin Zombie
+5561 Goblin Zombie
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+4054 Sangan
+5526 Spirit Reaper
+7178 Necro Gardna
+7849 Plaguespreader Zombie
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4821 Card Destruction
+7570 Allure of Darkness
+5217 Lightning Vortex
+4861 Solemn Judgment
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5438 Tutan Mask
+5438 Tutan Mask
+5438 Tutan Mask
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 10 cards
+7549 Mist Wurm
+7549 Mist Wurm
+7371 Dark End Dragon
+7371 Dark End Dragon
+8332 Archfiend Zombie-Skull
+8332 Archfiend Zombie-Skull
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+
+[side]  # 0 cards

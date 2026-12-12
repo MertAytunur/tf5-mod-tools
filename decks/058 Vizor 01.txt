@@ -1,0 +1,54 @@
+# RCP058 - Vizor 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+3689 Tech Genus Rush Rhino BE-04
+3689 Tech Genus Rush Rhino BE-04
+6155 Red Gadget
+6155 Red Gadget
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+3688 Tech Genus Werewolf BW-03
+3688 Tech Genus Werewolf BW-03
+3687 Tech Genus Striker WA-01
+3687 Tech Genus Striker WA-01
+3686 Tech Genus Cyber Magician SC-01
+3686 Tech Genus Cyber Magician SC-01
+3693 Buster Blaster
+3693 Buster Blaster
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+5217 Lightning Vortex
+5217 Lightning Vortex
+5129 Limiter Removal
+5114 Torrential Tribute
+5544 Raigeki Break
+4887 Mirror Force
+3694 Double Type Rescue
+3694 Double Type Rescue
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+
+[extra]  # 6 cards
+3692 Tech Genus Blade Gunner MAXX-10000
+3692 Tech Genus Blade Gunner MAXX-10000
+3690 Tech Genus Power Gladiator WAX-1000
+3690 Tech Genus Power Gladiator WAX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+
+[side]  # 0 cards

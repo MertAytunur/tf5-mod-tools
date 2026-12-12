@@ -1,0 +1,63 @@
+# RCP073 - Primo 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4969 Morphing Jar #2
+4913 Cyber Jar
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+4965 The Shallow Grave
+5231 Temple of the Kings
+5231 Temple of the Kings
+5236 Foolish Burial
+4844 Pot of Greed
+4897 Final Destiny
+6213 Monster Reincarnation
+5431 Book of Taiyou
+5431 Book of Taiyou
+5431 Book of Taiyou
+5432 Book of Moon
+4821 Card Destruction
+4895 Upstart Goblin
+4895 Upstart Goblin
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6050 Soul Reversal
+6050 Soul Reversal
+5849 Reload
+5849 Reload
+5849 Reload
+6206 Serial Spell
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+5448 Reckless Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4691 Acid Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 15 cards
+6541 Magical Mallet
+6541 Magical Mallet
+6541 Magical Mallet
+7389 Hand Destruction
+7389 Hand Destruction
+4895 Upstart Goblin
+5354 Spell Reproduction
+5354 Spell Reproduction
+5354 Spell Reproduction
+8824 Into the Void
+8824 Into the Void
+8824 Into the Void
+7474 All-Out Attacks
+7474 All-Out Attacks
+7474 All-Out Attacks

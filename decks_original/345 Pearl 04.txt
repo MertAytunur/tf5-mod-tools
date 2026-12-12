@@ -1,0 +1,60 @@
+# RCP345 - Pearl 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7574 Honest
+7574 Honest
+7574 Honest
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+8265 Ojama Blue
+8265 Ojama Blue
+8265 Ojama Blue
+8264 Ojama Red
+8264 Ojama Red
+6901 Instant Fusion
+6901 Instant Fusion
+4891 Heavy Storm
+8266 Ojama Country
+8266 Ojama Country
+8266 Ojama Country
+6470 Ojamagic
+6470 Ojamagic
+6469 Ojamuscle
+5839 Ojama Delta Hurricane!!
+3760 Ojamandala
+4909 Mystical Space Typhoon
+7223 Symbols of Duty
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5276 Fusion Gate
+5738 Ojama Trio
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 10 cards
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

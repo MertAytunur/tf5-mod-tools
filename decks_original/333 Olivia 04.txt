@@ -1,0 +1,55 @@
+# RCP333 - Olivia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6424 Des Frog
+6424 Des Frog
+6424 Des Frog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8318 Fishborg Blaster
+8318 Fishborg Blaster
+8318 Fishborg Blaster
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+8440 Level Eater
+8440 Level Eater
+8440 Level Eater
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+5236 Foolish Burial
+6615 Symbol of Heritage
+6615 Symbol of Heritage
+6615 Symbol of Heritage
+4821 Card Destruction
+6511 Pot of Avarice
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5671 Mass Driver
+5671 Mass Driver
+5671 Mass Driver
+6782 Future Fusion
+8197 One for One
+
+[extra]  # 7 cards
+8129 Elemental Hero Absolute Zero
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+
+[side]  # 0 cards

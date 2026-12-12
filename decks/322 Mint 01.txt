@@ -1,0 +1,52 @@
+# RCP322 - Mint 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4095 Catapult Turtle
+4095 Catapult Turtle
+7843 Jade Knight
+7843 Jade Knight
+7839 Genex Neutron
+7839 Genex Neutron
+8797 Biofalcon
+8797 Biofalcon
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+5067 Rocket Warrior
+5067 Rocket Warrior
+8695 Scrap Recycler
+8695 Scrap Recycler
+8782 Second Booster
+8782 Second Booster
+8306 Turbo Rocket
+8306 Turbo Rocket
+7699 Turbo Booster
+7699 Turbo Booster
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4818 Scapegoat
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+8696 Machina Armored Unit
+5671 Mass Driver
+5671 Mass Driver
+5290 Spell Shattering Arrow
+5290 Spell Shattering Arrow
+5129 Limiter Removal
+8662 Rocket Pilder
+8662 Rocket Pilder
+4838 Remove Trap
+4838 Remove Trap
+7636 Limit Reverse
+7636 Limit Reverse
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 4 cards
+7987 Armory Arm
+7987 Armory Arm
+8331 Turbo Cannon
+8331 Turbo Cannon
+
+[side]  # 0 cards

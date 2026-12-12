@@ -1,0 +1,63 @@
+# RCP037 - Luna 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8441 Zero Gardna
+8441 Zero Gardna
+8441 Zero Gardna
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+3762 Kiteroid
+3762 Kiteroid
+3762 Kiteroid
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+9078 Swift Scarecrow
+9078 Swift Scarecrow
+9078 Swift Scarecrow
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+6278 Threatening Roar
+6278 Threatening Roar
+4861 Solemn Judgment
+5134 Gravity Bind
+5990 Wall of Revealing Light
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
+7987 Armory Arm
+
+[side]  # 0 cards

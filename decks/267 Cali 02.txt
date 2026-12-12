@@ -1,0 +1,48 @@
+# RCP267 - Cali 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+5414 Dark Dust Spirit
+6114 Mobius the Frost Monarch
+6390 Cyber Dragon
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6879 Snipe Hunter
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+4054 Sangan
+5526 Spirit Reaper
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+4835 Fissure
+6511 Pot of Avarice
+6511 Pot of Avarice
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5217 Lightning Vortex
+5129 Limiter Removal
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4851 Ultimate Offering
+4851 Ultimate Offering
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

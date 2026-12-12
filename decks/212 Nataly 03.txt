@@ -1,0 +1,48 @@
+# RCP212 - Nataly 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4054 Sangan
+5964 Blowback Dragon
+5964 Blowback Dragon
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+5412 Sasuke Samurai
+5412 Sasuke Samurai
+5412 Sasuke Samurai
+5764 Sasuke Samurai #2
+5764 Sasuke Samurai #2
+6031 Sand Gambler
+6031 Sand Gambler
+4022 Time Wizard
+4022 Time Wizard
+7296 Gambler of Legend
+7296 Gambler of Legend
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+7623 Cup of Ace
+4909 Mystical Space Typhoon
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+5328 Reinforcement of the Army
+4910 Giant Trunade
+6809 The Paths of Destiny
+8357 Imperial Custom
+8357 Imperial Custom
+5114 Torrential Tribute
+4887 Mirror Force
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+7651 Lucky Chance
+7651 Lucky Chance
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

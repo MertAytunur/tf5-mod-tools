@@ -1,0 +1,61 @@
+# RCP052 - Tetsu Trudge 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5828 Chaosrider Gustaph
+5828 Chaosrider Gustaph
+7883 Search Striker
+7883 Search Striker
+7883 Search Striker
+8737 Samurai Sword Baron
+8737 Samurai Sword Baron
+8737 Samurai Sword Baron
+6879 Snipe Hunter
+7608 Diskblade Rider
+7608 Diskblade Rider
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+4054 Sangan
+7710 Jutte Fighter
+7710 Jutte Fighter
+8170 Torapart
+8170 Torapart
+8738 Stygian Security
+8738 Stygian Security
+8738 Stygian Security
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+6746 No Entry!!
+6746 No Entry!!
+4887 Mirror Force
+7489 Security Orb
+7489 Security Orb
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 13 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8739 Stygian Sergeants
+8739 Stygian Sergeants
+8739 Stygian Sergeants
+
+[side]  # 0 cards

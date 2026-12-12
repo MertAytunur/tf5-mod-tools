@@ -1,0 +1,61 @@
+# RCP261 - Maggie 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+7534 Flamvell Magician
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6262 Rescue Cat
+5593 D.D. Crazy Beast
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8938 Playful Possum
+7690 Frequency Magician
+7690 Frequency Magician
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5432 Book of Moon
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 13 cards
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8260 Naturia Barkion
+8260 Naturia Barkion
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

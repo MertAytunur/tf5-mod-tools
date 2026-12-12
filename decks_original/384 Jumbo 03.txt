@@ -1,0 +1,59 @@
+# RCP384 - Jumbo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+7406 Rainbow Dark Dragon
+7419 The Dark Creator
+7420 Dark Nephthys
+7420 Dark Nephthys
+7562 Darklord Zerato
+7712 Montage Dragon
+7712 Montage Dragon
+7712 Montage Dragon
+7421 Dark Armed Dragon
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+7561 Dark Grepher
+7561 Dark Grepher
+7148 Prometheus, King of the Shadows
+7148 Prometheus, King of the Shadows
+4054 Sangan
+5526 Spirit Reaper
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+4891 Heavy Storm
+7452 The Beginning of the End
+4909 Mystical Space Typhoon
+7519 D.D.R. - Different Dimension Reincarnation
+4910 Giant Trunade
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+4988 Dust Tornado
+4988 Dust Tornado
+4988 Dust Tornado
+6217 Divine Wrath
+6217 Divine Wrath
+6217 Divine Wrath
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+
+[extra]  # 8 cards
+7698 Colossal Fighter
+7734 Stardust Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7371 Dark End Dragon
+7735 Red Dragon Archfiend
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

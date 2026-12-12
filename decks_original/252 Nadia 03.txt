@@ -1,0 +1,63 @@
+# RCP252 - Nadia 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6390 Cyber Dragon
+6390 Cyber Dragon
+6501 Beiige, Vanguard of Dark World
+6501 Beiige, Vanguard of Dark World
+6501 Beiige, Vanguard of Dark World
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+4054 Sangan
+7894 Fabled Raven
+7894 Fabled Raven
+7894 Fabled Raven
+4597 Morphing Jar
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5212 United We Stand
+5212 United We Stand
+4821 Card Destruction
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+7549 Mist Wurm
+7371 Dark End Dragon
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+8415 Fabled Ragin
+8415 Fabled Ragin
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP205 - Maia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+9078 Swift Scarecrow
+9078 Swift Scarecrow
+9078 Swift Scarecrow
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5114 Torrential Tribute
+4887 Mirror Force
+5793 Frozen Soul
+5793 Frozen Soul
+5793 Frozen Soul
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

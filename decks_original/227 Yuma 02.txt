@@ -1,0 +1,60 @@
+# RCP227 - Yuma 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+7105 Elemental Hero Captain Gold
+7105 Elemental Hero Captain Gold
+7105 Elemental Hero Captain Gold
+7574 Honest
+7574 Honest
+5323 Exiled Force
+5323 Exiled Force
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+6399 Skyscraper
+6399 Skyscraper
+6432 Miracle Fusion
+6432 Miracle Fusion
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7637 Hero Blast
+7637 Hero Blast
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 12 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8866 Elemental Hero Neos Knight
+8866 Elemental Hero Neos Knight
+8866 Elemental Hero Neos Knight
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+
+[side]  # 0 cards

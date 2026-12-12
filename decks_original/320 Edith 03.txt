@@ -1,0 +1,56 @@
+# RCP320 - Edith 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6244 Behemoth the King of All Animals
+6244 Behemoth the King of All Animals
+5813 Soul Tiger
+5813 Soul Tiger
+5813 Soul Tiger
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6654 Dandylion
+3629 Blizzard Lizard
+5667 Dark Cat with White Tail
+5667 Dark Cat with White Tail
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4818 Scapegoat
+8494 Spiritual Forest
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6274 The Big March of Animals
+6274 The Big March of Animals
+6281 Beast Soul Swap
+6281 Beast Soul Swap
+5114 Torrential Tribute
+4887 Mirror Force
+8380 Berserking
+8380 Berserking
+
+[extra]  # 8 cards
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

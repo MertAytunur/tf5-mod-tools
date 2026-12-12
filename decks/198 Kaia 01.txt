@@ -1,0 +1,50 @@
+# RCP198 - Kaia 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+7424 Doomsday Horror
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+6000 Marshmallon
+4597 Morphing Jar
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6950 Destiny Draw
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+7466 Chain Material
+7466 Chain Material
+6679 Destiny Signal
+6679 Destiny Signal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 2 cards
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+
+[side]  # 0 cards

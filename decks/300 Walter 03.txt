@@ -1,0 +1,60 @@
+# RCP300 - Walter 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8637 XX-Saber Garsem
+8637 XX-Saber Garsem
+8521 XX-Saber Gardestrike
+8327 XX-Saber Ragigura
+8327 XX-Saber Ragigura
+7821 X-Saber Anu Piranha
+7821 X-Saber Anu Piranha
+7822 X-Saber Galahad
+7822 X-Saber Galahad
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8522 XX-Saber Fulhelmknight
+8522 XX-Saber Fulhelmknight
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4909 Mystical Space Typhoon
+8348 Saber Slash
+8348 Saber Slash
+8348 Saber Slash
+5212 United We Stand
+8349 Sword of Sparkles
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+5114 Torrential Tribute
+8369 At One With the Sword
+4887 Mirror Force
+5328 Reinforcement of the Army
+8684 Saber Hole
+8684 Saber Hole
+
+[extra]  # 12 cards
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+
+[side]  # 0 cards

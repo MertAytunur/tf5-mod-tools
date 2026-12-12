@@ -1,0 +1,63 @@
+# RCP061 - Vizor 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+9084 Power Giant
+9084 Power Giant
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+6939 Card Trooper
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+6654 Dandylion
+6654 Dandylion
+7849 Plaguespreader Zombie
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8933 Effect Veiler
+9095 Glow-Up Bulb
+3686 Tech Genus Cyber Magician SC-01
+3686 Tech Genus Cyber Magician SC-01
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+9122 Tuning
+9122 Tuning
+6511 Pot of Avarice
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+8197 One for One
+3650 Cursed Prison
+7010 The Transmigration Prophecy
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+9117 Shooting Star Dragon
+3692 Tech Genus Blade Gunner MAXX-10000
+8860 Junk Destroyer
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+8581 Junk Archer
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7696 Junk Warrior
+3690 Tech Genus Power Gladiator WAX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+7987 Armory Arm
+9118 Formula Synchron
+
+[side]  # 0 cards

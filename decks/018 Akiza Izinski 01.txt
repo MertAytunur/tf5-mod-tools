@@ -1,0 +1,53 @@
+# RCP018 - Akiza Izinski 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7427 Gigaplant
+7427 Gigaplant
+8623 Witch of the Black Rose
+8623 Witch of the Black Rose
+7143 Botanical Lion
+7143 Botanical Lion
+8792 Revival Rose
+5485 Lord Poison
+5485 Lord Poison
+8160 Hedge Guard
+6654 Dandylion
+6654 Dandylion
+8014 Twilight Rose Knight
+8014 Twilight Rose Knight
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+8157 Dark Verger
+8157 Dark Verger
+8161 Evil Thorn
+8161 Evil Thorn
+8161 Evil Thorn
+9095 Glow-Up Bulb
+4909 Mystical Space Typhoon
+8435 Supervise
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+8053 Super Solar Nutrient
+8053 Super Solar Nutrient
+7903 Mark of the Rose
+7903 Mark of the Rose
+4910 Giant Trunade
+8201 Wonder Clover
+8219 Wicked Rebirth
+8218 Overdoom Line
+5114 Torrential Tribute
+9146 Star Siphon
+8074 Wall of Thorns
+8074 Wall of Thorns
+8849 Blossom Bombardment
+4989 Call of the Haunted
+
+[extra]  # 5 cards
+7898 Black Rose Dragon
+8818 Splendid Rose
+8818 Splendid Rose
+7668 Queen of Thorns
+7668 Queen of Thorns
+
+[side]  # 0 cards

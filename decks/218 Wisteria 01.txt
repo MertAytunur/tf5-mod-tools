@@ -1,0 +1,48 @@
+# RCP218 - Wisteria 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7112 Sky Scourge Enrise
+7112 Sky Scourge Enrise
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5491 Gil Garth
+5491 Gil Garth
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+7574 Honest
+7574 Honest
+6879 Snipe Hunter
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4597 Morphing Jar
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+4663 Megamorph
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+5127 Cold Wave
+4821 Card Destruction
+5784 Contract with the Abyss
+5784 Contract with the Abyss
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5217 Lightning Vortex
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

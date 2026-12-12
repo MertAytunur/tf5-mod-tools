@@ -1,0 +1,59 @@
+# RCP216 - Kami 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7336 Abyssal Kingshark
+7336 Abyssal Kingshark
+5253 Aqua Spirit
+5253 Aqua Spirit
+8144 Royal Swamp Eel
+8144 Royal Swamp Eel
+8144 Royal Swamp Eel
+7663 Oyster Meister
+7663 Oyster Meister
+7663 Oyster Meister
+8318 Fishborg Blaster
+8318 Fishborg Blaster
+8318 Fishborg Blaster
+4891 Heavy Storm
+6137 Big Wave Small Wave
+6137 Big Wave Small Wave
+4909 Mystical Space Typhoon
+5212 United We Stand
+5212 United We Stand
+5432 Book of Moon
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+
+[extra]  # 11 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+7698 Colossal Fighter
+7698 Colossal Fighter
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

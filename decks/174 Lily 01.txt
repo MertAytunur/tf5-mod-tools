@@ -1,0 +1,48 @@
+# RCP174 - Lily 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7392 Exodius the Ultimate Forbidden Lord
+7392 Exodius the Ultimate Forbidden Lord
+4028 Summoned Skull
+4028 Summoned Skull
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5004 Vorse Raider
+5004 Vorse Raider
+4027 Exodia the Forbidden One
+4597 Morphing Jar
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+8497 Faustian Bargain
+8497 Faustian Bargain
+7151 Recurring Nightmare
+4891 Heavy Storm
+5236 Foolish Burial
+5631 Diffusion Wave-Motion
+4909 Mystical Space Typhoon
+7488 Veil of Darkness
+7488 Veil of Darkness
+5729 Twin Swords of Flashing Light - Tryce
+7453 Dark Eruption
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6129 Dark Factory of Mass Production
+5738 Ojama Trio
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP325 - Mint 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7578 Volcanic Queen
+7104 Volcanic Hammerer
+7104 Volcanic Hammerer
+7487 Royal Firestorm Guards
+7487 Royal Firestorm Guards
+7487 Royal Firestorm Guards
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7415 Volcanic Counter
+7415 Volcanic Counter
+7415 Volcanic Counter
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3772 Volcanic Wall
+3772 Volcanic Wall
+3772 Volcanic Wall
+7086 Blaze Accelerator
+6054 Level Limit - Area B
+5134 Gravity Bind
+5544 Raigeki Break
+5544 Raigeki Break
+5005 Ring of Destruction
+5005 Ring of Destruction
+5005 Ring of Destruction
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

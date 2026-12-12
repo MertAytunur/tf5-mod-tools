@@ -1,0 +1,63 @@
+# RCP262 - Hana 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8527 Flamvell Commando
+8707 Neo Flamvell Sabre
+8707 Neo Flamvell Sabre
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+8705 Neo Flamvell Shaman
+8705 Neo Flamvell Shaman
+7819 Flamvell Archer
+7819 Flamvell Archer
+8703 Neo Flamvell Origin
+8703 Neo Flamvell Origin
+7818 Flamvell Poun
+7818 Flamvell Poun
+7959 Flamvell Baby
+7959 Flamvell Baby
+5505 Enemy Controller
+5505 Enemy Controller
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+8350 Rekindling
+8350 Rekindling
+4803 Brain Control
+4821 Card Destruction
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5217 Lightning Vortex
+5217 Lightning Vortex
+4861 Solemn Judgment
+8368 Flamvell Counter
+8368 Flamvell Counter
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

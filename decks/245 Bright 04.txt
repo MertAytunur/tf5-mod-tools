@@ -1,0 +1,48 @@
+# RCP245 - Bright 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+7724 Mecha Bunny
+7724 Mecha Bunny
+7724 Mecha Bunny
+4597 Morphing Jar
+4891 Heavy Storm
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+6904 Chain Strike
+6904 Chain Strike
+6904 Chain Strike
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5738 Ojama Trio
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP035 - Luna 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5024 Fairy King Truesdale
+4609 Fairy Dragon
+4369 Fairy's Gift
+8294 Sunlight Unicorn
+8294 Sunlight Unicorn
+5201 Dancing Fairy
+5201 Dancing Fairy
+5201 Dancing Fairy
+5197 Fire Princess
+8442 Regulus
+8442 Regulus
+6413 Jerry Beans Man
+4214 Petit Angel
+5654 Pixie Knight
+4198 Key Mace
+8292 Kuribon
+8292 Kuribon
+8292 Kuribon
+8293 Sunny Pixie
+6092 Watapon
+4320 Horn of the Unicorn
+8338 Ancient Forest
+8338 Ancient Forest
+8338 Ancient Forest
+8351 Ancient Leaf
+8339 Emergency Assistance
+8339 Emergency Assistance
+5537 Terraforming
+4354 Swords of Revealing Light
+4319 Horn of Light
+4938 Messenger of Peace
+5151 Rain of Mercy
+5125 Solemn Wishes
+8355 Pixie Ring
+5114 Torrential Tribute
+4864 Horn of Heaven
+4887 Mirror Force
+6217 Divine Wrath
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+
+[side]  # 0 cards

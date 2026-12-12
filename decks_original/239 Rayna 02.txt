@@ -1,0 +1,63 @@
+# RCP239 - Rayna 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8132 Endymion, the Master Magician
+8132 Endymion, the Master Magician
+5833 Chaos Sorcerer
+5658 Royal Magical Library
+5658 Royal Magical Library
+5476 Toon Gemini Elf
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7690 Frequency Magician
+7690 Frequency Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+6901 Instant Fusion
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+4899 Chorus of Sanctuary
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+5684 Anti-Spell
+5684 Anti-Spell
+6168 Magician's Circle
+6168 Magician's Circle
+
+[extra]  # 15 cards
+4501 Musician King
+4501 Musician King
+4501 Musician King
+4121 Kamionwizard
+4121 Kamionwizard
+4121 Kamionwizard
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP301 - Walter 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8521 XX-Saber Gardestrike
+8521 XX-Saber Gardestrike
+7822 X-Saber Galahad
+7822 X-Saber Galahad
+8637 XX-Saber Garsem
+8637 XX-Saber Garsem
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8522 XX-Saber Fulhelmknight
+7824 X-Saber Pashuul
+7824 X-Saber Pashuul
+7823 X-Saber Palomuro
+8327 XX-Saber Ragigura
+8327 XX-Saber Ragigura
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8348 Saber Slash
+8348 Saber Slash
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+8684 Saber Hole
+8684 Saber Hole
+8684 Saber Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 12 cards
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

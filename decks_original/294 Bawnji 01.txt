@@ -1,0 +1,48 @@
+# RCP294 - Bawnji 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5140 Gradius
+5140 Gradius
+7574 Honest
+7574 Honest
+7843 Jade Knight
+7843 Jade Knight
+4924 Shining Angel
+4924 Shining Angel
+6684 Victory Viper XX03
+6684 Victory Viper XX03
+8330 Falchionβ
+8330 Falchionβ
+7205 Flint Lock
+7205 Flint Lock
+8470 Lord British Space Fighter
+8470 Lord British Space Fighter
+5372 Gradius' Option
+5372 Gradius' Option
+7493 Hidden Armory
+7493 Hidden Armory
+4909 Mystical Space Typhoon
+5270 Cyclon Laser
+4936 Luminous Spark
+4936 Luminous Spark
+5355 Shrink
+5355 Shrink
+5212 United We Stand
+5212 United We Stand
+5537 Terraforming
+5537 Terraforming
+6706 Power Capsule
+6706 Power Capsule
+4354 Swords of Revealing Light
+6210 Flint
+6210 Flint
+7218 Flint Missile
+7218 Flint Missile
+5129 Limiter Removal
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

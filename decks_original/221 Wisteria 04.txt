@@ -1,0 +1,48 @@
+# RCP221 - Wisteria 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6602 Doom Dozer
+6602 Doom Dozer
+6602 Doom Dozer
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6558 Gorz the Emissary of Darkness
+5768 Great Maju Garzett
+5768 Great Maju Garzett
+6235 Insect Knight
+6235 Insect Knight
+6235 Insect Knight
+5873 Neo Bug
+5873 Neo Bug
+5873 Neo Bug
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4597 Morphing Jar
+4891 Heavy Storm
+4663 Megamorph
+4663 Megamorph
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+5127 Cold Wave
+4821 Card Destruction
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

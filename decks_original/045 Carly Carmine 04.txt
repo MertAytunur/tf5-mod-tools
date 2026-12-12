@@ -1,0 +1,48 @@
+# RCP045 - Carly Carmine 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8171 Earthbound Immortal Aslla piscu
+8461 Earthbound Immortal Wiraqocha Rasca
+8460 Earthbound Immortal Uru
+8307 Earthbound Immortal Cusillu
+8172 Earthbound Immortal Ccapac Apu
+8459 Earthbound Immortal Ccarayhua
+8308 Earthbound Immortal Chacu Challhua
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+4054 Sangan
+5526 Spirit Reaper
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4663 Megamorph
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4803 Brain Control
+5127 Cold Wave
+4821 Card Destruction
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

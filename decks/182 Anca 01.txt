@@ -1,0 +1,48 @@
+# RCP182 - Anca 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5316 Freed the Matchless General
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+4262 D.D. Warrior
+4262 D.D. Warrior
+8516 Koa'ki Meiru Bergzak
+8516 Koa'ki Meiru Bergzak
+5017 Command Knight
+5017 Command Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5323 Exiled Force
+5323 Exiled Force
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+5318 Marauding Captain
+5318 Marauding Captain
+5898 Mataza the Zapper
+5898 Mataza the Zapper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+5328 Reinforcement of the Army
+5212 United We Stand
+5212 United We Stand
+4910 Giant Trunade
+5327 The A. Forces
+5327 The A. Forces
+5675 My Body as a Shield
+5675 My Body as a Shield
+6078 Return from the Different Dimension
+5399 Royal Oppression
+5399 Royal Oppression
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

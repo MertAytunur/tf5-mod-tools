@@ -1,0 +1,63 @@
+# RCP068 - Kalin Kessler 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8275 Infernity Destroyer
+8274 Infernity Guardian
+8274 Infernity Guardian
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+6879 Snipe Hunter
+8443 Infernity Necromancer
+8443 Infernity Necromancer
+4054 Sangan
+8790 Infernity Beetle
+8790 Infernity Beetle
+8790 Infernity Beetle
+8788 Infernity Mirage
+8788 Infernity Mirage
+8788 Infernity Mirage
+8791 Infernity Avenger
+8791 Infernity Avenger
+8823 Infernity Launcher
+8823 Infernity Launcher
+8823 Infernity Launcher
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8822 ZERO-MAX
+8822 ZERO-MAX
+7453 Dark Eruption
+7453 Dark Eruption
+4910 Giant Trunade
+8824 Into the Void
+8824 Into the Void
+8846 Infernity Inferno
+8846 Infernity Inferno
+8846 Infernity Inferno
+8844 Infernity Break
+8844 Infernity Break
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+8817 Infernity Doom Dragon
+8817 Infernity Doom Dragon
+8817 Infernity Doom Dragon
+7698 Colossal Fighter
+8604 Hundred Eyes Dragon
+8604 Hundred Eyes Dragon
+8604 Hundred Eyes Dragon
+8262 Gungnir, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
+
+[side]  # 0 cards

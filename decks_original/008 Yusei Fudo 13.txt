@@ -1,0 +1,63 @@
+# RCP008 - Yusei Fudo 13
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+8954 Scrap Golem
+8954 Scrap Golem
+9101 Scrap Soldier
+6400 Summoner Monk
+8950 Scrap Chimera
+8950 Scrap Chimera
+8950 Scrap Chimera
+8952 Scrap Beast
+8952 Scrap Beast
+8952 Scrap Beast
+8951 Scrap Goblin
+8951 Scrap Goblin
+7849 Plaguespreader Zombie
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+9102 Scrap Searcher
+9102 Scrap Searcher
+8440 Level Eater
+4891 Heavy Storm
+5236 Foolish Burial
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4909 Mystical Space Typhoon
+8978 Scrapyard
+8978 Scrapyard
+8978 Scrapyard
+9126 Scrap Lube
+9126 Scrap Lube
+8979 Scrapstorm
+8979 Scrapstorm
+8979 Scrapstorm
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9121 Scrap Twin Dragon
+9121 Scrap Twin Dragon
+9121 Scrap Twin Dragon
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+7734 Stardust Dragon
+8578 Naturia Landoise
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+
+[side]  # 0 cards

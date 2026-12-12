@@ -1,0 +1,63 @@
+# RCP321 - Edith 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9111 Chain Dog
+9111 Chain Dog
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6030 Desertapir
+6340 Des Wombat
+7071 Crystal Beast Amethyst Cat
+8945 Mine Mole
+8964 Lock Cat
+8964 Lock Cat
+8965 Elephun
+8965 Elephun
+5667 Dark Cat with White Tail
+8556 The Fabled Cerburrel
+6243 Catnipped Kitty
+8812 Key Mouse
+8812 Key Mouse
+8555 The Fabled Catsith
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5114 Torrential Tribute
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8578 Naturia Landoise
+8578 Naturia Landoise
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+8260 Naturia Barkion
+8260 Naturia Barkion
+8971 Thunder Unicorn
+8971 Thunder Unicorn
+7969 Naturia Beast
+7969 Naturia Beast
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+
+[side]  # 0 cards

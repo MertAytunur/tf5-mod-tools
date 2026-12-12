@@ -1,0 +1,48 @@
+# RCP166 - Jewels 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+7246 Herald of Creation
+7246 Herald of Creation
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+5099 Soul Exchange
+5099 Soul Exchange
+5355 Shrink
+5355 Shrink
+4818 Scapegoat
+8042 Star Blast
+8042 Star Blast
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4861 Solemn Judgment
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

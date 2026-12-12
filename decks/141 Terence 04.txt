@@ -1,0 +1,54 @@
+# RCP141 - Terence 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8431 Phoenix Gearfried
+7427 Gigaplant
+7199 Grasschopper
+8432 Evocator Chevalier
+7341 Blazewing Butterfly
+7341 Blazewing Butterfly
+7341 Blazewing Butterfly
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+7600 Dark Valkyria
+7600 Dark Valkyria
+7600 Dark Valkyria
+8464 Tuned Magician
+8464 Tuned Magician
+7428 Future Samurai
+8434 Gemini Soldier
+8433 Featherizer
+8433 Featherizer
+8433 Featherizer
+4891 Heavy Storm
+8489 Herculean Power
+8489 Herculean Power
+4909 Mystical Space Typhoon
+8435 Supervise
+8435 Supervise
+8435 Supervise
+5212 United We Stand
+5212 United We Stand
+8490 Gemini Spark
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6782 Future Fusion
+6782 Future Fusion
+6782 Future Fusion
+5114 Torrential Tribute
+7013 Birthright
+7013 Birthright
+4851 Ultimate Offering
+4851 Ultimate Offering
+4851 Ultimate Offering
+
+[extra]  # 6 cards
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+8478 Black Brutdrago
+8478 Black Brutdrago
+8478 Black Brutdrago
+
+[side]  # 0 cards

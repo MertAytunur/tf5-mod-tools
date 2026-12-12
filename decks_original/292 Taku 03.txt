@@ -1,0 +1,63 @@
+# RCP292 - Taku 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6890 Lightning Punisher
+6890 Lightning Punisher
+6332 D.D. Survivor
+6332 D.D. Survivor
+7423 Armageddon Knight
+7423 Armageddon Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+7716 Krebons
+7716 Krebons
+6906 Mystical Wind Typhoon
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5328 Reinforcement of the Army
+6904 Chain Strike
+6904 Chain Strike
+4348 Dian Keto the Cure Master
+7519 D.D.R. - Different Dimension Reincarnation
+7570 Allure of Darkness
+5217 Lightning Vortex
+9008 Solemn Warning
+4861 Solemn Judgment
+5544 Raigeki Break
+5620 Secret Barrel
+5620 Secret Barrel
+6915 Chain Detonation
+6915 Chain Detonation
+6916 Accumulated Fortune
+7349 Dark Bribe
+7349 Dark Bribe
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5124 Magic Cylinder
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+7371 Dark End Dragon
+7371 Dark End Dragon
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

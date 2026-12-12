@@ -1,0 +1,63 @@
+# RCP341 - Sara 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+8242 Naturia Dragonfly
+8721 Naturia Mantis
+8721 Naturia Mantis
+8720 Naturia Stinkbug
+8720 Naturia Stinkbug
+8567 Naturia Butterfly
+8567 Naturia Butterfly
+8400 Naturia Fruitfly
+8400 Naturia Fruitfly
+8400 Naturia Fruitfly
+6258 The Earth - Hex-Sealed Fusion
+8100 Naturia Antjaw
+8103 Naturia Cosmobeet
+8103 Naturia Cosmobeet
+4891 Heavy Storm
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+4842 Monster Reborn
+4803 Brain Control
+4812 Graceful Charity
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8727 Naturia Exterio
+8119 Naturia Leodrake
+8732 Trishula, Dragon of the Ice barrier
+7698 Colossal Fighter
+7734 Stardust Dragon
+8578 Naturia Landoise
+8578 Naturia Landoise
+7898 Black Rose Dragon
+7736 Goyo Guardian
+8260 Naturia Barkion
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

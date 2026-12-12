@@ -1,0 +1,54 @@
+# RCP302 - Hayden 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9179 Evigishki Soul Ogre
+9179 Evigishki Soul Ogre
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8894 Gem-Knight Sapphire
+8894 Gem-Knight Sapphire
+8895 Gem-Knight Tourmaline
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+9212 Gem-Knight Emerald
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+9162 Gishki Ariel
+9162 Gishki Ariel
+9161 Gishki Chain
+9161 Gishki Chain
+9160 Gishki Marker
+9160 Gishki Marker
+6939 Card Trooper
+4891 Heavy Storm
+7256 Swing of Memories
+7256 Swing of Memories
+5236 Foolish Burial
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+6782 Future Fusion
+6129 Dark Factory of Mass Production
+9182 Gishki Ceremonial Mirror
+9182 Gishki Ceremonial Mirror
+9185 Ceremonial Mirror Meditation
+5114 Torrential Tribute
+8921 Gem-Enhancement
+8921 Gem-Enhancement
+4962 Magical Hats
+4962 Magical Hats
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+8912 Gem-Knight Aquamarine
+8912 Gem-Knight Aquamarine
+8913 Gem-Knight Topaz
+8913 Gem-Knight Topaz
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+
+[side]  # 0 cards

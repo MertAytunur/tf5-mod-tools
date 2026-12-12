@@ -1,0 +1,48 @@
+# RCP125 - Bivin 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8269 Skull Flame
+4095 Catapult Turtle
+7203 King Pyron
+7203 King Pyron
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5411 Gora Turtle
+5411 Gora Turtle
+5411 Gora Turtle
+8270 Burning Skull Head
+8270 Burning Skull Head
+8270 Burning Skull Head
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+5162 Creature Swap
+5162 Creature Swap
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4803 Brain Control
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4836 Trap Hole
+4836 Trap Hole
+5134 Gravity Bind
+4887 Mirror Force
+5446 Trap Dustshoot
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5005 Ring of Destruction
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

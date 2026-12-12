@@ -1,0 +1,48 @@
+# RCP043 - Carly Carmine 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3625 Fortune Fairy Chee
+3624 Fortune Fairy Ann
+3623 Fortune Fairy Swee
+3623 Fortune Fairy Swee
+3623 Fortune Fairy Swee
+3622 Fortune Fairy Hu
+3622 Fortune Fairy Hu
+3622 Fortune Fairy Hu
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+5643 Sonic Duck
+5643 Sonic Duck
+5643 Sonic Duck
+3621 Fortune Fairy En
+3621 Fortune Fairy En
+3621 Fortune Fairy En
+3620 Fortune Fairy Hikari
+3620 Fortune Fairy Hikari
+3620 Fortune Fairy Hikari
+3626 Unacceptable Result
+4891 Heavy Storm
+3628 Miracle Stone
+3628 Miracle Stone
+3628 Miracle Stone
+3627 Luck Loan
+3627 Luck Loan
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6055 Enchanting Fitting Room
+6055 Enchanting Fitting Room
+5849 Reload
+5849 Reload
+6912 Justi-Break
+6912 Justi-Break
+6912 Justi-Break
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

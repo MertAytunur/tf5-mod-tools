@@ -1,0 +1,48 @@
+# RCP290 - Taku 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6170 Silent Magician LV8
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+8526 Card Guard
+8526 Card Guard
+5770 Goblin of Greed
+5770 Goblin of Greed
+6167 Silent Magician LV4
+6167 Silent Magician LV4
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+4529 The Bistro Butcher
+4529 The Bistro Butcher
+5821 Sasuke Samurai #3
+5821 Sasuke Samurai #3
+5661 Des Koala
+5661 Des Koala
+5520 A Cat of Ill Omen
+4909 Mystical Space Typhoon
+4821 Card Destruction
+4895 Upstart Goblin
+4895 Upstart Goblin
+5985 Goblin Thief
+5985 Goblin Thief
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5546 Disturbance Strategy
+5546 Disturbance Strategy
+6146 Greed
+6146 Greed
+5210 Jar of Greed
+5210 Jar of Greed
+5620 Secret Barrel
+5620 Secret Barrel
+6145 Heavy Slump
+6145 Heavy Slump
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

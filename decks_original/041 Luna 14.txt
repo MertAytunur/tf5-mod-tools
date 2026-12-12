@@ -1,0 +1,63 @@
+# RCP041 - Luna 14
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8811 Batteryman Fuel Cell
+8811 Batteryman Fuel Cell
+7603 Batteryman Charger
+7603 Batteryman Charger
+7603 Batteryman Charger
+7574 Honest
+7574 Honest
+8946 Trident Warrior
+8946 Trident Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+6339 Batteryman AA
+6339 Batteryman AA
+6339 Batteryman AA
+8082 Rai-Mei
+8082 Rai-Mei
+6703 Batteryman D
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+7629 Short Circuit
+7629 Short Circuit
+7629 Short Circuit
+4803 Brain Control
+5212 United We Stand
+5212 United We Stand
+6348 Battery Charger
+6348 Battery Charger
+6348 Battery Charger
+4910 Giant Trunade
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+8917 Vylon Epsilon
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8916 Vylon Sigma
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

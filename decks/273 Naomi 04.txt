@@ -1,0 +1,65 @@
+# RCP273 - Naomi 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+7599 Judgment Dragon
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7574 Honest
+7246 Herald of Creation
+7246 Herald of Creation
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8315 Shiny Black "C"
+8315 Shiny Black "C"
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+7868 Charge of the Light Brigade
+4861 Solemn Judgment
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5993 Beckoning Light
+7349 Dark Bribe
+7349 Dark Bribe
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+7372 Light End Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

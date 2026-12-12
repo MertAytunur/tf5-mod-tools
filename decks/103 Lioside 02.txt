@@ -1,0 +1,60 @@
+# RCP103 - Lioside 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+7412 Armored Cybern
+7412 Armored Cybern
+8430 Cyber Eltanin
+6390 Cyber Dragon
+6390 Cyber Dragon
+8646 Cyber Dragon Zwei
+8646 Cyber Dragon Zwei
+8646 Cyber Dragon Zwei
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+4891 Heavy Storm
+6783 Overload Fusion
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+6398 Power Bond
+4354 Swords of Revealing Light
+4837 Polymerization
+5129 Limiter Removal
+6521 Roll Out!
+4951 DNA Surgery
+4951 DNA Surgery
+4951 DNA Surgery
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+4887 Mirror Force
+6078 Return from the Different Dimension
+
+[extra]  # 12 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

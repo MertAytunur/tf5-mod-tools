@@ -1,0 +1,59 @@
+# RCP154 - Disa 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+9114 Delg the Dark Monarch
+6190 Thestalos the Firestorm Monarch
+7659 Kuraz the Light Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+4054 Sangan
+5526 Spirit Reaper
+6654 Dandylion
+6654 Dandylion
+6000 Marshmallon
+8267 Shiba-Warrior Taro
+7849 Plaguespreader Zombie
+6603 Treeborn Frog
+6603 Treeborn Frog
+5505 Enemy Controller
+5505 Enemy Controller
+5236 Foolish Burial
+5162 Creature Swap
+5162 Creature Swap
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+4803 Brain Control
+5127 Cold Wave
+5217 Lightning Vortex
+5217 Lightning Vortex
+4861 Solemn Judgment
+4988 Dust Tornado
+4988 Dust Tornado
+5544 Raigeki Break
+5544 Raigeki Break
+
+[extra]  # 11 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7371 Dark End Dragon
+7372 Light End Dragon
+7551 X-Saber Urbellum
+8578 Naturia Landoise
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7969 Naturia Beast
+
+[side]  # 0 cards

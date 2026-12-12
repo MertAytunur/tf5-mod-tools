@@ -1,0 +1,63 @@
+# RCP405 - Nanosa 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+8236 Fabled Soulkius
+8236 Fabled Soulkius
+6150 The Tricky
+6150 The Tricky
+6150 The Tricky
+8094 Fabled Gallabas
+8093 Fabled Grimro
+8093 Fabled Grimro
+8093 Fabled Grimro
+7592 Lyla, Lightsworn Sorceress
+4054 Sangan
+8095 Fabled Kushano
+8095 Fabled Kushano
+8095 Fabled Kushano
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4891 Heavy Storm
+5236 Foolish Burial
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8258 Fabled Leviathan
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+8117 Fabled Valkyrus
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8415 Fabled Ragin
+8415 Fabled Ragin
+8575 The Fabled Unicore
+
+[side]  # 0 cards

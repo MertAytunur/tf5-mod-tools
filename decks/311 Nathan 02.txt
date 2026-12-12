@@ -1,0 +1,54 @@
+# RCP311 - Nathan 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8110 Mist Valley Apex Avian
+6184 Roc from the Valley of Haze
+7957 Mist Valley Executor
+7957 Mist Valley Executor
+7815 Mist Valley Watcher
+7815 Mist Valley Watcher
+7816 Mist Condor
+7816 Mist Condor
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+7531 Mist Valley Shaman
+7531 Mist Valley Shaman
+7530 Mist Valley Thunderbird
+7530 Mist Valley Thunderbird
+7817 Mist Valley Windmaster
+7956 Mist Valley Baby Roc
+7956 Mist Valley Baby Roc
+5164 Spring of Rebirth
+4891 Heavy Storm
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+8378 Swallow's Nest
+8378 Swallow's Nest
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+5669 Big Bang Shot
+6546 Mist Body
+6546 Mist Body
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+
+[extra]  # 6 cards
+7549 Mist Wurm
+7549 Mist Wurm
+7549 Mist Wurm
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+
+[side]  # 0 cards

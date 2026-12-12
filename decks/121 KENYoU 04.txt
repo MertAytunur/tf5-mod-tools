@@ -1,0 +1,48 @@
+# RCP121 - KENYoU 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+7149 Mist Archfiend
+7149 Mist Archfiend
+5381 Asura Priest
+5381 Asura Priest
+7725 Kunoichi
+7725 Kunoichi
+6420 Giant Kozaky
+6420 Giant Kozaky
+5376 Susa Soldier
+5376 Susa Soldier
+4054 Sangan
+4490 Ameba
+4490 Ameba
+4490 Ameba
+7728 Kinka-byo
+7728 Kinka-byo
+7728 Kinka-byo
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5168 Mystic Box
+5168 Mystic Box
+5168 Mystic Box
+4818 Scapegoat
+4818 Scapegoat
+4803 Brain Control
+4910 Giant Trunade
+7988 Give and Take
+7988 Give and Take
+7988 Give and Take
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP147 - Jaime 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6806 Cosmic Horror Gangi'el
+6805 Alien Mother
+8033 Alien Overlord
+8033 Alien Overlord
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+8142 Alien Kid
+8142 Alien Kid
+7299 Alien Telepath
+7299 Alien Telepath
+7300 Alien Hypno
+7300 Alien Hypno
+8185 Alien Dog
+8185 Alien Dog
+8185 Alien Dog
+6800 Alien Grey
+6800 Alien Grey
+6800 Alien Grey
+7129 Otherworld - The "A" Zone
+7129 Otherworld - The "A" Zone
+7129 Otherworld - The "A" Zone
+7128 "A" Cell Breeding Device
+7128 "A" Cell Breeding Device
+8146 Code A Ancient Ruins
+4817 Mind Control
+4803 Brain Control
+8057 Mysterious Triangle
+8057 Mysterious Triangle
+8686 Alien Brain
+8686 Alien Brain
+6810 Orbital Bombardment
+6810 Orbital Bombardment
+6810 Orbital Bombardment
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+6808 Crop Circles
+8075 Planet Pollutant Virus
+8075 Planet Pollutant Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

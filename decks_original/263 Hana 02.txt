@@ -1,0 +1,63 @@
+# RCP263 - Hana 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8906 Laval Judgement Lord
+8905 Laval Burner
+8905 Laval Burner
+8905 Laval Burner
+8902 Prominence, Molten Swordsman
+8902 Prominence, Molten Swordsman
+8902 Prominence, Molten Swordsman
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+8901 Laval Warrior
+8901 Laval Warrior
+8901 Laval Warrior
+8899 Laval Miller
+8899 Laval Miller
+8899 Laval Miller
+8903 Laval Forest Sprite
+8903 Laval Forest Sprite
+8900 Soaring Eagle Above the Searing Land
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+8919 Searing Fire Wall
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+4905 Rush Recklessly
+4905 Rush Recklessly
+4934 Molten Destruction
+4934 Molten Destruction
+4354 Swords of Revealing Light
+8922 Molten Whirlwind Wall
+8922 Molten Whirlwind Wall
+5544 Raigeki Break
+5544 Raigeki Break
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+7550 Flamvell Uruquizas
+8915 Laval the Greater
+8915 Laval the Greater
+8915 Laval the Greater
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+8914 Lavalval Dragon
+8914 Lavalval Dragon
+8914 Lavalval Dragon
+
+[side]  # 0 cards

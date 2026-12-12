@@ -1,0 +1,54 @@
+# RCP326 - Lara 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5526 Spirit Reaper
+7611 The Lady in Wight
+7611 The Lady in Wight
+7849 Plaguespreader Zombie
+4597 Morphing Jar
+4030 Skull Servant
+4030 Skull Servant
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5430 Book of Life
+5430 Book of Life
+7223 Symbols of Duty
+7223 Symbols of Duty
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4354 Swords of Revealing Light
+4964 Nobleman of Extermination
+4964 Nobleman of Extermination
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 6 cards
+8332 Archfiend Zombie-Skull
+8332 Archfiend Zombie-Skull
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+
+[side]  # 0 cards

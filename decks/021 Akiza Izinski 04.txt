@@ -1,0 +1,63 @@
+# RCP021 - Akiza Izinski 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+8005 Debris Dragon
+8005 Debris Dragon
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6772 Neo-Spacian Dark Panther
+8945 Mine Mole
+8945 Mine Mole
+8945 Mine Mole
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+8965 Elephun
+8965 Elephun
+7437 Sea Koala
+7437 Sea Koala
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4803 Brain Control
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+7010 The Transmigration Prophecy
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+8818 Splendid Rose
+7899 Iron Chain Dragon
+8260 Naturia Barkion
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+7969 Naturia Beast
+7987 Armory Arm
+
+[side]  # 0 cards

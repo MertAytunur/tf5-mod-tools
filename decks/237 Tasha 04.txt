@@ -1,0 +1,48 @@
+# RCP237 - Tasha 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6252 Armed Samurai - Ben Kei
+6252 Armed Samurai - Ben Kei
+6252 Armed Samurai - Ben Kei
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+4054 Sangan
+5769 Iron Blacksmith Kotetsu
+5769 Iron Blacksmith Kotetsu
+5769 Iron Blacksmith Kotetsu
+4597 Morphing Jar
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+3742 White Veil
+3742 White Veil
+3742 White Veil
+7750 Unstable Evolution
+7750 Unstable Evolution
+7750 Unstable Evolution
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+5212 United We Stand
+4310 Axe of Despair
+4310 Axe of Despair
+4310 Axe of Despair
+4821 Card Destruction
+4812 Graceful Charity
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5213 Mage Power
+5213 Mage Power
+5213 Mage Power
+5725 Shooting Star Bow - Ceal
+5725 Shooting Star Bow - Ceal
+5725 Shooting Star Bow - Ceal
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP190 - Celia 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6613 Demise, King of Armageddon
+5782 Dark Master - Zorc
+7770 Dark Simorgh
+7770 Dark Simorgh
+5833 Chaos Sorcerer
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5644 Luster Dragon
+5644 Luster Dragon
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+6400 Summoner Monk
+6879 Snipe Hunter
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4054 Sangan
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4821 Card Destruction
+5784 Contract with the Abyss
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4861 Solemn Judgment
+4988 Dust Tornado
+4988 Dust Tornado
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

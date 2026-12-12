@@ -1,0 +1,63 @@
+# RCP013 - Jack Atlas 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7819 Flamvell Archer
+7819 Flamvell Archer
+8899 Laval Miller
+8899 Laval Miller
+8899 Laval Miller
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8903 Laval Forest Sprite
+8903 Laval Forest Sprite
+8903 Laval Forest Sprite
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+4821 Card Destruction
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+4866 Royal Decree
+4866 Royal Decree
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+8728 Ancient Flamvell Deity
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+8915 Laval the Greater
+7552 Ally of Justice Catastor
+9214 Laval Twin Slayer
+8914 Lavalval Dragon
+
+[side]  # 0 cards

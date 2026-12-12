@@ -1,0 +1,48 @@
+# RCP197 - Rei 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+6390 Cyber Dragon
+4930 Mystic Tomato
+4930 Mystic Tomato
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+6879 Snipe Hunter
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5248 Kycoo the Ghost Destroyer
+4054 Sangan
+5526 Spirit Reaper
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+5432 Book of Moon
+4905 Rush Recklessly
+4905 Rush Recklessly
+4910 Giant Trunade
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4667 Crush Card Virus
+4667 Crush Card Virus
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5113 Fairy Box
+5113 Fairy Box
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

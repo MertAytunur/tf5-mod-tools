@@ -1,0 +1,52 @@
+# RCP101 - Hose 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7258 Evil Hero Malicious Edge
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+7259 Evil Hero Infernal Gainer
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+5831 Gigantes
+5831 Gigantes
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+4054 Sangan
+6770 Neo-Spacian Grand Mole
+7376 Evil Hero Infernal Prodigy
+7376 Evil Hero Infernal Prodigy
+4597 Morphing Jar
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4803 Brain Control
+7381 Dark Calling
+7381 Dark Calling
+7381 Dark Calling
+7262 Dark Fusion
+7262 Dark Fusion
+4910 Giant Trunade
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+7471 Escape from the Dark Dimension
+
+[extra]  # 4 cards
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7736 Goyo Guardian
+
+[side]  # 0 cards

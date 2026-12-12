@@ -1,0 +1,54 @@
+# RCP062 - Sherry LeBlanc 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5209 Marie the Fallen One
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7574 Honest
+7574 Honest
+5207 The Forgiving Maiden
+5207 The Forgiving Maiden
+9201 Sacred Knight Joan
+9201 Sacred Knight Joan
+3711 Sacred Knight's Shield Bearer
+5824 Freed the Brave Wanderer
+5824 Freed the Brave Wanderer
+3710 Horse of the Floral Knights
+3710 Horse of the Floral Knights
+3709 Sacred Knight's Spearholder
+3709 Sacred Knight's Spearholder
+9198 Fleur Synchron
+9198 Fleur Synchron
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5212 United We Stand
+7519 D.D.R. - Different Dimension Reincarnation
+4910 Giant Trunade
+6782 Future Fusion
+4837 Polymerization
+4837 Polymerization
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+9200 Liberty at Last!
+9200 Liberty at Last!
+4887 Mirror Force
+3719 Chain Close
+5993 Beckoning Light
+3718 Floral Shield
+3716 For Our Dreams
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+5208 St. Joan
+5208 St. Joan
+3714 Centaur Mina
+3714 Centaur Mina
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+
+[side]  # 0 cards

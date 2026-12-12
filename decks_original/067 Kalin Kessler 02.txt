@@ -1,0 +1,54 @@
+# RCP067 - Kalin Kessler 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8275 Infernity Destroyer
+8274 Infernity Guardian
+8274 Infernity Guardian
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+8443 Infernity Necromancer
+8443 Infernity Necromancer
+8303 Infernity Beast
+8273 Infernity Dwarf
+8790 Infernity Beetle
+8790 Infernity Beetle
+8790 Infernity Beetle
+3683 Infernity Zero
+3684 Infernity Des Gunman
+8788 Infernity Mirage
+8788 Infernity Mirage
+8791 Infernity Avenger
+8791 Infernity Avenger
+8789 Infernity Randomizer
+8789 Infernity Randomizer
+8823 Infernity Launcher
+8823 Infernity Launcher
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8822 ZERO-MAX
+8822 ZERO-MAX
+4910 Giant Trunade
+8824 Into the Void
+8824 Into the Void
+8846 Infernity Inferno
+8846 Infernity Inferno
+8508 Infernity Force
+8508 Infernity Force
+8844 Infernity Break
+8844 Infernity Break
+8843 Infernity Reflector
+8845 Damage Gate
+8360 Depth Amulet
+8847 Phantom Hand
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+8817 Infernity Doom Dragon
+8817 Infernity Doom Dragon
+8817 Infernity Doom Dragon
+8604 Hundred Eyes Dragon
+8604 Hundred Eyes Dragon
+8604 Hundred Eyes Dragon
+
+[side]  # 0 cards

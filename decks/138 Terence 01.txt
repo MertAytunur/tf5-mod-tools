@@ -1,0 +1,50 @@
+# RCP138 - Terence 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4041 Dark Magician
+4041 Dark Magician
+6961 Frostosaurus
+6961 Frostosaurus
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+5644 Luster Dragon
+5644 Luster Dragon
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+4538 Gemini Elf
+4538 Gemini Elf
+5004 Vorse Raider
+5004 Vorse Raider
+7684 Tune Warrior
+7684 Tune Warrior
+8497 Faustian Bargain
+8497 Faustian Bargain
+6995 Ancient Rules
+9138 White Elephant's Gift
+9138 White Elephant's Gift
+7224 Amulet of Ambition
+7224 Amulet of Ambition
+4909 Mystical Space Typhoon
+7220 Summoner's Art
+7220 Summoner's Art
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+7477 Cry Havoc!
+7477 Cry Havoc!
+6912 Justi-Break
+6912 Justi-Break
+7228 Common Charity
+7228 Common Charity
+
+[extra]  # 2 cards
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

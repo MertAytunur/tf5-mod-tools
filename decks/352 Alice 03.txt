@@ -1,0 +1,48 @@
+# RCP352 - Alice 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6879 Snipe Hunter
+4054 Sangan
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+4909 Mystical Space Typhoon
+3720 Fallen Paradise
+3720 Fallen Paradise
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+4993 Mirror Wall
+4993 Mirror Wall
+4993 Mirror Wall
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5445 Needle Wall
+5445 Needle Wall
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP210 - Nataly 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4749 Barrel Dragon
+5964 Blowback Dragon
+5964 Blowback Dragon
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7296 Gambler of Legend
+7296 Gambler of Legend
+5821 Sasuke Samurai #3
+5821 Sasuke Samurai #3
+4054 Sangan
+6031 Sand Gambler
+6031 Sand Gambler
+5412 Sasuke Samurai
+5412 Sasuke Samurai
+4022 Time Wizard
+4022 Time Wizard
+5764 Sasuke Samurai #2
+5764 Sasuke Samurai #2
+5505 Enemy Controller
+5505 Enemy Controller
+7623 Cup of Ace
+7623 Cup of Ace
+4909 Mystical Space Typhoon
+5391 Second Coin Toss
+5391 Second Coin Toss
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5432 Book of Moon
+5432 Book of Moon
+7389 Hand Destruction
+7389 Hand Destruction
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5113 Fairy Box
+5113 Fairy Box
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

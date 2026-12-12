@@ -1,0 +1,57 @@
+# RCP163 - Rie 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+9213 Vylon Ohm
+9213 Vylon Ohm
+8910 Vylon Soldier
+8910 Vylon Soldier
+8910 Vylon Soldier
+8909 Vylon Charger
+8909 Vylon Charger
+8908 Vylon Vanguard
+8908 Vylon Vanguard
+4499 Maha Vailo
+4499 Maha Vailo
+8907 Vylon Cube
+8907 Vylon Cube
+8907 Vylon Cube
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+7750 Unstable Evolution
+7691 Synchro Boost
+5729 Twin Swords of Flashing Light - Tryce
+4803 Brain Control
+5212 United We Stand
+5212 United We Stand
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8920 Vylon Material
+8920 Vylon Material
+8920 Vylon Material
+5213 Mage Power
+5213 Mage Power
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+8916 Vylon Sigma
+8916 Vylon Sigma
+8916 Vylon Sigma
+9188 Vylon Delta
+9188 Vylon Delta
+9188 Vylon Delta
+
+[side]  # 0 cards

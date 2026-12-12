@@ -1,0 +1,48 @@
+# RCP055 - Lazar 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3703 Jester Queen
+3703 Jester Queen
+3703 Jester Queen
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+8300 Jester Confit
+8300 Jester Confit
+8300 Jester Confit
+8299 Jester Lord
+8299 Jester Lord
+8299 Jester Lord
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+3706 Hidden Passage
+4909 Mystical Space Typhoon
+3705 Jester's Panic
+5840 Stumbling
+5840 Stumbling
+5840 Stumbling
+3704 Card of Distrain
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5134 Gravity Bind
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+4887 Mirror Force
+3708 Tuning Barrier
+3708 Tuning Barrier
+5990 Wall of Revealing Light
+8358 Discord
+8358 Discord
+4989 Call of the Haunted
+3707 Late Penalty
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

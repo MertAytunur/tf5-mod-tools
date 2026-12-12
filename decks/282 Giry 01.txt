@@ -1,0 +1,60 @@
+# RCP282 - Giry 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5251 Soul of Purity and Light
+5504 X-Head Cannon
+5504 X-Head Cannon
+6471 V-Tiger Jet
+6471 V-Tiger Jet
+7574 Honest
+7574 Honest
+7843 Jade Knight
+7843 Jade Knight
+4924 Shining Angel
+4924 Shining Angel
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+6475 W-Wing Catapult
+6475 W-Wing Catapult
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+8695 Scrap Recycler
+8695 Scrap Recycler
+5604 Combination Attack
+5604 Combination Attack
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6138 Fusion Weapon
+6138 Fusion Weapon
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+6078 Return from the Different Dimension
+6521 Roll Out!
+6521 Roll Out!
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 12 cards
+5556 XYZ-Dragon Cannon
+5556 XYZ-Dragon Cannon
+6484 VWXYZ-Dragon Catapult Cannon
+6484 VWXYZ-Dragon Catapult Cannon
+5625 XZ-Tank Cannon
+5625 XZ-Tank Cannon
+5553 XY-Dragon Cannon
+5553 XY-Dragon Cannon
+6483 VW-Tiger Catapult
+6483 VW-Tiger Catapult
+5626 YZ-Tank Dragon
+5626 YZ-Tank Dragon
+
+[side]  # 0 cards

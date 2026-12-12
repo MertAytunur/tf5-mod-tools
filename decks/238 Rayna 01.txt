@@ -1,0 +1,58 @@
+# RCP238 - Rayna 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8891 Blizzard Princess
+8891 Blizzard Princess
+8132 Endymion, the Master Magician
+8132 Endymion, the Master Magician
+5658 Royal Magical Library
+5658 Royal Magical Library
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7690 Frequency Magician
+7690 Frequency Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+6901 Instant Fusion
+6901 Instant Fusion
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+4803 Brain Control
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 10 cards
+4501 Musician King
+4501 Musician King
+4121 Kamionwizard
+4121 Kamionwizard
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

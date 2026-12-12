@@ -1,0 +1,63 @@
+# RCP339 - Sara 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9109 Naturia Stag Beetle
+8401 Naturia Hydrangea
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+8569 Naturia Strawberry
+8101 Naturia Spiderfang
+8242 Naturia Dragonfly
+9108 Naturia Pumpkin
+8399 Naturia Horneedle
+8723 Naturia White Oak
+8721 Naturia Mantis
+8720 Naturia Stinkbug
+8567 Naturia Butterfly
+8400 Naturia Fruitfly
+8102 Naturia Rosewhip
+8245 Naturia Tulip
+8959 Naturia Beans
+7947 Naturia Vein
+8958 Naturia Mosquito
+4932 Gaia Power
+4932 Gaia Power
+9130 Leodrake's Mane
+9130 Leodrake's Mane
+9130 Leodrake's Mane
+7914 The World Tree
+7914 The World Tree
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+8055 Verdant Sanctuary
+8982 Naturia Forest
+8982 Naturia Forest
+9129 Barkion's Bark
+9129 Barkion's Bark
+8988 Miracle Synchro Fusion
+8983 Landoise's Luminous Moss
+9152 Exterio's Fang
+9152 Exterio's Fang
+
+[extra]  # 15 cards
+8727 Naturia Exterio
+8727 Naturia Exterio
+8727 Naturia Exterio
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8578 Naturia Landoise
+8578 Naturia Landoise
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

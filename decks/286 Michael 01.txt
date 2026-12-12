@@ -1,0 +1,60 @@
+# RCP286 - Michael 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8537 Darkness Neosphere
+8537 Darkness Neosphere
+5222 Dark Necrofear
+5222 Dark Necrofear
+9114 Delg the Dark Monarch
+9114 Delg the Dark Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6417 Cyber Archfiend
+6417 Cyber Archfiend
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+6879 Snipe Hunter
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+4054 Sangan
+5772 Vilepawn Archfiend
+5772 Vilepawn Archfiend
+7894 Fabled Raven
+7894 Fabled Raven
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+5791 Pandemonium
+5791 Pandemonium
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7570 Allure of Darkness
+5217 Lightning Vortex
+5217 Lightning Vortex
+5287 Rope of Life
+5287 Rope of Life
+4861 Solemn Judgment
+5544 Raigeki Break
+5544 Raigeki Break
+7229 Destructive Draw
+7229 Destructive Draw
+6438 Fire Darts
+6438 Fire Darts
+
+[extra]  # 12 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7371 Dark End Dragon
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+7551 X-Saber Urbellum
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+8415 Fabled Ragin
+8415 Fabled Ragin
+
+[side]  # 0 cards

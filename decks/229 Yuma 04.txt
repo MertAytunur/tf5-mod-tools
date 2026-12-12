@@ -1,0 +1,51 @@
+# RCP229 - Yuma 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+5719 D.D. Warrior Lady
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7058 Elemental Hero Voltic
+7574 Honest
+7574 Honest
+7574 Honest
+5824 Freed the Brave Wanderer
+6770 Neo-Spacian Grand Mole
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+6674 O - Oversoul
+6674 O - Oversoul
+6674 O - Oversoul
+4909 Mystical Space Typhoon
+6458 Divine Sword - Phoenix Blade
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7519 D.D.R. - Different Dimension Reincarnation
+5217 Lightning Vortex
+7553 Wrath of Neos
+4861 Solemn Judgment
+5114 Torrential Tribute
+7013 Birthright
+7013 Birthright
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+
+[side]  # 0 cards

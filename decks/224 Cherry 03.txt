@@ -1,0 +1,48 @@
+# RCP224 - Cherry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6821 Light and Darkness Dragon
+5380 Hino-Kagu-Tsuchi
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+4758 Jinzo
+4758 Jinzo
+7790 Beast Machine King Barbaros Ür
+7790 Beast Machine King Barbaros Ür
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6654 Dandylion
+6654 Dandylion
+7659 Kuraz the Light Monarch
+6000 Marshmallon
+6176 The Creator
+4891 Heavy Storm
+7683 Geartown
+7683 Geartown
+4663 Megamorph
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5350 Emergency Provisions
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

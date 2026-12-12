@@ -1,0 +1,48 @@
+# RCP071 - Primo 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+3676 Wisel Attack 3
+3677 Wisel Guard 3
+3675 Wisel Top 3
+3660 Machine Emperor Wisel ∞
+3660 Machine Emperor Wisel ∞
+3657 Wise Core
+3657 Wise Core
+3657 Wise Core
+3662 Wisel Attack
+3662 Wisel Attack
+3663 Wisel Guard
+3663 Wisel Guard
+3664 Wisel Carrier
+3664 Wisel Carrier
+3661 Wisel Top
+3661 Wisel Top
+4891 Heavy Storm
+5236 Foolish Burial
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8197 One for One
+3697 Labyrinth of Kline
+5114 Torrential Tribute
+3701 Convert Ghost
+3696 Spark Breaker
+3695 Twin Vortex
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3698 Battle Return
+3699 Divergence
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

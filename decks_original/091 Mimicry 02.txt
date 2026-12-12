@@ -1,0 +1,49 @@
+# RCP091 - Mimicry 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+5323 Exiled Force
+5323 Exiled Force
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+5355 Shrink
+4910 Giant Trunade
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5740 Skill Drain
+5740 Skill Drain
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 1 cards
+7736 Goyo Guardian
+
+[side]  # 0 cards

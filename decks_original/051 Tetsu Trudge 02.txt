@@ -1,0 +1,55 @@
+# RCP051 - Tetsu Trudge 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+3631 Gate Defender
+3631 Gate Defender
+3631 Gate Defender
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+6333 Mid Shield Gardna
+6333 Mid Shield Gardna
+6333 Mid Shield Gardna
+7713 Gonogo
+7713 Gonogo
+7713 Gonogo
+8170 Torapart
+8170 Torapart
+8170 Torapart
+4891 Heavy Storm
+5755 Unity
+5755 Unity
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3644 Discord Counter
+3644 Discord Counter
+3632 Defender's Mind
+3632 Defender's Mind
+3632 Defender's Mind
+7918 Battle Mania
+7918 Battle Mania
+3645 Terminal Countdown
+7759 Broken Blocker
+7759 Broken Blocker
+4989 Call of the Haunted
+
+[extra]  # 7 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

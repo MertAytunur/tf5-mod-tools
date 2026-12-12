@@ -1,0 +1,48 @@
+# RCP319 - Edith 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6244 Behemoth the King of All Animals
+6244 Behemoth the King of All Animals
+6262 Rescue Cat
+7071 Crystal Beast Amethyst Cat
+8964 Lock Cat
+8964 Lock Cat
+5667 Dark Cat with White Tail
+5667 Dark Cat with White Tail
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+8322 Magicat
+6243 Catnipped Kitty
+8596 Rinyan, Lightsworn Rogue
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+7728 Kinka-byo
+5595 Neko Mane King
+5665 Cat's Ear Tribe
+5665 Cat's Ear Tribe
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+4932 Gaia Power
+4932 Gaia Power
+4818 Scapegoat
+8494 Spiritual Forest
+8494 Spiritual Forest
+5537 Terraforming
+5537 Terraforming
+6274 The Big March of Animals
+6274 The Big March of Animals
+5217 Lightning Vortex
+5217 Lightning Vortex
+6281 Beast Soul Swap
+6281 Beast Soul Swap
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+8380 Berserking
+8380 Berserking
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

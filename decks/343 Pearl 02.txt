@@ -1,0 +1,51 @@
+# RCP343 - Pearl 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+4014 Mushroom Man
+4204 Happy Lover
+4204 Happy Lover
+4204 Happy Lover
+4243 Haniwa
+4206 Petit Dragon
+6019 Gigobyte
+6018 Mokey Mokey
+6018 Mokey Mokey
+6018 Mokey Mokey
+6211 Mokey Mokey Smackdown
+6211 Mokey Mokey Smackdown
+8276 Coat of Justice
+8276 Coat of Justice
+6056 The Law of the Normal
+7223 Symbols of Duty
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+6129 Dark Factory of Mass Production
+4837 Polymerization
+6446 D.D. Trap Hole
+8370 A Major Upset
+6072 Order to Smash
+6072 Order to Smash
+6912 Justi-Break
+6912 Justi-Break
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6520 The League of Uniform Nomenclature
+6520 The League of Uniform Nomenclature
+
+[extra]  # 3 cards
+6205 Mokey Mokey King
+6205 Mokey Mokey King
+6205 Mokey Mokey King
+
+[side]  # 0 cards

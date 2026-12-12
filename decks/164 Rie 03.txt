@@ -1,0 +1,48 @@
+# RCP164 - Rie 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+9176 Steelswarm Girastag
+9176 Steelswarm Girastag
+9176 Steelswarm Girastag
+6558 Gorz the Emissary of Darkness
+9175 Steelswarm Moth
+9175 Steelswarm Moth
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+9174 Steelswarm Mantis
+9174 Steelswarm Mantis
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+6939 Card Trooper
+9171 Steelswarm Scout
+9171 Steelswarm Scout
+9170 Steelswarm Cell
+9170 Steelswarm Cell
+9170 Steelswarm Cell
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4891 Heavy Storm
+5236 Foolish Burial
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+9184 First Step Towards Infestation
+4803 Brain Control
+5328 Reinforcement of the Army
+4910 Giant Trunade
+7570 Allure of Darkness
+5114 Torrential Tribute
+9187 Infestation Wave
+9187 Infestation Wave
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

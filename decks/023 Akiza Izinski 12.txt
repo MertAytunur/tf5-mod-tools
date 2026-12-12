@@ -1,0 +1,60 @@
+# RCP023 - Akiza Izinski 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8018 Hyper Psychic Blaster/Assault Mode
+8320 Armored Axon Kicker
+8525 Psychic Emperor
+7890 Storm Caller
+8968 Final Psychic Ogre
+7719 Psychic Snail
+7719 Psychic Snail
+7721 Destructotron
+7720 Telekinetic Shocker
+7889 Power Injector
+7718 Psychic Commander
+7718 Psychic Commander
+7717 Mind Protector
+7717 Mind Protector
+7716 Krebons
+7716 Krebons
+7891 Psychic Jumper
+8024 Lifeforce Harmonizer
+7715 Doctor Cranium
+7714 Mind Master
+7911 Teleport
+7747 Emergency Teleport
+7745 Psi-Station
+7745 Psi-Station
+4909 Mystical Space Typhoon
+7912 Psychokinesis
+7912 Psychokinesis
+8049 Psychic Sword
+7867 Telekinetic Charging Cell
+8347 Brain Research Lab
+8347 Brain Research Lab
+8347 Brain Research Lab
+4910 Giant Trunade
+5114 Torrential Tribute
+7789 Psychic Overload
+7928 Psychic Trigger
+7761 Telepathic Power
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+8037 Hyper Psychic Blaster
+8037 Hyper Psychic Blaster
+8037 Hyper Psychic Blaster
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+7900 Psychic Lifetrancer
+7900 Psychic Lifetrancer
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

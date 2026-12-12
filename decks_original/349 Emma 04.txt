@@ -1,0 +1,63 @@
+# RCP349 - Emma 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9042 Malefic Truth Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+7193 Hunter Dragon
+8947 Delta Flyer
+8001 Black Salvo
+8001 Black Salvo
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+9048 Dragunity Aklys
+8392 Dragunity Phalanx
+8784 Dread Dragon
+8784 Dread Dragon
+4891 Heavy Storm
+6783 Overload Fusion
+4909 Mystical Space Typhoon
+6433 Dragon's Mirror
+4910 Giant Trunade
+7904 Black Garden
+7904 Black Garden
+7904 Black Garden
+6782 Future Fusion
+6782 Future Fusion
+6782 Future Fusion
+5114 Torrential Tribute
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+7153 Eradicator Epidemic Virus
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+8732 Trishula, Dragon of the Ice barrier
+7698 Colossal Fighter
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

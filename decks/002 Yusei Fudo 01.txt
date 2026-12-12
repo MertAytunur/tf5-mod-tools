@@ -1,0 +1,62 @@
+# RCP002 - Yusei Fudo 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+8005 Debris Dragon
+8005 Debris Dragon
+7687 Junk Synchron
+7687 Junk Synchron
+7990 Shield Wing
+7990 Shield Wing
+8862 Synchron Explorer
+8862 Synchron Explorer
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+8933 Effect Veiler
+8933 Effect Veiler
+9078 Swift Scarecrow
+9078 Swift Scarecrow
+7986 Tuningware
+7986 Tuningware
+8440 Level Eater
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5328 Reinforcement of the Army
+9122 Tuning
+9122 Tuning
+4910 Giant Trunade
+8988 Miracle Synchro Fusion
+8197 One for One
+7754 Graceful Revival
+7754 Graceful Revival
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+5114 Torrential Tribute
+8609 Starlight Road
+8609 Starlight Road
+4887 Mirror Force
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 14 cards
+8969 Dragon Knight Draco-Equiste
+8860 Junk Destroyer
+8860 Junk Destroyer
+7734 Stardust Dragon
+7734 Stardust Dragon
+7679 Road Warrior
+8581 Junk Archer
+7733 Nitro Warrior
+7897 Turbo Warrior
+8652 Drill Warrior
+7696 Junk Warrior
+7696 Junk Warrior
+7987 Armory Arm
+9118 Formula Synchron
+
+[side]  # 0 cards

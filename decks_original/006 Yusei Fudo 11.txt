@@ -1,0 +1,60 @@
+# RCP006 - Yusei Fudo 11
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6380 Green Baboon, Defender of the Forest
+6390 Cyber Dragon
+6390 Cyber Dragon
+8954 Scrap Golem
+9101 Scrap Soldier
+6400 Summoner Monk
+8950 Scrap Chimera
+8950 Scrap Chimera
+8952 Scrap Beast
+8952 Scrap Beast
+6939 Card Trooper
+8951 Scrap Goblin
+8951 Scrap Goblin
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+9102 Scrap Searcher
+9102 Scrap Searcher
+8440 Level Eater
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8978 Scrapyard
+8978 Scrapyard
+9126 Scrap Lube
+9126 Scrap Lube
+8979 Scrapstorm
+8979 Scrapstorm
+4803 Brain Control
+8977 Double Cyclone
+4910 Giant Trunade
+5669 Big Bang Shot
+7988 Give and Take
+5396 Blast with Chain
+5114 Torrential Tribute
+8859 Wild Tornado
+9150 Scrap Crash
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+9121 Scrap Twin Dragon
+9121 Scrap Twin Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+9194 Seven Swords Warrior
+9194 Seven Swords Warrior
+8736 Lightning Warrior
+8736 Lightning Warrior
+7987 Armory Arm
+7987 Armory Arm
+
+[side]  # 0 cards

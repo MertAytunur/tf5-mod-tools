@@ -1,0 +1,63 @@
+# RCP335 - Nadine 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8714 The Fabled Kokkator
+8714 The Fabled Kokkator
+8547 The Fabled Rubyruda
+6262 Rescue Cat
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8558 The Fabled Nozoochee
+8558 The Fabled Nozoochee
+4597 Morphing Jar
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8554 The Fabled Chawa
+8713 The Fabled Peggulsus
+8713 The Fabled Peggulsus
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+8494 Spiritual Forest
+8494 Spiritual Forest
+4821 Card Destruction
+4354 Swords of Revealing Light
+6905 Miraculous Rebirth
+5217 Lightning Vortex
+5217 Lightning Vortex
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5993 Beckoning Light
+5993 Beckoning Light
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8415 Fabled Ragin
+8415 Fabled Ragin
+8415 Fabled Ragin
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP307 - Zanny 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7265 Cloudian - Ghost Fog
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+7264 Cloudian - Eye of the Typhoon
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+7278 Cloudian - Acid Cloud
+7278 Cloudian - Acid Cloud
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+7613 Cloudian - Storm Dragon
+7613 Cloudian - Storm Dragon
+7281 Cloudian - Turbulence
+7281 Cloudian - Turbulence
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+4891 Heavy Storm
+7305 Cloudian Squall
+7305 Cloudian Squall
+7305 Cloudian Squall
+8276 Coat of Justice
+4909 Mystical Space Typhoon
+7270 Summon Cloud
+7270 Summon Cloud
+5908 Salvage
+5908 Salvage
+7269 Diamond-Dust Cyclone
+7304 Fog Control
+7271 Lucky Cloud
+7649 Raging Cloudian
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+7272 Natural Disaster
+7273 Rain Storm
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

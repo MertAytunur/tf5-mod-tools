@@ -1,0 +1,48 @@
+# RCP204 - Maia 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5526 Spirit Reaper
+4054 Sangan
+4064 Kuriboh
+4064 Kuriboh
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+4597 Morphing Jar
+6390 Cyber Dragon
+6390 Cyber Dragon
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6000 Marshmallon
+5833 Chaos Sorcerer
+4891 Heavy Storm
+6636 The Flute of Summoning Kuriboh
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4818 Scapegoat
+4821 Card Destruction
+4354 Swords of Revealing Light
+6278 Threatening Roar
+6278 Threatening Roar
+5114 Torrential Tribute
+4804 Negate Attack
+4804 Negate Attack
+4887 Mirror Force
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

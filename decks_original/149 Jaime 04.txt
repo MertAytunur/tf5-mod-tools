@@ -1,0 +1,51 @@
+# RCP149 - Jaime 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8033 Alien Overlord
+8033 Alien Overlord
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+8142 Alien Kid
+8142 Alien Kid
+8142 Alien Kid
+7299 Alien Telepath
+7299 Alien Telepath
+7299 Alien Telepath
+8185 Alien Dog
+8185 Alien Dog
+8185 Alien Dog
+4054 Sangan
+8034 Alien Ammonite
+8034 Alien Ammonite
+8034 Alien Ammonite
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+8146 Code A Ancient Ruins
+8146 Code A Ancient Ruins
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8057 Mysterious Triangle
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+8075 Planet Pollutant Virus
+8075 Planet Pollutant Virus
+
+[extra]  # 3 cards
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP076 - Lester 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3680 Skiel Attack 5
+3681 Skiel Carrier 5
+8174 Koa'ki Meiru Powerhand
+8174 Koa'ki Meiru Powerhand
+8174 Koa'ki Meiru Powerhand
+6939 Card Trooper
+3678 Skiel Attack 3
+3679 Skiel Carrier 3
+3665 Machine Emperor Skiel ∞
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+3658 Sky Core
+3658 Sky Core
+3658 Sky Core
+3667 Skiel Attack
+3668 Skiel Guard
+3669 Skiel Carrier
+3666 Skiel Top
+8344 Solidarity
+8344 Solidarity
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5129 Limiter Removal
+8197 One for One
+5114 Torrential Tribute
+3701 Convert Ghost
+3701 Convert Ghost
+3695 Twin Vortex
+3695 Twin Vortex
+3695 Twin Vortex
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3699 Divergence
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

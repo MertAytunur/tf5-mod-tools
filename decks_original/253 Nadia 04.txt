@@ -1,0 +1,63 @@
+# RCP253 - Nadia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6973 Reign-Beaux, Overlord of Dark World
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6390 Cyber Dragon
+6390 Cyber Dragon
+8094 Fabled Gallabas
+4054 Sangan
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7894 Fabled Raven
+7894 Fabled Raven
+4597 Morphing Jar
+3785 Cyril, Monk of Dark World
+3785 Cyril, Monk of Dark World
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+4821 Card Destruction
+4812 Graceful Charity
+4812 Graceful Charity
+4812 Graceful Charity
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+7549 Mist Wurm
+7371 Dark End Dragon
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+7738 Thought Ruler Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8415 Fabled Ragin
+8415 Fabled Ragin
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

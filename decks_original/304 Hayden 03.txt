@@ -1,0 +1,57 @@
+# RCP304 - Hayden 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8894 Gem-Knight Sapphire
+8894 Gem-Knight Sapphire
+8895 Gem-Knight Tourmaline
+8895 Gem-Knight Tourmaline
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+9212 Gem-Knight Emerald
+9212 Gem-Knight Emerald
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+6939 Card Trooper
+8898 Gem-Merchant
+4891 Heavy Storm
+7256 Swing of Memories
+7256 Swing of Memories
+5236 Foolish Burial
+7683 Geartown
+7683 Geartown
+4909 Mystical Space Typhoon
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+6782 Future Fusion
+6129 Dark Factory of Mass Production
+5114 Torrential Tribute
+8921 Gem-Enhancement
+8921 Gem-Enhancement
+4962 Magical Hats
+4962 Magical Hats
+4962 Magical Hats
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+8912 Gem-Knight Aquamarine
+8912 Gem-Knight Aquamarine
+8912 Gem-Knight Aquamarine
+8913 Gem-Knight Topaz
+8913 Gem-Knight Topaz
+8913 Gem-Knight Topaz
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+
+[side]  # 0 cards

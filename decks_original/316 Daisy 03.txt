@@ -1,0 +1,63 @@
+# RCP316 - Daisy 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7343 White Night Dragon
+7567 Prime Material Dragon
+7567 Prime Material Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8947 Delta Flyer
+8947 Delta Flyer
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+5343 A Wingbeat of Giant Dragon
+4909 Mystical Space Typhoon
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+8422 Dragonic Tactics
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+9049 Dragon Ravine
+9049 Dragon Ravine
+5114 Torrential Tribute
+4887 Mirror Force
+5348 Burst Breath
+5347 Dragon's Rage
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+8195 Trident Dragion
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8974 Scrap Dragon
+7371 Dark End Dragon
+7372 Light End Dragon
+7551 X-Saber Urbellum
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+
+[side]  # 0 cards

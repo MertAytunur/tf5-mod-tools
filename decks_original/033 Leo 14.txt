@@ -1,0 +1,63 @@
+# RCP033 - Leo 14
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8957 Wattpheasant
+8957 Wattpheasant
+8801 Wattgiraffe
+8801 Wattgiraffe
+8801 Wattgiraffe
+7574 Honest
+7574 Honest
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+9103 Wattkiwi
+9103 Wattkiwi
+9106 Wattsquirrel
+8803 Wattwoodpecker
+9105 Wattdragonfly
+9105 Wattdragonfly
+9105 Wattdragonfly
+9104 Watthopper
+9104 Watthopper
+9104 Watthopper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5212 United We Stand
+5212 United We Stand
+4910 Giant Trunade
+4354 Swords of Revealing Light
+9151 Wattkeeper
+9151 Wattkeeper
+8357 Imperial Custom
+5114 Torrential Tribute
+7934 Gozen Match
+7934 Gozen Match
+7934 Gozen Match
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5990 Wall of Revealing Light
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8975 Wattchimera
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

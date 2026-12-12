@@ -1,0 +1,51 @@
+# RCP281 - Ivan 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7406 Rainbow Dark Dragon
+7406 Rainbow Dark Dragon
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+6784 Elemental Hero Stratos
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+7491 Elemental Hero Prisma
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+4054 Sangan
+4597 Morphing Jar
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+6674 O - Oversoul
+6674 O - Oversoul
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+4812 Graceful Charity
+6782 Future Fusion
+6782 Future Fusion
+6782 Future Fusion
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+5114 Torrential Tribute
+4887 Mirror Force
+6356 Hero Signal
+6356 Hero Signal
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+7443 Rainbow Neos
+7443 Rainbow Neos
+7443 Rainbow Neos
+
+[side]  # 0 cards

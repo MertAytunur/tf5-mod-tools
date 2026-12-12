@@ -1,0 +1,48 @@
+# RCP303 - Hayden 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9179 Evigishki Soul Ogre
+9179 Evigishki Soul Ogre
+9178 Evigishki Mind Augus
+8648 Djinn Cursenchanter of Rituals
+8473 Djinn Presider of Rituals
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+9162 Gishki Ariel
+9162 Gishki Ariel
+9161 Gishki Chain
+9161 Gishki Chain
+9160 Gishki Marker
+9160 Gishki Marker
+9158 Gishki Abyss
+9158 Gishki Abyss
+9158 Gishki Abyss
+9159 Gishki Vanity
+9159 Gishki Vanity
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+5908 Salvage
+4803 Brain Control
+4910 Giant Trunade
+9182 Gishki Ceremonial Mirror
+9182 Gishki Ceremonial Mirror
+9182 Gishki Ceremonial Mirror
+9185 Ceremonial Mirror Meditation
+9185 Ceremonial Mirror Meditation
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP179 - Maki 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6376 Ocean Dragon Lord - Neo-Daedalus
+5895 Levia-Dragon - Daedalus
+5895 Levia-Dragon - Daedalus
+8474 Divine Grace - Northwemko
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+8643 Codarus
+8643 Codarus
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+4891 Heavy Storm
+8491 Ritual of Grace
+4909 Mystical Space Typhoon
+5908 Salvage
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+4803 Brain Control
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5232 Judgment of Anubis
+8366 Aegis of the Ocean Dragon Lord
+8366 Aegis of the Ocean Dragon Lord
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+8687 Forgotten Temple of the Deep
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

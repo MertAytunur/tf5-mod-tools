@@ -1,0 +1,48 @@
+# RCP187 - Yumi 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8520 Shield Worm
+8520 Shield Worm
+8520 Shield Worm
+8517 Warm Worm
+8517 Warm Worm
+8517 Warm Worm
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4054 Sangan
+6000 Marshmallon
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+4891 Heavy Storm
+7752 Book of Eclipse
+7752 Book of Eclipse
+7752 Book of Eclipse
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5431 Book of Taiyou
+5431 Book of Taiyou
+5431 Book of Taiyou
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

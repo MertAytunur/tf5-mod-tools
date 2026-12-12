@@ -1,0 +1,63 @@
+# RCP347 - Emma 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8106 Genex Army
+8106 Genex Army
+8546 Genex Ally Duradark
+8546 Genex Ally Duradark
+8546 Genex Ally Duradark
+8710 Genex Ally Bellflame
+8710 Genex Ally Bellflame
+8552 Genex Ally Volcannon
+8552 Genex Ally Volcannon
+7839 Genex Neutron
+7839 Genex Neutron
+7839 Genex Neutron
+7951 Genex Turbine
+8402 R-Genex Accelerator
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+8551 Genex Ally Changer
+8551 Genex Ally Changer
+8549 Genex Ally Remote
+7952 Genex Doctor
+8708 Genex Ally Chemistrer
+8708 Genex Ally Chemistrer
+8708 Genex Ally Chemistrer
+4891 Heavy Storm
+7256 Swing of Memories
+7256 Swing of Memories
+5498 Machine Duplication
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 15 cards
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+7971 Thermal Genex
+7971 Thermal Genex
+7971 Thermal Genex
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+8120 Windmill Genex
+8120 Windmill Genex
+8120 Windmill Genex
+8574 Genex Ally Triarm
+8574 Genex Ally Triarm
+8574 Genex Ally Triarm
+
+[side]  # 0 cards

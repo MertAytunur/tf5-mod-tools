@@ -1,0 +1,63 @@
+# RCP368 - Jack Atlas 13
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+8783 Archfiend Interceptor
+8783 Archfiend Interceptor
+8783 Archfiend Interceptor
+7871 Mad Archfiend
+7871 Mad Archfiend
+7871 Mad Archfiend
+9086 Lancer Archfiend
+9086 Lancer Archfiend
+9086 Lancer Archfiend
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+8786 Flare Resonator
+8786 Flare Resonator
+8010 Dark Tinker
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4817 Mind Control
+4803 Brain Control
+4310 Axe of Despair
+4310 Axe of Despair
+4910 Giant Trunade
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+4887 Mirror Force
+5796 Archfiend's Roar
+5796 Archfiend's Roar
+5796 Archfiend's Roar
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+9040 Dark Highlander
+9040 Dark Highlander
+9040 Dark Highlander
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

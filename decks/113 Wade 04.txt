@@ -1,0 +1,63 @@
+# RCP113 - Wade 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+8287 Darklord Asmodeus
+8288 Darklord Superbia
+8288 Darklord Superbia
+6689 Majestic Mech - Goryu
+7571 Athena
+7571 Athena
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+7574 Honest
+7574 Honest
+7574 Honest
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+7572 Hecatrice
+7572 Hecatrice
+7572 Hecatrice
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+4891 Heavy Storm
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+5217 Lightning Vortex
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

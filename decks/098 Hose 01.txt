@@ -1,0 +1,63 @@
+# RCP098 - Hose 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+7659 Kuraz the Light Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+4064 Kuriboh
+4064 Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6901 Instant Fusion
+6901 Instant Fusion
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+6636 The Flute of Summoning Kuriboh
+6636 The Flute of Summoning Kuriboh
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4803 Brain Control
+7381 Dark Calling
+7381 Dark Calling
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+6432 Miracle Fusion
+6432 Miracle Fusion
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+6535 Elemental Hero Steam Healer
+6535 Elemental Hero Steam Healer
+6657 Elemental Hero Mariner
+6657 Elemental Hero Mariner
+7736 Goyo Guardian
+
+[side]  # 0 cards

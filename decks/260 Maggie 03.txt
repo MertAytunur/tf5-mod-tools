@@ -1,0 +1,57 @@
+# RCP260 - Maggie 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5833 Chaos Sorcerer
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+6400 Summoner Monk
+5321 Mysterious Guard
+7534 Flamvell Magician
+7690 Frequency Magician
+7690 Frequency Magician
+8799 Magidog
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7592 Lyla, Lightsworn Sorceress
+5248 Kycoo the Ghost Destroyer
+8344 Solidarity
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5432 Book of Moon
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 9 cards
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

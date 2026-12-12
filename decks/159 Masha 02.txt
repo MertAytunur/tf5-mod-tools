@@ -1,0 +1,51 @@
+# RCP159 - Masha 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7210 Frost and Flame Dragon
+7210 Frost and Flame Dragon
+7094 Exploder Dragon
+6100 Horus the Black Flame Dragon LV8
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+8263 Snowman Eater
+8263 Snowman Eater
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7486 Skreech
+7486 Skreech
+4891 Heavy Storm
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+4803 Brain Control
+6433 Dragon's Mirror
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+5217 Lightning Vortex
+6133 Level Up!
+5675 My Body as a Shield
+6078 Return from the Different Dimension
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 3 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+
+[side]  # 0 cards

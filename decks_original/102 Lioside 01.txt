@@ -1,0 +1,48 @@
+# RCP102 - Lioside 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6308 Machina Force
+8692 Machina Fortress
+8692 Machina Fortress
+6390 Cyber Dragon
+6390 Cyber Dragon
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+6307 Commander Covington
+8693 Machina Gearframe
+8693 Machina Gearframe
+6304 Machina Sniper
+6302 Machina Soldier
+6302 Machina Soldier
+6303 Machina Defender
+6155 Red Gadget
+6155 Red Gadget
+8695 Scrap Recycler
+8695 Scrap Recycler
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5217 Lightning Vortex
+5129 Limiter Removal
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

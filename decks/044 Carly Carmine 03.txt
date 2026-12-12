@@ -1,0 +1,48 @@
+# RCP044 - Carly Carmine 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+8447 Fortune Lady Earth
+8446 Fortune Lady Dark
+8446 Fortune Lady Dark
+8449 Catoblepas and the Witch of Fate
+8449 Catoblepas and the Witch of Fate
+6400 Summoner Monk
+8445 Fortune Lady Water
+8445 Fortune Lady Water
+8444 Fortune Lady Wind
+8302 Fortune Lady Fire
+7728 Kinka-byo
+7728 Kinka-byo
+7413 Cyber Valley
+7413 Cyber Valley
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+5736 Different Dimension Gate
+5736 Different Dimension Gate
+4909 Mystical Space Typhoon
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8486 Fortune's Future
+8486 Fortune's Future
+8341 Future Visions
+8341 Future Visions
+8341 Future Visions
+8197 One for One
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5114 Torrential Tribute
+4887 Mirror Force
+8359 Slip of Fortune
+8359 Slip of Fortune
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

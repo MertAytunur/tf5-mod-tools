@@ -1,0 +1,65 @@
+# RCP046 - Mina Simington 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+8089 Tragoedia
+7599 Judgment Dragon
+7599 Judgment Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7574 Honest
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+4803 Brain Control
+5328 Reinforcement of the Army
+7625 Solar Recharge
+7625 Solar Recharge
+5127 Cold Wave
+6511 Pot of Avarice
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5993 Beckoning Light
+5993 Beckoning Light
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7371 Dark End Dragon
+7864 Avenging Knight Parshath
+7372 Light End Dragon
+8729 Genex Ally Triforce
+8333 Ancient Sacred Wyvern
+8605 Zeman the Ape King
+7900 Psychic Lifetrancer
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

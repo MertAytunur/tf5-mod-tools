@@ -1,0 +1,51 @@
+# RCP200 - Kaia 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5526 Spirit Reaper
+7424 Doomsday Horror
+4597 Morphing Jar
+6784 Elemental Hero Stratos
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6000 Marshmallon
+4891 Heavy Storm
+6951 Over Destiny
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6950 Destiny Draw
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+5114 Torrential Tribute
+4887 Mirror Force
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+6679 Destiny Signal
+6679 Destiny Signal
+
+[extra]  # 3 cards
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+
+[side]  # 0 cards

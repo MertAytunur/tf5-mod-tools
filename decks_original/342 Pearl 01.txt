@@ -1,0 +1,50 @@
+# RCP342 - Pearl 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+5249 Summoner of Illusions
+5249 Summoner of Illusions
+6000 Marshmallon
+4198 Key Mace
+4198 Key Mace
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+4401 Dancing Elf
+4401 Dancing Elf
+6018 Mokey Mokey
+6018 Mokey Mokey
+6018 Mokey Mokey
+6211 Mokey Mokey Smackdown
+6211 Mokey Mokey Smackdown
+8276 Coat of Justice
+8276 Coat of Justice
+5432 Book of Moon
+5432 Book of Moon
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+6060 Triangle Power
+6511 Pot of Avarice
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+8370 A Major Upset
+6072 Order to Smash
+6072 Order to Smash
+6912 Justi-Break
+6912 Justi-Break
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+4887 Mirror Force
+
+[extra]  # 2 cards
+6205 Mokey Mokey King
+6205 Mokey Mokey King
+
+[side]  # 0 cards

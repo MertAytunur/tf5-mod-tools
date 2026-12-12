@@ -1,0 +1,63 @@
+# RCP105 - Lioside 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6155 Red Gadget
+6155 Red Gadget
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8695 Scrap Recycler
+8695 Scrap Recycler
+8694 Machina Peacekeeper
+4891 Heavy Storm
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4909 Mystical Space Typhoon
+4343 Raigeki
+5905 Smashing Ground
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+5129 Limiter Removal
+5129 Limiter Removal
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+8763 Genex Ally Axel
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+9120 Karakuri Shogun mdl 00 "Burei"
+8574 Genex Ally Triarm
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

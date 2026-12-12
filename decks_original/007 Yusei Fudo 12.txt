@@ -1,0 +1,63 @@
+# RCP007 - Yusei Fudo 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8439 Quickdraw Synchron
+8954 Scrap Golem
+9101 Scrap Soldier
+9101 Scrap Soldier
+8735 Junk Blader
+8735 Junk Blader
+8950 Scrap Chimera
+8950 Scrap Chimera
+8952 Scrap Beast
+8952 Scrap Beast
+8746 Quick-Span Knight
+7687 Junk Synchron
+7687 Junk Synchron
+8951 Scrap Goblin
+8951 Scrap Goblin
+8953 Scrap Hunter
+8695 Scrap Recycler
+9102 Scrap Searcher
+8440 Level Eater
+8440 Level Eater
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7741 Junk Barrage
+8978 Scrapyard
+8978 Scrapyard
+9126 Scrap Lube
+9126 Scrap Lube
+8979 Scrapstorm
+8979 Scrapstorm
+8980 Scrap Sheen
+8977 Double Cyclone
+8977 Double Cyclone
+7988 Give and Take
+7988 Give and Take
+5396 Blast with Chain
+5396 Blast with Chain
+8859 Wild Tornado
+8859 Wild Tornado
+9001 Scrap Rage
+9150 Scrap Crash
+
+[extra]  # 15 cards
+9121 Scrap Twin Dragon
+9121 Scrap Twin Dragon
+9121 Scrap Twin Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+9194 Seven Swords Warrior
+9194 Seven Swords Warrior
+7733 Nitro Warrior
+8736 Lightning Warrior
+8736 Lightning Warrior
+7987 Armory Arm
+7987 Armory Arm
+
+[side]  # 0 cards

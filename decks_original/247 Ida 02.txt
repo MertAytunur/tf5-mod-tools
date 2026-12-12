@@ -1,0 +1,48 @@
+# RCP247 - Ida 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+6689 Majestic Mech - Goryu
+6689 Majestic Mech - Goryu
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6390 Cyber Dragon
+6390 Cyber Dragon
+7574 Honest
+7574 Honest
+7572 Hecatrice
+7572 Hecatrice
+7572 Hecatrice
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4663 Megamorph
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5993 Beckoning Light
+5918 Begone, Knave!
+5918 Begone, Knave!
+5918 Begone, Knave!
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

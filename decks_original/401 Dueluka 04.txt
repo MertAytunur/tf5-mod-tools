@@ -1,0 +1,48 @@
+# RCP401 - Dueluka 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+6558 Gorz the Emissary of Darkness
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7574 Honest
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7796 Aurkus, Lightsworn Druid
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5993 Beckoning Light
+5993 Beckoning Light
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

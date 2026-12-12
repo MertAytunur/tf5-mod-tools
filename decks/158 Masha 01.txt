@@ -1,0 +1,63 @@
+# RCP158 - Masha 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6100 Horus the Black Flame Dragon LV8
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7210 Frost and Flame Dragon
+7210 Frost and Flame Dragon
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+7486 Skreech
+7486 Skreech
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+8263 Snowman Eater
+8263 Snowman Eater
+7094 Exploder Dragon
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7689 Magna Drago
+7689 Magna Drago
+4891 Heavy Storm
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5345 Stamping Destruction
+5345 Stamping Destruction
+4803 Brain Control
+6433 Dragon's Mirror
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+6133 Level Up!
+6078 Return from the Different Dimension
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+8195 Trident Dragion
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+8262 Gungnir, Dragon of the Ice Barrier
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

@@ -1,0 +1,57 @@
+# RCP332 - Olivia 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7955 Medium of the Ice Barrier
+8726 General Gantala of the Ice Barrier
+8573 General Raiho of the Ice Barrier
+7954 Dai-sojo of the Ice Barrier
+8107 Pilgrim of the Ice Barrier
+8107 Pilgrim of the Ice Barrier
+8572 Sacred Spirit of the Ice Barrier
+8405 Spellbreaker of the Ice Barrier
+9110 Dance Princess of the Ice Barrier
+9110 Dance Princess of the Ice Barrier
+8250 Shock Troops of the Ice Barrier
+8250 Shock Troops of the Ice Barrier
+8570 Defender of the Ice Barrier
+8570 Defender of the Ice Barrier
+8570 Defender of the Ice Barrier
+8571 Warlock of the Ice Barrier
+8108 Geomancer of the Ice Barrier
+8108 Geomancer of the Ice Barrier
+8725 Secret Guards of the Ice Barrier
+7812 Reese the Ice Mistress
+7812 Reese the Ice Mistress
+8346 Water Hazard
+8346 Water Hazard
+8346 Water Hazard
+4933 Umiiruka
+4933 Umiiruka
+4891 Heavy Storm
+6137 Big Wave Small Wave
+4909 Mystical Space Typhoon
+5908 Salvage
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8832 Magic Triangle of the Ice Barrier
+8832 Magic Triangle of the Ice Barrier
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+5114 Torrential Tribute
+6440 Spiritual Water Art - Aoi
+4887 Mirror Force
+
+[extra]  # 9 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

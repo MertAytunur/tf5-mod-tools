@@ -1,0 +1,48 @@
+# RCP242 - Bright 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4742 Blast Sphere
+4742 Blast Sphere
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+4054 Sangan
+5661 Des Koala
+5661 Des Koala
+6000 Marshmallon
+4597 Morphing Jar
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+8993 Pot of Duality
+8993 Pot of Duality
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+4352 Ookazi
+4352 Ookazi
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5217 Lightning Vortex
+5114 Torrential Tribute
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+4887 Mirror Force
+4956 Ceasefire
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

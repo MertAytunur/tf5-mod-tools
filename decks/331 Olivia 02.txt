@@ -1,0 +1,51 @@
+# RCP331 - Olivia 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6424 Des Frog
+6424 Des Frog
+6604 Beelze Frog
+8809 Ronintoadin
+8809 Ronintoadin
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7602 Unifrog
+6426 Poison Draw Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+8145 Submarine Frog
+8145 Submarine Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+6425 T.A.D.P.O.L.E.
+6425 T.A.D.P.O.L.E.
+6603 Treeborn Frog
+6603 Treeborn Frog
+4933 Umiiruka
+8493 Moray of Greed
+8493 Moray of Greed
+5908 Salvage
+7627 Wetlands
+7627 Wetlands
+4818 Scapegoat
+5127 Cold Wave
+6435 Des Croaking
+6435 Des Croaking
+5537 Terraforming
+5537 Terraforming
+4354 Swords of Revealing Light
+5276 Fusion Gate
+7646 Froggy Forcefield
+7646 Froggy Forcefield
+7646 Froggy Forcefield
+8691 Inverse Universe
+
+[extra]  # 3 cards
+6614 D.3.S. Frog
+6614 D.3.S. Frog
+6614 D.3.S. Frog
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP145 - Simon 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5526 Spirit Reaper
+6000 Marshmallon
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP087 - yobi 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8439 Quickdraw Synchron
+8004 Turret Warrior
+8937 Stronghold Guardian
+8735 Junk Blader
+8005 Debris Dragon
+8006 Hyper Synchron
+8438 Max Warrior
+7841 Road Synchron
+8746 Quick-Span Knight
+7687 Junk Synchron
+7687 Junk Synchron
+8934 Dash Warrior
+8615 Drill Synchron
+8781 Card Breaker
+7688 Speed Warrior
+7700 Nitro Synchron
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7985 Fortress Warrior
+8436 Majestic Dragon
+8437 Stardust Xiaolong
+7870 Turbo Synchron
+7686 Sonic Chick
+7699 Turbo Booster
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+9122 Tuning
+9122 Tuning
+7739 Fighting Spirit
+8197 One for One
+7754 Graceful Revival
+7754 Graceful Revival
+8582 Scrubbed Raid
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+8838 Power Frame
+8838 Power Frame
+8215 Miracle Locus
+4989 Call of the Haunted
+7989 Limiter Overload
+
+[extra]  # 15 cards
+8475 Majestic Star Dragon
+8860 Junk Destroyer
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7679 Road Warrior
+8581 Junk Archer
+9194 Seven Swords Warrior
+7733 Nitro Warrior
+8736 Lightning Warrior
+7897 Turbo Warrior
+8652 Drill Warrior
+7696 Junk Warrior
+7696 Junk Warrior
+7987 Armory Arm
+
+[side]  # 0 cards

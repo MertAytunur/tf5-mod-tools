@@ -1,0 +1,48 @@
+# RCP131 - Mathew 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5768 Great Maju Garzett
+5768 Great Maju Garzett
+7514 Gaap the Divine Soldier
+7514 Gaap the Divine Soldier
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4932 Gaia Power
+4932 Gaia Power
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4663 Megamorph
+4909 Mystical Space Typhoon
+6130 Hammer Shot
+6130 Hammer Shot
+4354 Swords of Revealing Light
+5675 My Body as a Shield
+5675 My Body as a Shield
+4861 Solemn Judgment
+5627 Final Attack Orders
+5627 Final Attack Orders
+5627 Final Attack Orders
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

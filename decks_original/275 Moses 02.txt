@@ -1,0 +1,51 @@
+# RCP275 - Moses 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7833 Worm King
+8115 Worm Queen
+8115 Worm Queen
+8257 Worm Victory
+8257 Worm Victory
+7968 Worm Noble
+7831 Worm Illidan
+7545 Worm Cartaros
+7545 Worm Cartaros
+7545 Worm Cartaros
+8411 Worm Xex
+8411 Worm Xex
+8411 Worm Xex
+8412 Worm Yagan
+8412 Worm Yagan
+8412 Worm Yagan
+8116 Worm Rakuyeh
+8116 Worm Rakuyeh
+7832 Worm Jetelikpse
+7832 Worm Jetelikpse
+7966 Worm Linx
+7966 Worm Linx
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4354 Swords of Revealing Light
+8660 Viper's Rebirth
+8660 Viper's Rebirth
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+8831 Worm Call
+8831 Worm Call
+7167 Damage = Reptile
+7167 Damage = Reptile
+7167 Damage = Reptile
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+
+[extra]  # 3 cards
+8413 Worm Zero
+8413 Worm Zero
+8413 Worm Zero
+
+[side]  # 0 cards

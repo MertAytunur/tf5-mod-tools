@@ -1,0 +1,55 @@
+# RCP019 - Akiza Izinski 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+9062 Queen Angel of Roses
+9062 Queen Angel of Roses
+8792 Revival Rose
+8792 Revival Rose
+9060 Rose Witch
+9060 Rose Witch
+9060 Rose Witch
+8160 Hedge Guard
+8160 Hedge Guard
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7872 Wall of Ivy
+7872 Wall of Ivy
+7872 Wall of Ivy
+8161 Evil Thorn
+8161 Evil Thorn
+8161 Evil Thorn
+9095 Glow-Up Bulb
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+7904 Black Garden
+4861 Solemn Judgment
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+8074 Wall of Thorns
+8074 Wall of Thorns
+8074 Wall of Thorns
+8849 Blossom Bombardment
+7929 Pollinosis
+7929 Pollinosis
+7929 Pollinosis
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 7 cards
+7898 Black Rose Dragon
+8818 Splendid Rose
+8818 Splendid Rose
+8818 Splendid Rose
+7668 Queen of Thorns
+7668 Queen of Thorns
+7668 Queen of Thorns
+
+[side]  # 0 cards

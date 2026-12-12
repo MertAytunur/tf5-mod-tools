@@ -1,0 +1,51 @@
+# RCP201 - Kaia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6784 Elemental Hero Stratos
+7424 Doomsday Horror
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+4597 Morphing Jar
+7095 Destiny Hero - Disk Commander
+4891 Heavy Storm
+6951 Over Destiny
+6951 Over Destiny
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6950 Destiny Draw
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+6782 Future Fusion
+6782 Future Fusion
+5114 Torrential Tribute
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+6679 Destiny Signal
+6679 Destiny Signal
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+
+[side]  # 0 cards

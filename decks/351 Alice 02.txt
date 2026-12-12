@@ -1,0 +1,48 @@
+# RCP351 - Alice 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+3720 Fallen Paradise
+3720 Fallen Paradise
+4821 Card Destruction
+4910 Giant Trunade
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5530 Reasoning
+5217 Lightning Vortex
+5106 Mask of Restrict
+5106 Mask of Restrict
+5106 Mask of Restrict
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5134 Gravity Bind
+5114 Torrential Tribute
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+8688 Tuner's Scheme
+8688 Tuner's Scheme
+5990 Wall of Revealing Light
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP299 - Walter 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9100 Karakuri Bushi mdl 6318 "Muzanichiha"
+9100 Karakuri Bushi mdl 6318 "Muzanichiha"
+9100 Karakuri Bushi mdl 6318 "Muzanichiha"
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9099 Karakuri Ninja mdl 339 "Sazank"
+9099 Karakuri Ninja mdl 339 "Sazank"
+9099 Karakuri Ninja mdl 339 "Sazank"
+4054 Sangan
+4416 Karakuri Spider
+9097 Karakuri Merchant mdl 177 "Inashichi"
+9097 Karakuri Merchant mdl 177 "Inashichi"
+9097 Karakuri Merchant mdl 177 "Inashichi"
+5505 Enemy Controller
+5505 Enemy Controller
+9124 Golden Gearbox
+9124 Golden Gearbox
+9124 Golden Gearbox
+4891 Heavy Storm
+9125 Karakuri Anatomy
+4909 Mystical Space Typhoon
+9123 Karakuri Showdown Castle
+9123 Karakuri Showdown Castle
+9123 Karakuri Showdown Castle
+5129 Limiter Removal
+9148 Karakuri Trick House
+9148 Karakuri Trick House
+9148 Karakuri Trick House
+5114 Torrential Tribute
+9149 Karakuri Klock
+9149 Karakuri Klock
+5857 Zero Gravity
+5857 Zero Gravity
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+
+[side]  # 0 cards

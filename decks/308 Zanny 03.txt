@@ -1,0 +1,48 @@
+# RCP308 - Zanny 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7642 Arcana Call
+7588 Arcana Force XVIII - The Moon
+7590 Arcana Force EX - The Dark Ruler
+7344 Arcana Force EX - The Light Ruler
+7585 Arcana Force VI - The Lovers
+7585 Arcana Force VI - The Lovers
+7583 Arcana Force III - The Empress
+7583 Arcana Force III - The Empress
+7586 Arcana Force VII - The Chariot
+7586 Arcana Force VII - The Chariot
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7589 Arcana Force XXI - The World
+7584 Arcana Force IV - The Emperor
+7584 Arcana Force IV - The Emperor
+7587 Arcana Force XIV - Temperance
+7582 Arcana Force I - The Magician
+7582 Arcana Force I - The Magician
+7520 By Order of the Emperor
+4891 Heavy Storm
+7623 Cup of Ace
+7623 Cup of Ace
+7640 Reversal of Fate
+5114 Torrential Tribute
+4909 Mystical Space Typhoon
+7641 Tour of Doom
+4887 Mirror Force
+5391 Second Coin Toss
+5391 Second Coin Toss
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+7624 Light Barrier
+7624 Light Barrier
+4354 Swords of Revealing Light
+7651 Lucky Chance
+7651 Lucky Chance
+3734 Suit of Sword X
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

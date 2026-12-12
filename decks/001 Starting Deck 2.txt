@@ -1,0 +1,63 @@
+# RCP001 - Starting Deck 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+6821 Light and Darkness Dragon
+6156 Yellow Gadget
+5719 D.D. Warrior Lady
+7822 X-Saber Galahad
+5828 Chaosrider Gustaph
+6151 Green Gadget
+8174 Koa'ki Meiru Powerhand
+6001 Doomcaliber Knight
+6386 Steamroid
+5932 D.D. Assailant
+7608 Diskblade Rider
+5037 Slate Warrior
+9113 Anarchist Monk Ranshin
+7433 Black Veloci
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+5248 Kycoo the Ghost Destroyer
+6155 Red Gadget
+6695 Banisher of the Radiance
+7399 Burden of the Mighty
+8213 Forbidden Chalice
+5905 Smashing Ground
+5355 Shrink
+4835 Fissure
+6999 Twister
+4905 Rush Recklessly
+5217 Lightning Vortex
+4836 Trap Hole
+5914 Compulsory Evacuation Device
+5396 Blast with Chain
+4657 Kunai with Chain
+4988 Dust Tornado
+5544 Raigeki Break
+8223 Trap Stun
+8838 Power Frame
+6279 Phoenix Wing Wind Blast
+7349 Dark Bribe
+4664 Metalmorph
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 15 cards
+4725 Dokurorider
+4262 D.D. Warrior
+5016 King Tiger Wanghu
+7405 Fossil Dyna Pachycephalo
+5247 Jowgen the Spiritualist
+6707 Dimensional Fissure
+4705 Revival of Dokurorider
+5675 My Body as a Shield
+6446 D.D. Trap Hole
+7935 Giant Trap Hole
+9157 Dark Trap Hole
+8086 Treacherous Trap Hole
+5624 Adhesion Trap Hole
+6682 Macro Cosmos
+4691 Acid Trap Hole

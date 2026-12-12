@@ -1,0 +1,63 @@
+# RCP199 - Kaia 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7386 Grinder Golem
+7386 Grinder Golem
+7386 Grinder Golem
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6784 Elemental Hero Stratos
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5526 Spirit Reaper
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5560 Interdimensional Matter Transporter
+5560 Interdimensional Matter Transporter
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7371 Dark End Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

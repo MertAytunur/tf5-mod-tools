@@ -1,0 +1,63 @@
+# RCP388 - Ryusei 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8536 Guardian Eatos
+8536 Guardian Eatos
+8536 Guardian Eatos
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+8432 Evocator Chevalier
+8432 Evocator Chevalier
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6728 Elemental Hero Woodsman
+7058 Elemental Hero Voltic
+7058 Elemental Hero Voltic
+6672 E - Emergency Call
+6672 E - Emergency Call
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+5328 Reinforcement of the Army
+7445 Super Polymerization
+7445 Super Polymerization
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+7942 Parallel World Fusion
+7942 Parallel World Fusion
+4910 Giant Trunade
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+5217 Lightning Vortex
+
+[extra]  # 15 cards
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8129 Elemental Hero Absolute Zero
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+8122 Elemental Hero Gaia
+
+[side]  # 0 cards

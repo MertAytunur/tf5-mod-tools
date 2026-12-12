@@ -1,0 +1,60 @@
+# RCP175 - Lily 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7052 Gellenduo
+7052 Gellenduo
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+6693 Herald of Green Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+5271 Spirit Message "I"
+5274 Spirit Message "L"
+5272 Spirit Message "N"
+5273 Spirit Message "A"
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5224 Destiny Board
+5224 Destiny Board
+5224 Destiny Board
+
+[extra]  # 12 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

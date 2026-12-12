@@ -1,0 +1,49 @@
+# RCP092 - Mimicry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6770 Neo-Spacian Grand Mole
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+6390 Cyber Dragon
+6390 Cyber Dragon
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5505 Enemy Controller
+5505 Enemy Controller
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+5355 Shrink
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 1 cards
+7736 Goyo Guardian
+
+[side]  # 0 cards

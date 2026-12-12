@@ -1,0 +1,48 @@
+# RCP274 - Moses 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7184 Vennominaga the Deity of Poisonous Snakes
+7184 Vennominaga the Deity of Poisonous Snakes
+7522 Evil Dragon Ananta
+7522 Evil Dragon Ananta
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7181 Venom Boa
+7181 Venom Boa
+7194 Venom Cobra
+7194 Venom Cobra
+7182 Venom Serpent
+7182 Venom Serpent
+8698 Lion Alligator
+8698 Lion Alligator
+8471 Oshaleon
+8471 Oshaleon
+7180 Venom Snake
+7180 Venom Snake
+4909 Mystical Space Typhoon
+7166 Snake Rain
+7166 Snake Rain
+5537 Terraforming
+5537 Terraforming
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7189 Venom Shot
+7189 Venom Shot
+7164 Venom Swamp
+7164 Venom Swamp
+7169 Rise of the Snake Deity
+7169 Rise of the Snake Deity
+7168 Snake Deity's Command
+7168 Snake Deity's Command
+6582 Damage Condenser
+6582 Damage Condenser
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7227 Venom Burn
+7227 Venom Burn
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

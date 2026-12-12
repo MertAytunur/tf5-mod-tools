@@ -1,0 +1,48 @@
+# RCP134 - Enzo 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4054 Sangan
+6330 Guardian Statue
+6330 Guardian Statue
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+6322 Criosphinx
+6326 Grave Ohja
+6326 Grave Ohja
+6640 Exxod, Master of The Guard
+6770 Neo-Spacian Grand Mole
+6254 Golem Sentry
+6254 Golem Sentry
+6321 Hieracosphinx
+6321 Hieracosphinx
+6324 Megarock Dragon
+4597 Morphing Jar
+6331 Medusa Worm
+6331 Medusa Worm
+4915 Giant Rat
+4915 Giant Rat
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6908 Degenerate Circuit
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+6278 Threatening Roar
+5441 Curse of Royal
+7317 Release from Stone
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

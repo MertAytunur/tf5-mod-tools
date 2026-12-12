@@ -1,0 +1,48 @@
+# RCP295 - Bawnji 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6591 B.E.S. Covered Core
+6591 B.E.S. Covered Core
+6591 B.E.S. Covered Core
+6498 B.E.S. Tetran
+6498 B.E.S. Tetran
+6199 Big Core
+7678 B.E.S. Big Core MK-2
+7678 B.E.S. Big Core MK-2
+7678 B.E.S. Big Core MK-2
+8179 Brain Golem
+6419 B.E.S. Crystal Core
+3749 B.E.S. Assault Core
+3749 B.E.S. Assault Core
+3749 B.E.S. Assault Core
+6323 Moai Interceptor Cannons
+6323 Moai Interceptor Cannons
+7610 DUCKER Mobile Cannon
+7610 DUCKER Mobile Cannon
+7610 DUCKER Mobile Cannon
+6603 Treeborn Frog
+6603 Treeborn Frog
+4891 Heavy Storm
+5236 Foolish Burial
+4663 Megamorph
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+3750 Shield Recovery
+3750 Shield Recovery
+4803 Brain Control
+7389 Hand Destruction
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+5609 Dark Core
+5609 Dark Core
+6514 Boss Rush
+6514 Boss Rush
+6514 Boss Rush
+5129 Limiter Removal
+7010 The Transmigration Prophecy
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

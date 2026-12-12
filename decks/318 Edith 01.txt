@@ -1,0 +1,52 @@
+# RCP318 - Edith 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6244 Behemoth the King of All Animals
+6244 Behemoth the King of All Animals
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8964 Lock Cat
+8964 Lock Cat
+5667 Dark Cat with White Tail
+5667 Dark Cat with White Tail
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+6243 Catnipped Kitty
+8812 Key Mouse
+8812 Key Mouse
+5665 Cat's Ear Tribe
+5665 Cat's Ear Tribe
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+4932 Gaia Power
+4932 Gaia Power
+4909 Mystical Space Typhoon
+4818 Scapegoat
+8494 Spiritual Forest
+8494 Spiritual Forest
+5537 Terraforming
+5537 Terraforming
+4354 Swords of Revealing Light
+6274 The Big March of Animals
+6274 The Big March of Animals
+5217 Lightning Vortex
+5217 Lightning Vortex
+6281 Beast Soul Swap
+6281 Beast Soul Swap
+5544 Raigeki Break
+5544 Raigeki Break
+6439 Spiritual Earth Art - Kurogane
+8380 Berserking
+8380 Berserking
+
+[extra]  # 4 cards
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP011 - Jack Atlas 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8620 Power Invader
+7706 Big Piece Golem
+7706 Big Piece Golem
+8783 Archfiend Interceptor
+9085 Vice Berserker
+7705 Medium Piece Golem
+7705 Medium Piece Golem
+9090 Creation Resonator
+8787 Synchro Magnet
+7704 Small Piece Golem
+7708 Dark Resonator
+6044 King of the Swamp
+6044 King of the Swamp
+8786 Flare Resonator
+8784 Dread Dragon
+8784 Dread Dragon
+8436 Majestic Dragon
+8621 Dark Bug
+8617 Battle Fader
+8617 Battle Fader
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7570 Allure of Darkness
+4837 Polymerization
+4837 Polymerization
+8216 Crimson Fire
+5114 Torrential Tribute
+7924 Lineage of Destruction
+7922 Prideful Roar
+7922 Prideful Roar
+7923 Revival Gift
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+7732 Multiple Piece Golem
+7732 Multiple Piece Golem
+7732 Multiple Piece Golem
+8651 Majestic Red Dragon
+8651 Majestic Red Dragon
+8651 Majestic Red Dragon
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+
+[side]  # 0 cards

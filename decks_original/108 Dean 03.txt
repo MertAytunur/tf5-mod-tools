@@ -1,0 +1,63 @@
+# RCP108 - Dean 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+7284 Gladiator Beast Murmillo
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7482 Test Tiger
+7482 Test Tiger
+7482 Test Tiger
+6262 Rescue Cat
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7285 Gladiator Beast Bestiari
+4891 Heavy Storm
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+8051 Indomitable Gladiator Beast
+8051 Indomitable Gladiator Beast
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4803 Brain Control
+5328 Reinforcement of the Army
+4910 Giant Trunade
+5217 Lightning Vortex
+4861 Solemn Judgment
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5114 Torrential Tribute
+4887 Mirror Force
+4886 Waboku
+4886 Waboku
+
+[extra]  # 15 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+8260 Naturia Barkion
+8732 Trishula, Dragon of the Ice barrier
+7550 Flamvell Uruquizas
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7698 Colossal Fighter
+7736 Goyo Guardian
+7549 Mist Wurm
+7738 Thought Ruler Archfiend
+
+[side]  # 0 cards

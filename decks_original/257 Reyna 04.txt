@@ -1,0 +1,63 @@
+# RCP257 - Reyna 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+6390 Cyber Dragon
+6390 Cyber Dragon
+7574 Honest
+7574 Honest
+7574 Honest
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7359 Mezuki
+7359 Mezuki
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7849 Plaguespreader Zombie
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+5432 Book of Moon
+4812 Graceful Charity
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+8332 Archfiend Zombie-Skull
+8332 Archfiend Zombie-Skull
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

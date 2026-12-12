@@ -1,0 +1,61 @@
+# RCP373 - Wade 14
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7964 Ally of Justice Thunder Armor
+7540 Ally of Justice Clausolas
+7540 Ally of Justice Clausolas
+7540 Ally of Justice Clausolas
+7963 Ally of Justice Enemy Catcher
+7963 Ally of Justice Enemy Catcher
+7960 Ally Mind
+7960 Ally Mind
+7960 Ally Mind
+8407 Ally of Justice Omni-Weapon
+7827 Ally of Justice Unknown Crusher
+7827 Ally of Justice Unknown Crusher
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+8112 Ally of Justice Unlimiter
+8112 Ally of Justice Unlimiter
+7825 Ally Salvo
+7825 Ally Salvo
+7825 Ally Salvo
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+5919 DNA Transplant
+5919 DNA Transplant
+5919 DNA Transplant
+
+[extra]  # 13 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7736 Goyo Guardian
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

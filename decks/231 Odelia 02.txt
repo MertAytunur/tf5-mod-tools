@@ -1,0 +1,61 @@
+# RCP231 - Odelia 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7839 Genex Neutron
+7839 Genex Neutron
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+4582 Giant Scorpion of the Tundra
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4054 Sangan
+7718 Psychic Commander
+7718 Psychic Commander
+7718 Psychic Commander
+8098 Jurrac Monoloph
+8098 Jurrac Monoloph
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7742 Battle Tuned
+7742 Battle Tuned
+7742 Battle Tuned
+5162 Creature Swap
+5162 Creature Swap
+4663 Megamorph
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4817 Mind Control
+4803 Brain Control
+4354 Swords of Revealing Light
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+8583 Tuner's Barrier
+8583 Tuner's Barrier
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+
+[extra]  # 13 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

@@ -1,0 +1,54 @@
+# RCP010 - Jack Atlas 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8156 Strong Wind Dragon
+9084 Power Giant
+9084 Power Giant
+7991 Vice Dragon
+7991 Vice Dragon
+9087 Power Breaker
+7871 Mad Archfiend
+9086 Lancer Archfiend
+9090 Creation Resonator
+9090 Creation Resonator
+4054 Sangan
+8787 Synchro Magnet
+7708 Dark Resonator
+7708 Dark Resonator
+8785 Trust Guardian
+8786 Flare Resonator
+8786 Flare Resonator
+9091 Attack Gainer
+7707 Sinister Sprocket
+8621 Dark Bug
+8621 Dark Bug
+8617 Battle Fader
+8617 Battle Fader
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+8217 Tuner Capture
+5796 Archfiend's Roar
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7922 Prideful Roar
+7922 Prideful Roar
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 6 cards
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+
+[side]  # 0 cards

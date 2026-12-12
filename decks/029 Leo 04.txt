@@ -1,0 +1,63 @@
+# RCP029 - Leo 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+8016 Morphtronic Slingen
+8016 Morphtronic Slingen
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+8946 Trident Warrior
+8946 Trident Warrior
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8015 Morphtronic Boarden
+8015 Morphtronic Boarden
+8166 Morphtronic Remoten
+8166 Morphtronic Remoten
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+8204 Junk Box
+8204 Junk Box
+7750 Unstable Evolution
+8205 Double Tool C&D
+8205 Double Tool C&D
+8205 Double Tool C&D
+5212 United We Stand
+5212 United We Stand
+4910 Giant Trunade
+5129 Limiter Removal
+8197 One for One
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+8333 Ancient Sacred Wyvern
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7987 Armory Arm
+
+[side]  # 0 cards

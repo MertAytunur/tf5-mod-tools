@@ -1,0 +1,48 @@
+# RCP211 - Nataly 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4773 Blue-Eyes Toon Dragon
+8526 Card Guard
+8526 Card Guard
+4054 Sangan
+5477 Toon Cannon Soldier
+5477 Toon Cannon Soldier
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+6000 Marshmallon
+5475 Toon Masked Sorcerer
+5475 Toon Masked Sorcerer
+5475 Toon Masked Sorcerer
+5476 Toon Gemini Elf
+5476 Toon Gemini Elf
+5476 Toon Gemini Elf
+5450 Toon Dark Magician Girl
+5450 Toon Dark Magician Girl
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5752 Magical Dimension
+5752 Magical Dimension
+3789 Toon Kingdom
+3789 Toon Kingdom
+3789 Toon Kingdom
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5350 Emergency Provisions
+5350 Emergency Provisions
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5473 Toon Defense
+5473 Toon Defense
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

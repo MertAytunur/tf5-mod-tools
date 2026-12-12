@@ -1,0 +1,63 @@
+# RCP065 - Sherry LeBlanc 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+7674 Herald of Perfection
+7674 Herald of Perfection
+7674 Herald of Perfection
+7560 Tethys, Goddess of Light
+7574 Honest
+7574 Honest
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+7572 Hecatrice
+7572 Hecatrice
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6693 Herald of Green Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+4891 Heavy Storm
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+8834 Dawn of the Herald
+8834 Dawn of the Herald
+8834 Dawn of the Herald
+4910 Giant Trunade
+4861 Solemn Judgment
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8916 Vylon Sigma
+8916 Vylon Sigma
+8916 Vylon Sigma
+9188 Vylon Delta
+9188 Vylon Delta
+9188 Vylon Delta
+
+[side]  # 0 cards

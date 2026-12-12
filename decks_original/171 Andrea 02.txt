@@ -1,0 +1,48 @@
+# RCP171 - Andrea 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6777 Ultimate Tyranno
+7802 Super-Ancient Dinobeast
+6816 Super Conductor Tyranno
+5889 Black Tyranno
+5887 Dark Driceratops
+7108 Destroyersaurus
+7108 Destroyersaurus
+7108 Destroyersaurus
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6776 Black Stego
+6776 Black Stego
+5256 Gilasaurus
+5256 Gilasaurus
+5256 Gilasaurus
+4891 Heavy Storm
+8352 Fossil Dig
+8352 Fossil Dig
+4909 Mystical Space Typhoon
+6823 Jurassic World
+6823 Jurassic World
+5127 Cold Wave
+6819 Big Evolution Pill
+7519 D.D.R. - Different Dimension Reincarnation
+6822 Tail Swipe
+4905 Rush Recklessly
+4905 Rush Recklessly
+5669 Big Bang Shot
+5669 Big Bang Shot
+6078 Return from the Different Dimension
+6811 Fossil Excavation
+6811 Fossil Excavation
+5114 Torrential Tribute
+5264 Skull Lair
+6818 Survival Instinct
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

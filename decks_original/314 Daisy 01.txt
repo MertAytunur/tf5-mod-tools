@@ -1,0 +1,58 @@
+# RCP314 - Daisy 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9046 Dragunity Arma - Laevateinn
+9047 Dragunity Arma - Mistilteinn
+9047 Dragunity Arma - Mistilteinn
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+8388 Dragunity Dux
+8388 Dragunity Dux
+8559 Dragunity Militum
+8559 Dragunity Militum
+8718 Dragunity Pilum
+8718 Dragunity Pilum
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+8389 Dragunity Legionnaire
+8389 Dragunity Legionnaire
+9048 Dragunity Aklys
+9048 Dragunity Aklys
+8562 Dragunity Javelin
+8562 Dragunity Javelin
+8392 Dragunity Phalanx
+8392 Dragunity Phalanx
+5343 A Wingbeat of Giant Dragon
+5343 A Wingbeat of Giant Dragon
+5345 Stamping Destruction
+5345 Stamping Destruction
+4935 Rising Air Current
+4935 Rising Air Current
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+4354 Swords of Revealing Light
+9050 Dragon Mastery
+9050 Dragon Mastery
+9049 Dragon Ravine
+9049 Dragon Ravine
+6709 Icarus Attack
+6709 Icarus Attack
+5348 Burst Breath
+5348 Burst Breath
+5347 Dragon's Rage
+
+[extra]  # 10 cards
+8731 Dragunity Knight - Barcha
+8731 Dragunity Knight - Barcha
+8576 Dragunity Knight - Trident
+8576 Dragunity Knight - Trident
+8427 Dragunity Knight - Gae Dearg
+8427 Dragunity Knight - Gae Dearg
+8414 Dragunity Knight - Gae Bulg
+8414 Dragunity Knight - Gae Bulg
+8548 Dragunity Knight - Vajrayana
+8548 Dragunity Knight - Vajrayana
+
+[side]  # 0 cards

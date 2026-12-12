@@ -1,0 +1,57 @@
+# RCP392 - King Jyaku 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8091 Stardust Dragon/Assault Mode
+8007 Red Dragon Archfiend/Assault Mode
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+8022 Assault Beast
+8022 Assault Beast
+8022 Assault Beast
+7178 Necro Gardna
+7178 Necro Gardna
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+7747 Emergency Teleport
+7747 Emergency Teleport
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7570 Allure of Darkness
+5217 Lightning Vortex
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+
+[extra]  # 9 cards
+7698 Colossal Fighter
+7734 Stardust Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

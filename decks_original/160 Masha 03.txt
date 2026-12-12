@@ -1,0 +1,63 @@
+# RCP160 - Masha 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+6100 Horus the Black Flame Dragon LV8
+7978 Genesis Dragon
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+7567 Prime Material Dragon
+8420 Golem Dragon
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7094 Exploder Dragon
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7689 Magna Drago
+7689 Magna Drago
+4891 Heavy Storm
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+7519 D.D.R. - Different Dimension Reincarnation
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+5217 Lightning Vortex
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+8195 Trident Dragion
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7372 Light End Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

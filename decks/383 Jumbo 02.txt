@@ -1,0 +1,51 @@
+# RCP383 - Jumbo 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6696 Voltanis the Adjudicator
+7112 Sky Scourge Enrise
+7112 Sky Scourge Enrise
+6410 Van'Dalgyon the Dark Dragon Lord
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7560 Tethys, Goddess of Light
+7560 Tethys, Goddess of Light
+7560 Tethys, Goddess of Light
+7574 Honest
+7574 Honest
+7574 Honest
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+4054 Sangan
+6000 Marshmallon
+4597 Morphing Jar
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+6712 Forced Back
+6712 Forced Back
+4864 Horn of Heaven
+4864 Horn of Heaven
+4864 Horn of Heaven
+6918 Black Horn of Heaven
+6918 Black Horn of Heaven
+6711 Synthetic Seraphim
+6711 Synthetic Seraphim
+6711 Synthetic Seraphim
+6217 Divine Wrath
+6217 Divine Wrath
+6217 Divine Wrath
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

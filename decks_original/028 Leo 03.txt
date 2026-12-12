@@ -1,0 +1,63 @@
+# RCP028 - Leo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8167 Morphtronic Videon
+8167 Morphtronic Videon
+8167 Morphtronic Videon
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8015 Morphtronic Boarden
+8015 Morphtronic Boarden
+8015 Morphtronic Boarden
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+4663 Megamorph
+4909 Mystical Space Typhoon
+8204 Junk Box
+8204 Junk Box
+7750 Unstable Evolution
+7750 Unstable Evolution
+8205 Double Tool C&D
+8205 Double Tool C&D
+8205 Double Tool C&D
+5212 United We Stand
+5212 United We Stand
+7906 Morphtronic Accelerator
+7906 Morphtronic Accelerator
+8045 Morphtronic Map
+8045 Morphtronic Map
+8045 Morphtronic Map
+4910 Giant Trunade
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+8851 Power Break
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

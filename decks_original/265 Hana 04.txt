@@ -1,0 +1,63 @@
+# RCP265 - Hana 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8527 Flamvell Commando
+8707 Neo Flamvell Sabre
+8707 Neo Flamvell Sabre
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+8705 Neo Flamvell Shaman
+8705 Neo Flamvell Shaman
+7819 Flamvell Archer
+8703 Neo Flamvell Origin
+8703 Neo Flamvell Origin
+7818 Flamvell Poun
+7818 Flamvell Poun
+7818 Flamvell Poun
+7959 Flamvell Baby
+4891 Heavy Storm
+4911 Painful Choice
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+4803 Brain Control
+4821 Card Destruction
+4812 Graceful Charity
+4905 Rush Recklessly
+4905 Rush Recklessly
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+8368 Flamvell Counter
+8368 Flamvell Counter
+8368 Flamvell Counter
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

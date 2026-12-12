@@ -1,0 +1,63 @@
+# RCP053 - Tetsu Trudge 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6784 Elemental Hero Stratos
+8372 Koa'ki Meiru War Arms
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+7687 Junk Synchron
+7687 Junk Synchron
+7178 Necro Gardna
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+7093 Spell Striker
+7093 Spell Striker
+8170 Torapart
+8170 Torapart
+8170 Torapart
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+8860 Junk Destroyer
+7551 X-Saber Urbellum
+8581 Junk Archer
+8736 Lightning Warrior
+8736 Lightning Warrior
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7696 Junk Warrior
+7696 Junk Warrior
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP020 - Akiza Izinski 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7893 Tytannial, Princess of Camellias
+7893 Tytannial, Princess of Camellias
+7427 Gigaplant
+7427 Gigaplant
+7666 Gigantic Cephalotus
+7666 Gigantic Cephalotus
+7666 Gigantic Cephalotus
+7143 Botanical Lion
+7143 Botanical Lion
+7143 Botanical Lion
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+6654 Dandylion
+6654 Dandylion
+8102 Naturia Rosewhip
+8102 Naturia Rosewhip
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+9095 Glow-Up Bulb
+4909 Mystical Space Typhoon
+8435 Supervise
+8435 Supervise
+8435 Supervise
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+7903 Mark of the Rose
+7903 Mark of the Rose
+7903 Mark of the Rose
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8218 Overdoom Line
+8218 Overdoom Line
+5114 Torrential Tribute
+4887 Mirror Force
+8074 Wall of Thorns
+8074 Wall of Thorns
+8074 Wall of Thorns
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7698 Colossal Fighter
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+7898 Black Rose Dragon
+8818 Splendid Rose
+8818 Splendid Rose
+8818 Splendid Rose
+7548 Brionac, Dragon of the Ice Barrier
+7668 Queen of Thorns
+7668 Queen of Thorns
+7668 Queen of Thorns
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

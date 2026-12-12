@@ -1,0 +1,48 @@
+# RCP309 - Zanny 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+8089 Tragoedia
+8089 Tragoedia
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+6558 Gorz the Emissary of Darkness
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+8440 Level Eater
+8440 Level Eater
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+7624 Light Barrier
+7624 Light Barrier
+7624 Light Barrier
+4354 Swords of Revealing Light
+7570 Allure of Darkness
+7640 Reversal of Fate
+7640 Reversal of Fate
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

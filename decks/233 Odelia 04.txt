@@ -1,0 +1,63 @@
+# RCP233 - Odelia 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7718 Psychic Commander
+7718 Psychic Commander
+8098 Jurrac Monoloph
+8098 Jurrac Monoloph
+8011 Blackwing - Gale the Whirlwind
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+7742 Battle Tuned
+7742 Battle Tuned
+7742 Battle Tuned
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+7747 Emergency Teleport
+4898 Snatch Steal
+4860 Change of Heart
+4860 Change of Heart
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+4817 Mind Control
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

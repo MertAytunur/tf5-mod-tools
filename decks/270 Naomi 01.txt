@@ -1,0 +1,50 @@
+# RCP270 - Naomi 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+7598 Gragonith, Lightsworn Dragon
+7598 Gragonith, Lightsworn Dragon
+8596 Rinyan, Lightsworn Rogue
+8596 Rinyan, Lightsworn Rogue
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+8595 Shire, Lightsworn Spirit
+8595 Shire, Lightsworn Spirit
+7594 Lumina, Lightsworn Summoner
+7723 Jenis, Lightsworn Mender
+7723 Jenis, Lightsworn Mender
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4891 Heavy Storm
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+7626 Realm of Light
+7626 Realm of Light
+7625 Solar Recharge
+7625 Solar Recharge
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+5217 Lightning Vortex
+5217 Lightning Vortex
+7749 Lightsworn Sabre
+7749 Lightsworn Sabre
+5114 Torrential Tribute
+4887 Mirror Force
+7644 Glorious Illusion
+7644 Glorious Illusion
+7803 Vanquishing Light
+7803 Vanquishing Light
+7764 Lightsworn Barrier
+7764 Lightsworn Barrier
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

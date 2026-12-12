@@ -1,0 +1,54 @@
+# RCP208 - Maci 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6735 Expressroid
+6735 Expressroid
+6735 Expressroid
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6741 Stealthroid
+6743 Truckroid
+6743 Truckroid
+6743 Truckroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6939 Card Trooper
+3762 Kiteroid
+3762 Kiteroid
+4891 Heavy Storm
+4932 Gaia Power
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+6748 Vehicroid Connection Zone
+6748 Vehicroid Connection Zone
+6748 Vehicroid Connection Zone
+5350 Emergency Provisions
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+
+[extra]  # 6 cards
+6835 Super Vehicroid - Stealth Union
+6835 Super Vehicroid - Stealth Union
+6835 Super Vehicroid - Stealth Union
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+
+[side]  # 0 cards

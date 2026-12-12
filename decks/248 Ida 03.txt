@@ -1,0 +1,48 @@
+# RCP248 - Ida 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+4108 Mask of Darkness
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+7790 Beast Machine King Barbaros Ür
+7790 Beast Machine King Barbaros Ür
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+4891 Heavy Storm
+4663 Megamorph
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4861 Solemn Judgment
+8357 Imperial Custom
+8357 Imperial Custom
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5740 Skill Drain
+5740 Skill Drain
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

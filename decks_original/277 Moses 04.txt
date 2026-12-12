@@ -1,0 +1,48 @@
+# RCP277 - Moses 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7184 Vennominaga the Deity of Poisonous Snakes
+7184 Vennominaga the Deity of Poisonous Snakes
+7522 Evil Dragon Ananta
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7181 Venom Boa
+7181 Venom Boa
+7181 Venom Boa
+7194 Venom Cobra
+7194 Venom Cobra
+7194 Venom Cobra
+7182 Venom Serpent
+7182 Venom Serpent
+7182 Venom Serpent
+7180 Venom Snake
+7180 Venom Snake
+7180 Venom Snake
+4911 Painful Choice
+4911 Painful Choice
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7166 Snake Rain
+5537 Terraforming
+8660 Viper's Rebirth
+8660 Viper's Rebirth
+7189 Venom Shot
+7164 Venom Swamp
+7164 Venom Swamp
+5114 Torrential Tribute
+7169 Rise of the Snake Deity
+7169 Rise of the Snake Deity
+7168 Snake Deity's Command
+7168 Snake Deity's Command
+4887 Mirror Force
+7167 Damage = Reptile
+6582 Damage Condenser
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

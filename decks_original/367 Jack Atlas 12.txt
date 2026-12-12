@@ -1,0 +1,57 @@
+# RCP367 - Jack Atlas 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7991 Vice Dragon
+7991 Vice Dragon
+7706 Big Piece Golem
+7706 Big Piece Golem
+9012 Dust Lord Ash Gash
+9012 Dust Lord Ash Gash
+8008 Trap Eater
+7871 Mad Archfiend
+7871 Mad Archfiend
+7871 Mad Archfiend
+7705 Medium Piece Golem
+7705 Medium Piece Golem
+7704 Small Piece Golem
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+6044 King of the Swamp
+6044 King of the Swamp
+8989 Pestilence
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+9136 Cursed Bill
+4910 Giant Trunade
+9134 Darkworld Shackles
+4837 Polymerization
+4837 Polymerization
+8990 Cursed Armaments
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+8216 Crimson Fire
+7758 Synchro Deflector
+7757 Spacegate
+8217 Tuner Capture
+8063 Nightmare Archfiends
+8062 Half or Nothing
+7924 Lineage of Destruction
+7922 Prideful Roar
+7923 Revival Gift
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+7732 Multiple Piece Golem
+7732 Multiple Piece Golem
+7732 Multiple Piece Golem
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+7735 Red Dragon Archfiend
+9040 Dark Highlander
+9040 Dark Highlander
+9040 Dark Highlander
+
+[side]  # 0 cards

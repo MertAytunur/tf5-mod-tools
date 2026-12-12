@@ -1,0 +1,57 @@
+# RCP031 - Leo 12
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8957 Wattpheasant
+8957 Wattpheasant
+8801 Wattgiraffe
+8801 Wattgiraffe
+4051 Oscillo Hero #2
+9103 Wattkiwi
+9103 Wattkiwi
+9106 Wattsquirrel
+9106 Wattsquirrel
+8803 Wattwoodpecker
+8803 Wattwoodpecker
+8802 Wattfox
+8802 Wattfox
+8956 Wattlemur
+9105 Wattdragonfly
+9105 Wattdragonfly
+8955 Wattbetta
+9104 Watthopper
+9104 Watthopper
+9128 Wattjustment
+9127 Wattcastle
+8981 Wattcine
+8981 Wattcine
+8829 Wattcube
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+9151 Wattkeeper
+9151 Wattkeeper
+9002 Wattcannon
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5990 Wall of Revealing Light
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8975 Wattchimera
+
+[side]  # 0 cards

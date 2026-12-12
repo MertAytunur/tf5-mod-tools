@@ -1,0 +1,59 @@
+# RCP106 - Dean 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7480 Gladiator Beast Octavius
+7282 Gladiator Beast Alexander
+7283 Gladiator Beast Spartacus
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7287 Gladiator Beast Hoplomus
+7287 Gladiator Beast Hoplomus
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7284 Gladiator Beast Murmillo
+7482 Test Tiger
+7482 Test Tiger
+7311 Gladiator Beast's Respite
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+8051 Indomitable Gladiator Beast
+8051 Indomitable Gladiator Beast
+7459 Gladiator Beast's Battle Archfiend Shield
+7459 Gladiator Beast's Battle Archfiend Shield
+7308 Gladiator Beast's Battle Halberd
+7308 Gladiator Beast's Battle Halberd
+7310 Gladiator Beast's Battle Manica
+7312 Gladiator's Return
+7312 Gladiator's Return
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+5217 Lightning Vortex
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+4887 Mirror Force
+7483 Defensive Tactics
+7483 Defensive Tactics
+
+[extra]  # 11 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7302 Gladiator Beast Gaiodiaz
+7302 Gladiator Beast Gaiodiaz
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7549 Mist Wurm
+7698 Colossal Fighter
+7551 X-Saber Urbellum
+7736 Goyo Guardian
+7550 Flamvell Uruquizas
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP259 - Maggie 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4041 Dark Magician
+4041 Dark Magician
+4983 Buster Blader
+6530 Dark Eradicator Warlock
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5648 Skilled White Magician
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+5651 Old Vindictive Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4891 Heavy Storm
+7256 Swing of Memories
+4909 Mystical Space Typhoon
+5166 Thousand Knives
+5166 Thousand Knives
+5212 United We Stand
+5212 United We Stand
+5752 Magical Dimension
+5752 Magical Dimension
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6057 Dark Magic Attack
+4837 Polymerization
+4837 Polymerization
+5673 Emblem of Dragon Destroyer
+4822 Black Magic Revival Casket
+4822 Black Magic Revival Casket
+7013 Birthright
+6168 Magician's Circle
+5124 Magic Cylinder
+
+[extra]  # 3 cards
+5628 Dark Paladin
+5628 Dark Paladin
+5628 Dark Paladin
+
+[side]  # 0 cards

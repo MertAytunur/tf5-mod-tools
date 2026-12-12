@@ -1,0 +1,63 @@
+# RCP241 - Rayna 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8132 Endymion, the Master Magician
+8132 Endymion, the Master Magician
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7718 Psychic Commander
+7716 Krebons
+7716 Krebons
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7690 Frequency Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4434 Magician of Faith
+4891 Heavy Storm
+7747 Emergency Teleport
+7747 Emergency Teleport
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+4861 Solemn Judgment
+5114 Torrential Tribute
+7349 Dark Bribe
+7349 Dark Bribe
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+7900 Psychic Lifetrancer
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

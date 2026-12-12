@@ -1,0 +1,63 @@
+# RCP110 - Wade 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7347 Splendid Venus
+6696 Voltanis the Adjudicator
+7674 Herald of Perfection
+7674 Herald of Perfection
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7052 Gellenduo
+7052 Gellenduo
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6000 Marshmallon
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8834 Dawn of the Herald
+8834 Dawn of the Herald
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+6712 Forced Back
+6712 Forced Back
+7473 Drastic Drop Off
+7473 Drastic Drop Off
+4804 Negate Attack
+4804 Negate Attack
+6217 Divine Wrath
+6217 Divine Wrath
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+8819 Chaos Goddess
+8819 Chaos Goddess
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7372 Light End Dragon
+7372 Light End Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8916 Vylon Sigma
+8916 Vylon Sigma
+9188 Vylon Delta
+9188 Vylon Delta
+7736 Goyo Guardian
+
+[side]  # 0 cards

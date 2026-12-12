@@ -1,0 +1,65 @@
+# RCP387 - Ryusei 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+7838 Sphere of Chaos
+7838 Sphere of Chaos
+7837 Chaos-End Master
+7837 Chaos-End Master
+5318 Marauding Captain
+5318 Marauding Captain
+7703 Shield Warrior
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+6000 Marshmallon
+7990 Shield Wing
+7990 Shield Wing
+7688 Speed Warrior
+7688 Speed Warrior
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+5127 Cold Wave
+5212 United We Stand
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+5217 Lightning Vortex
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 14 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7696 Junk Warrior
+7696 Junk Warrior
+7696 Junk Warrior
+
+[side]  # 0 cards

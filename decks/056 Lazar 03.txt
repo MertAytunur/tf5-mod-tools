@@ -1,0 +1,48 @@
+# RCP056 - Lazar 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4101 Crass Clown
+4101 Crass Clown
+4126 Dream Clown
+4126 Dream Clown
+5307 Ryu-Kishin Clown
+3703 Jester Queen
+3703 Jester Queen
+8300 Jester Confit
+8300 Jester Confit
+8300 Jester Confit
+8299 Jester Lord
+8299 Jester Lord
+8299 Jester Lord
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4861 Solemn Judgment
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5134 Gravity Bind
+5114 Torrential Tribute
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+4887 Mirror Force
+3708 Tuning Barrier
+3708 Tuning Barrier
+5990 Wall of Revealing Light
+8358 Discord
+8358 Discord
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP296 - Bawnji 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5140 Gradius
+5140 Gradius
+7574 Honest
+7574 Honest
+7843 Jade Knight
+7843 Jade Knight
+7843 Jade Knight
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+8806 Delta Tri
+6684 Victory Viper XX03
+6684 Victory Viper XX03
+6684 Victory Viper XX03
+8330 Falchionβ
+8330 Falchionβ
+8470 Lord British Space Fighter
+8470 Lord British Space Fighter
+8807 Trigon
+5372 Gradius' Option
+5372 Gradius' Option
+5372 Gradius' Option
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+5212 United We Stand
+5212 United We Stand
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+6706 Power Capsule
+6706 Power Capsule
+6706 Power Capsule
+4354 Swords of Revealing Light
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

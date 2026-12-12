@@ -1,0 +1,55 @@
+# RCP330 - Olivia 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8570 Defender of the Ice Barrier
+8570 Defender of the Ice Barrier
+8809 Ronintoadin
+8809 Ronintoadin
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7602 Unifrog
+8725 Secret Guards of the Ice Barrier
+8725 Secret Guards of the Ice Barrier
+7529 Cryomancer of the Ice Barrier
+7529 Cryomancer of the Ice Barrier
+8252 Dewdark of the Ice Barrier
+8252 Dewdark of the Ice Barrier
+7788 Dupe Frog
+7788 Dupe Frog
+7601 Substitoad
+7601 Substitoad
+6603 Treeborn Frog
+6603 Treeborn Frog
+4891 Heavy Storm
+5908 Salvage
+5908 Salvage
+7627 Wetlands
+7627 Wetlands
+4818 Scapegoat
+5127 Cold Wave
+6435 Des Croaking
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+6054 Level Limit - Area B
+5134 Gravity Bind
+5990 Wall of Revealing Light
+7646 Froggy Forcefield
+4886 Waboku
+4886 Waboku
+
+[extra]  # 7 cards
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

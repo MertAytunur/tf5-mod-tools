@@ -1,0 +1,48 @@
+# RCP122 - Bivin 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8269 Skull Flame
+4095 Catapult Turtle
+4095 Catapult Turtle
+7203 King Pyron
+7203 King Pyron
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5411 Gora Turtle
+5411 Gora Turtle
+5526 Spirit Reaper
+8270 Burning Skull Head
+8270 Burning Skull Head
+4108 Mask of Darkness
+4108 Mask of Darkness
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5162 Creature Swap
+5162 Creature Swap
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5107 Mask of the Accursed
+5107 Mask of the Accursed
+4803 Brain Control
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+9157 Dark Trap Hole
+9157 Dark Trap Hole
+5134 Gravity Bind
+5210 Jar of Greed
+5210 Jar of Greed
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

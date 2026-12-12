@@ -1,0 +1,59 @@
+# RCP047 - Mina Simington 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6534 Queen of Fate - Eternia
+6534 Queen of Fate - Eternia
+7571 Athena
+7571 Athena
+7560 Tethys, Goddess of Light
+7560 Tethys, Goddess of Light
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+6000 Marshmallon
+4204 Happy Lover
+4204 Happy Lover
+4204 Happy Lover
+4198 Key Mace
+4198 Key Mace
+4198 Key Mace
+6018 Mokey Mokey
+6018 Mokey Mokey
+6018 Mokey Mokey
+7049 Freya, Spirit of Victory
+7049 Freya, Spirit of Victory
+7661 Hanewata
+7661 Hanewata
+4891 Heavy Storm
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+4887 Mirror Force
+6520 The League of Uniform Nomenclature
+6520 The League of Uniform Nomenclature
+4989 Call of the Haunted
+
+[extra]  # 11 cards
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

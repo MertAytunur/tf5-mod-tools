@@ -1,0 +1,63 @@
+# RCP336 - Nadine 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+6879 Snipe Hunter
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+8093 Fabled Grimro
+8093 Fabled Grimro
+8093 Fabled Grimro
+8095 Fabled Kushano
+8393 Fabled Dyf
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8237 Fabled Miztoji
+7894 Fabled Raven
+7894 Fabled Raven
+7894 Fabled Raven
+4597 Morphing Jar
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+6512 Dark World Lightning
+6512 Dark World Lightning
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+4821 Card Destruction
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5993 Beckoning Light
+7465 Hate Buster
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8415 Fabled Ragin
+8415 Fabled Ragin
+8415 Fabled Ragin
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

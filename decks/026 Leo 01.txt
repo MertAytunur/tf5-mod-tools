@@ -1,0 +1,50 @@
+# RCP026 - Leo 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8016 Morphtronic Slingen
+8016 Morphtronic Slingen
+8167 Morphtronic Videon
+8167 Morphtronic Videon
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8015 Morphtronic Boarden
+8015 Morphtronic Boarden
+8166 Morphtronic Remoten
+8166 Morphtronic Remoten
+7882 Gadget Driver
+7882 Gadget Driver
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+4909 Mystical Space Typhoon
+8204 Junk Box
+8204 Junk Box
+3639 Central Shield
+8205 Double Tool C&D
+8205 Double Tool C&D
+7906 Morphtronic Accelerator
+7906 Morphtronic Accelerator
+8045 Morphtronic Map
+8045 Morphtronic Map
+4910 Giant Trunade
+3638 Power Converter
+8664 Power Pickaxe
+4354 Swords of Revealing Light
+8663 Break! Draw!
+3640 Pain to Power
+8662 Rocket Pilder
+8224 Morphtronic Bind
+8224 Morphtronic Bind
+8851 Power Break
+8851 Power Break
+4989 Call of the Haunted
+
+[extra]  # 2 cards
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+
+[side]  # 0 cards

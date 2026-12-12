@@ -1,0 +1,63 @@
+# RCP264 - Hana 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8527 Flamvell Commando
+8707 Neo Flamvell Sabre
+8707 Neo Flamvell Sabre
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+7592 Lyla, Lightsworn Sorceress
+8705 Neo Flamvell Shaman
+8705 Neo Flamvell Shaman
+7819 Flamvell Archer
+7819 Flamvell Archer
+8703 Neo Flamvell Origin
+8703 Neo Flamvell Origin
+7818 Flamvell Poun
+7818 Flamvell Poun
+7818 Flamvell Poun
+7959 Flamvell Baby
+7959 Flamvell Baby
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+4803 Brain Control
+4821 Card Destruction
+4905 Rush Recklessly
+4905 Rush Recklessly
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+8368 Flamvell Counter
+8368 Flamvell Counter
+8368 Flamvell Counter
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+8915 Laval the Greater
+8915 Laval the Greater
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+8914 Lavalval Dragon
+8914 Lavalval Dragon
+
+[side]  # 0 cards

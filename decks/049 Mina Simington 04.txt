@@ -1,0 +1,63 @@
+# RCP049 - Mina Simington 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+7419 The Dark Creator
+7419 The Dark Creator
+7419 The Dark Creator
+8288 Darklord Superbia
+8288 Darklord Superbia
+8288 Darklord Superbia
+7562 Darklord Zerato
+7562 Darklord Zerato
+7562 Darklord Zerato
+7571 Athena
+7571 Athena
+7571 Athena
+6558 Gorz the Emissary of Darkness
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+7351 Phantom of Chaos
+7849 Plaguespreader Zombie
+8440 Level Eater
+4891 Heavy Storm
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+5328 Reinforcement of the Army
+4821 Card Destruction
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+7570 Allure of Darkness
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+8817 Infernity Doom Dragon
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+
+[side]  # 0 cards

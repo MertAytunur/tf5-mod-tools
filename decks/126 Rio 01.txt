@@ -1,0 +1,48 @@
+# RCP126 - Rio 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6166 Silent Swordsman LV7
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+6374 Divine Knight Ishzark
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+5251 Soul of Purity and Light
+6170 Silent Magician LV8
+6167 Silent Magician LV4
+6167 Silent Magician LV4
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+4891 Heavy Storm
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+5432 Book of Moon
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5217 Lightning Vortex
+6133 Level Up!
+6133 Level Up!
+6468 Level Modulation
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP369 - Jack Atlas 14
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7258 Evil Hero Malicious Edge
+7258 Evil Hero Malicious Edge
+8183 Emissary from Pandemonium
+8183 Emissary from Pandemonium
+9084 Power Giant
+9084 Power Giant
+9084 Power Giant
+7259 Evil Hero Infernal Gainer
+6784 Elemental Hero Stratos
+5831 Gigantes
+5831 Gigantes
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+7742 Battle Tuned
+7742 Battle Tuned
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+7381 Dark Calling
+7381 Dark Calling
+7381 Dark Calling
+7262 Dark Fusion
+7262 Dark Fusion
+7262 Dark Fusion
+4821 Card Destruction
+4910 Giant Trunade
+4988 Dust Tornado
+4988 Dust Tornado
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7261 Evil Hero Dark Gaia
+7380 Evil Hero Malicious Fiend
+7380 Evil Hero Malicious Fiend
+7380 Evil Hero Malicious Fiend
+8732 Trishula, Dragon of the Ice barrier
+7735 Red Dragon Archfiend
+8816 Chaos King Archfiend
+9040 Dark Highlander
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+8739 Stygian Sergeants
+
+[side]  # 0 cards

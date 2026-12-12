@@ -1,0 +1,56 @@
+# RCP374 - Maia 11
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7960 Ally Mind
+7960 Ally Mind
+4742 Blast Sphere
+4742 Blast Sphere
+7827 Ally of Justice Unknown Crusher
+7827 Ally of Justice Unknown Crusher
+8813 Ally of Justice Core Destroyer
+8813 Ally of Justice Core Destroyer
+8409 Ally of Justice Cycle Reader
+8409 Ally of Justice Cycle Reader
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7825 Ally Salvo
+7825 Ally Salvo
+7825 Ally Salvo
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+4861 Solemn Judgment
+5114 Torrential Tribute
+5210 Jar of Greed
+5210 Jar of Greed
+4887 Mirror Force
+3784 Attribute Chameleon
+3784 Attribute Chameleon
+5919 DNA Transplant
+5919 DNA Transplant
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 8 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

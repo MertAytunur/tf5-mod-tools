@@ -1,0 +1,63 @@
+# RCP150 - Syun 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6540 Armed Dragon LV10
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4007 Blue-Eyes White Dragon
+6107 Armed Dragon LV7
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8420 Golem Dragon
+8420 Golem Dragon
+8189 Lava Dragon
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+7094 Exploder Dragon
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7850 The White Stone of Legend
+7850 The White Stone of Legend
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5345 Stamping Destruction
+5345 Stamping Destruction
+4803 Brain Control
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6133 Level Up!
+6133 Level Up!
+6907 Level Down!?
+5675 My Body as a Shield
+5675 My Body as a Shield
+5560 Interdimensional Matter Transporter
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8195 Trident Dragion
+8732 Trishula, Dragon of the Ice barrier
+7836 Ally of Justice Light Gazer
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

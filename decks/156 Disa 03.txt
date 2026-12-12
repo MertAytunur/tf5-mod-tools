@@ -1,0 +1,48 @@
+# RCP156 - Disa 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6190 Thestalos the Firestorm Monarch
+6239 Granmarg the Rock Monarch
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+7659 Kuraz the Light Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+4803 Brain Control
+5328 Reinforcement of the Army
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+5114 Torrential Tribute
+5544 Raigeki Break
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

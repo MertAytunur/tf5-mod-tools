@@ -1,0 +1,51 @@
+# RCP139 - Terence 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5950 Metal Armored Bug
+5950 Metal Armored Bug
+4039 Judge Man
+4039 Judge Man
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+4538 Gemini Elf
+4538 Gemini Elf
+4538 Gemini Elf
+8497 Faustian Bargain
+8497 Faustian Bargain
+9138 White Elephant's Gift
+9138 White Elephant's Gift
+4932 Gaia Power
+4932 Gaia Power
+4909 Mystical Space Typhoon
+7223 Symbols of Duty
+5537 Terraforming
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+7221 Creature Seizure
+7477 Cry Havoc!
+6912 Justi-Break
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+7013 Birthright
+7228 Common Charity
+7228 Common Charity
+
+[extra]  # 3 cards
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

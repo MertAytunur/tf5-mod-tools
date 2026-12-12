@@ -1,0 +1,63 @@
+# RCP313 - Nathan 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9169 Windaar, Sage of Gusto
+9169 Windaar, Sage of Gusto
+9166 Gusto Thunbolt
+9166 Gusto Thunbolt
+9166 Gusto Thunbolt
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7038 Hunter Owl
+7038 Hunter Owl
+7038 Hunter Owl
+9164 Gusto Gulldo
+9164 Gusto Gulldo
+9164 Gusto Gulldo
+9165 Gusto Egul
+9165 Gusto Egul
+9165 Gusto Egul
+4891 Heavy Storm
+9183 Contact with Gusto
+9183 Contact with Gusto
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4343 Raigeki
+4803 Brain Control
+4812 Graceful Charity
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+9186 Blessings for Gusto
+9186 Blessings for Gusto
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+9181 Daigusto Eguls
+9181 Daigusto Eguls
+9181 Daigusto Eguls
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9180 Daigusto Gulldos
+9180 Daigusto Gulldos
+9180 Daigusto Gulldos
+7737 Magical Android
+
+[side]  # 0 cards

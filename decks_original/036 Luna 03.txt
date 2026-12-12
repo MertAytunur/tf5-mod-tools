@@ -1,0 +1,63 @@
+# RCP036 - Luna 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+7574 Honest
+7574 Honest
+8294 Sunlight Unicorn
+8294 Sunlight Unicorn
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+9103 Wattkiwi
+9103 Wattkiwi
+9103 Wattkiwi
+9106 Wattsquirrel
+9106 Wattsquirrel
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+8292 Kuribon
+8293 Sunny Pixie
+4320 Horn of the Unicorn
+8339 Emergency Assistance
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+4818 Scapegoat
+5357 Cestus of Dagla
+5357 Cestus of Dagla
+4910 Giant Trunade
+5350 Emergency Provisions
+5350 Emergency Provisions
+5125 Solemn Wishes
+5125 Solemn Wishes
+5114 Torrential Tribute
+4887 Mirror Force
+4956 Ceasefire
+5994 Draining Shield
+5994 Draining Shield
+5124 Magic Cylinder
+7053 Aegis of Gaia
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7372 Light End Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8975 Wattchimera
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+
+[side]  # 0 cards

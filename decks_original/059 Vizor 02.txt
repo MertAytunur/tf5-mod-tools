@@ -1,0 +1,57 @@
+# RCP059 - Vizor 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8174 Koa'ki Meiru Powerhand
+8174 Koa'ki Meiru Powerhand
+8174 Koa'ki Meiru Powerhand
+3689 Tech Genus Rush Rhino BE-04
+3689 Tech Genus Rush Rhino BE-04
+3689 Tech Genus Rush Rhino BE-04
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+3688 Tech Genus Werewolf BW-03
+3688 Tech Genus Werewolf BW-03
+3688 Tech Genus Werewolf BW-03
+3687 Tech Genus Striker WA-01
+3687 Tech Genus Striker WA-01
+3687 Tech Genus Striker WA-01
+3686 Tech Genus Cyber Magician SC-01
+3686 Tech Genus Cyber Magician SC-01
+3686 Tech Genus Cyber Magician SC-01
+3693 Buster Blaster
+3693 Buster Blaster
+3693 Buster Blaster
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4817 Mind Control
+4803 Brain Control
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5129 Limiter Removal
+8197 One for One
+5114 Torrential Tribute
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+4887 Mirror Force
+3694 Double Type Rescue
+3694 Double Type Rescue
+3694 Double Type Rescue
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+3692 Tech Genus Blade Gunner MAXX-10000
+3692 Tech Genus Blade Gunner MAXX-10000
+3692 Tech Genus Blade Gunner MAXX-10000
+3690 Tech Genus Power Gladiator WAX-1000
+3690 Tech Genus Power Gladiator WAX-1000
+3690 Tech Genus Power Gladiator WAX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+3691 Tech Genus Wonder Magician SCX-1000
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP180 - Maki 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8316 Armed Sea Hunter
+8316 Armed Sea Hunter
+8316 Armed Sea Hunter
+8188 Mermaid Archer
+8188 Mermaid Archer
+8188 Mermaid Archer
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8317 Divine Dragon Aquabizarre
+8317 Divine Dragon Aquabizarre
+8186 Spined Gillman
+8186 Spined Gillman
+8186 Spined Gillman
+7812 Reese the Ice Mistress
+7812 Reese the Ice Mistress
+7812 Reese the Ice Mistress
+5253 Aqua Spirit
+5253 Aqua Spirit
+5253 Aqua Spirit
+8346 Water Hazard
+8346 Water Hazard
+4933 Umiiruka
+4933 Umiiruka
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+8345 Hydro Pressure Cannon
+8345 Hydro Pressure Cannon
+4910 Giant Trunade
+4861 Solemn Judgment
+5114 Torrential Tribute
+6440 Spiritual Water Art - Aoi
+4887 Mirror Force
+3738 Last Machine Acid Virus
+8493 Moray of Greed
+
+[extra]  # 12 cards
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8732 Trishula, Dragon of the Ice barrier
+8196 Sea Dragon Lord Gishilnodon
+8196 Sea Dragon Lord Gishilnodon
+8196 Sea Dragon Lord Gishilnodon
+7548 Brionac, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+
+[side]  # 0 cards
